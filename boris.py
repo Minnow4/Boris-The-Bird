@@ -58,7 +58,11 @@ def build_prompt(diary):
 
 def ask_the_bird(prompt):
     import anthropic
-    client = anthropic.Anthropic()  # reads ANTHROPIC_API_KEY
+    # strip any stray spaces or line breaks that sneak in when the key is pasted
+    key = re.sub(r"\s", "", os.environ.get("ANTHROPIC_API_KEY", ""))
+    if not key:
+        sys.exit("No ANTHROPIC_API_KEY secret found - add it in the repo's Settings > Secrets > Actions.")
+    client = anthropic.Anthropic(api_key=key)
     msg = client.messages.create(model=MODEL, max_tokens=8000,
                                  messages=[{"role": "user", "content": prompt}])
     return "".join(b.text for b in msg.content if b.type == "text")
