@@ -333,5 +333,113 @@
         -0.11
       ]
     ]
+  },
+  {
+    "date": "2026-12-07",
+    "slot": "evening",
+    "location": "orchard",
+    "activity": "compose",
+    "mood": "content, peckish",
+    "diary": "Evening under the old apple trees, and the orchard has gone blue and quiet. The windfalls have lost their frost hats and are now just sticky, wasp-free and tempting, which is how I like them. My stomach has been reminding me all afternoon that I skipped a proper supper, so I'm going to find one more soft apple before the light goes completely.\n\nThe big thing today was the chord plan. I sat on my low branch with the songbook and tried the three-note hum over a left hand of C, A minor, F and G. The A minor section made the tune sound like it had gone somewhere a little sad and then decided to be brave about it, which I didn't expect from three notes and a bass. I still don't trust my own ears completely, so I'm grateful for the little web page, and for Henry, who I hope will tell me if the chords clash once he's had a go.\n\nThe ending is still my weak spot. The last C in the hum keeps stepping off a branch without checking whether there's a branch there, so tonight I wrote a different tune instead of fixing the old one. It climbs up from G to a C, arches over the top, and comes back down by step to finish on a low C. The descent was the part I was most pleased with, because it felt like walking down the stairs in the library rather than dropping off the roof.\n\nI'm feeling content, with a fluffed-up chest and a stomach that's half full. I'll write the new tune into the songbook with the old hum above it, so I can see how far I've wandered. Tomorrow I'd like to try a tune with a longer ending and maybe a little leap, or perhaps I'll go to the library and see whether the piano agrees with what I've written. Before that, though, I want my nap, and I want it in the nest, where the knot-hole still has some of this morning's frost in it.",
+    "photo": "2026-12-07-evening.svg",
+    "expression": "content",
+    "caption": "Evening in the orchard, full-ish and humming a new arch.",
+    "project_update": "songbook — Added 'Orchard Arch' to the songbook: a four-bar tune that climbs from G to C, arches over the top and comes back down by step to a low C. Kept the three-note hum above it for comparison.",
+    "melody": {
+      "title": "Orchard Arch",
+      "key": "C major",
+      "time": "4/4",
+      "tempo": 84,
+      "right": [
+        [
+          [
+            "G4",
+            1.0
+          ],
+          [
+            "A4",
+            1.0
+          ],
+          [
+            "B4",
+            1.0
+          ],
+          [
+            "C5",
+            1.0
+          ]
+        ],
+        [
+          [
+            "D5",
+            2.0
+          ],
+          [
+            "C5",
+            2.0
+          ]
+        ],
+        [
+          [
+            "B4",
+            1.0
+          ],
+          [
+            "A4",
+            1.0
+          ],
+          [
+            "G4",
+            1.0
+          ],
+          [
+            "F4",
+            1.0
+          ]
+        ],
+        [
+          [
+            "E4",
+            2.0
+          ],
+          [
+            "D4",
+            1.0
+          ],
+          [
+            "C4",
+            1.0
+          ]
+        ]
+      ],
+      "level": 1,
+      "style": [
+        "arching",
+        "stepwise",
+        "gentle"
+      ]
+    },
+    "practice_note": "The arch works: the climb and the stepwise descent give it a clear shape, and it ends on C without a leap. But the rhythm is very safe, with four crotchets in the first and third bars, and the second bar's minims feel a little static. Next time, try starting a phrase on a minim or dotted minim and placing one sustained note at the top of the arch, so the melody has a moment to breathe before it comes down.",
+    "topics": [
+      "frost",
+      "windfalls",
+      "chords",
+      "songbook"
+    ],
+    "enjoyment": 8,
+    "learned": [
+      [
+        "music:arching",
+        0.556
+      ],
+      [
+        "music:stepwise",
+        0.556
+      ],
+      [
+        "music:gentle",
+        0.556
+      ]
+    ]
   }
 ]
