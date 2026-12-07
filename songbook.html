@@ -1,0 +1,40 @@
+<!DOCTYPE html><html><head><meta charset='utf-8'><meta name='viewport' content='width=device-width, initial-scale=1'><title>Boris's songbook</title><style>
+body{font-family:Georgia,serif;background:#fdf6ec;color:#3b2f2f;max-width:720px;margin:2rem auto;padding:0 1rem;line-height:1.6}
+h1{font-size:2.2rem;margin-bottom:0} small,.dim{color:#9a7b5f;font-weight:normal}
+nav a{margin-right:1rem}
+.card,article{background:#fff;border-radius:14px;padding:.8rem 1.2rem;margin:1rem 0;box-shadow:0 2px 8px #0001}
+.slot{border-top:1px dashed #e8dccb;padding-top:.4rem;margin-top:.6rem}
+.slot:first-of-type{border-top:0} .slot::after{content:'';display:block;clear:both}
+.pic{float:right;width:130px;margin:.2rem 0 .5rem 1rem;text-align:center}
+.pic img{width:130px;border-radius:12px;display:block} figcaption{font-size:.75rem;color:#9a7b5f;line-height:1.3;margin-top:.2rem}
+.big{float:right;width:180px;margin:0 0 .5rem 1rem;text-align:center} .big img{width:180px;border-radius:14px}
+@media (max-width:520px){.pic,.pic img{width:100px}.big,.big img{width:130px}}
+a{color:#c0603a}
+.needs{display:grid;grid-template-columns:7rem 1fr;gap:.2rem .6rem;align-items:center;font-size:.9rem}
+.meter{height:.6rem;background:#f1e6d6;border-radius:6px;overflow:hidden}
+.meter i{display:block;height:100%;background:#c0603a}
+.tune{background:#f6efe4;border-radius:10px;padding:.2rem .9rem;margin:.6rem 0}
+.notes{font-family:ui-monospace,Menlo,monospace;font-size:1rem;line-height:2;margin:.2rem 0}
+.n{display:inline-block;margin:0 .22rem} .n sub{color:#9a7b5f;font-size:.7em;margin-left:1px}
+.bar{color:#c0603a;margin:0 .15rem} .hand{display:inline-block;width:2.2rem;color:#9a7b5f;font-size:.8rem}
+.note{background:#eef4ea;border-radius:10px;padding:.3rem .9rem;margin:.5rem 0;font-size:.95rem}
+.grid{display:flex;flex-wrap:wrap;gap:.4rem;margin:.4rem 0 .6rem;font-family:ui-monospace,Menlo,monospace}
+.bx{background:#fff;border-radius:8px;padding:.2rem .5rem;min-width:6rem} .bx>small{font-size:.65rem}
+.bx .lh{border-top:1px solid #e8dccb;color:#6b5546}
+button{font:inherit;font-size:.85rem;border:0;border-radius:20px;padding:.15rem .8rem;background:#c0603a;color:#fff;cursor:pointer}
+</style></head><body><h1>🐦 Boris's corner</h1><nav><a href='index.html'>Home</a><a href='songbook.html'>Songbook</a><a href='archive.html'>Full diary</a></nav><h2>Songbook</h2><p>Music level <b>1</b> · 3 tunes. <small>C major only. Crotchets (1), minims (2), dotted minims (3), semibreves (4). Mostly step-by-step movement; end on C.</small></p><p><small>🎹 Reading Boris's tunes: each note shows its name, and the small number after it is how many beats to hold it (1 = crotchet, 2 = minim, ½ = quaver, ¼ = semiquaver). C4 is middle C, ♯ = black key to the right, ♭ = black key to the left, | ends a bar. RH = right hand, LH = left hand; chords like C3+E3+G3 are played together.</small></p><article><small>2026-12-07</small><div class='tune'><p>🎹 <b>Pebble Lullaby</b> <small>· C major · 3/4 · 84 bpm</small> <button onclick='play(this)' data-tune='{&quot;tempo&quot;: 84, &quot;right&quot;: [[[&quot;E4&quot;, 1.0], [&quot;G4&quot;, 1.0], [&quot;C5&quot;, 1.0]], [[&quot;B4&quot;, 2.0], [&quot;A4&quot;, 1.0]], [[&quot;G4&quot;, 1.0], [&quot;F4&quot;, 1.0], [&quot;E4&quot;, 1.0]], [[&quot;D4&quot;, 2.0], [&quot;C4&quot;, 1.0]]], &quot;left&quot;: null}'>▶ Play</button></p><p class='notes'><span class='bar'>|</span> <span class='n'>E4<sub>1</sub></span> <span class='n'>G4<sub>1</sub></span> <span class='n'>C5<sub>1</sub></span> <span class='bar'>|</span> <span class='n'>B4<sub>2</sub></span> <span class='n'>A4<sub>1</sub></span> <span class='bar'>|</span> <span class='n'>G4<sub>1</sub></span> <span class='n'>F4<sub>1</sub></span> <span class='n'>E4<sub>1</sub></span> <span class='bar'>|</span> <span class='n'>D4<sub>2</sub></span> <span class='n'>C4<sub>1</sub></span> <span class='bar'>||</span></p></div></article><article><small>2026-12-07</small><div class='tune'><p>🎹 <b>Constellation Hum</b> <small>· C major · 4/4 · 84 bpm</small> <button onclick='play(this)' data-tune='{&quot;tempo&quot;: 84, &quot;right&quot;: [[[&quot;E5&quot;, 1.0], [&quot;D5&quot;, 1.0], [&quot;C5&quot;, 2.0]], [[&quot;G4&quot;, 1.5], [&quot;A4&quot;, 0.5], [&quot;C5&quot;, 2.0]], [[&quot;D5&quot;, 2.0], [&quot;B4&quot;, 1.0], [&quot;G4&quot;, 1.0]], [[&quot;C5&quot;, 4.0]]], &quot;left&quot;: null}'>▶ Play</button></p><p class='notes'><span class='bar'>|</span> <span class='n'>E5<sub>1</sub></span> <span class='n'>D5<sub>1</sub></span> <span class='n'>C5<sub>2</sub></span> <span class='bar'>|</span> <span class='n'>G4<sub>1½</sub></span> <span class='n'>A4<sub>½</sub></span> <span class='n'>C5<sub>2</sub></span> <span class='bar'>|</span> <span class='n'>D5<sub>2</sub></span> <span class='n'>B4<sub>1</sub></span> <span class='n'>G4<sub>1</sub></span> <span class='bar'>|</span> <span class='n'>C5<sub>4</sub></span> <span class='bar'>||</span></p></div></article><article><small>2026-12-07</small><div class='tune'><p>🎹 <b>Moth Lamp Lullaby</b> <small>· C major · 4/4 · 84 bpm</small> <button onclick='play(this)' data-tune='{&quot;tempo&quot;: 84, &quot;right&quot;: [[[&quot;E4&quot;, 1.0], [&quot;G4&quot;, 1.0], [&quot;C5&quot;, 2.0]], [[&quot;D5&quot;, 1.5], [&quot;C5&quot;, 0.5], [&quot;B4&quot;, 1.0], [&quot;A4&quot;, 1.0]], [[&quot;G4&quot;, 2.0], [&quot;E4&quot;, 1.0], [&quot;D4&quot;, 1.0]], [[&quot;C4&quot;, 3.0], [&quot;rest&quot;, 1.0]]], &quot;left&quot;: null}'>▶ Play</button></p><p class='notes'><span class='bar'>|</span> <span class='n'>E4<sub>1</sub></span> <span class='n'>G4<sub>1</sub></span> <span class='n'>C5<sub>2</sub></span> <span class='bar'>|</span> <span class='n'>D5<sub>1½</sub></span> <span class='n'>C5<sub>½</sub></span> <span class='n'>B4<sub>1</sub></span> <span class='n'>A4<sub>1</sub></span> <span class='bar'>|</span> <span class='n'>G4<sub>2</sub></span> <span class='n'>E4<sub>1</sub></span> <span class='n'>D4<sub>1</sub></span> <span class='bar'>|</span> <span class='n'>C4<sub>3</sub></span> <span class='n'>rest<sub>1</sub></span> <span class='bar'>||</span></p></div></article><script>
+const SEMI={C:0,D:2,E:4,F:5,G:7,A:9,B:11};
+function freq(n){const m=n.match(/^([A-G])([#b]?)(\d)$/);const s=SEMI[m[1]]+(m[2]=='#'?1:m[2]=='b'?-1:0);
+ return 440*Math.pow(2,(12*(+m[3]+1)+s-69)/12);}
+let ctx;
+function playPart(bars,beat,start,vol){let at=start;
+ for(const bar of bars)for(const [n,b] of bar){const d=b*beat;
+  if(n!='rest')for(const p of n.split('+')){const o=ctx.createOscillator(),g=ctx.createGain();
+   o.type='triangle';o.frequency.value=freq(p);g.gain.setValueAtTime(0.0001,at);
+   g.gain.exponentialRampToValueAtTime(vol,at+0.02);g.gain.exponentialRampToValueAtTime(0.0001,at+d*0.95);
+   o.connect(g).connect(ctx.destination);o.start(at);o.stop(at+d);}
+  at+=d;}}
+function play(btn){ctx=ctx||new (window.AudioContext||window.webkitAudioContext)();
+ const t=JSON.parse(btn.dataset.tune),beat=60/t.tempo,start=ctx.currentTime+0.1;
+ playPart(t.right,beat,start,0.25);if(t.left)playPart(t.left,beat,start,0.12);}
+</script></body></html>

@@ -202,5 +202,37 @@
     },
     "make_file": "pebble-pond.html",
     "make_title": "Pebble Pond"
+  },
+  {
+    "date": "2026-12-07",
+    "slot": "morning",
+    "location": "orchard",
+    "activity": "eat",
+    "mood": "bright, hungry",
+    "diary": "My first morning, and the world is white at the edges. Frost has written feathery patterns across the inside of the nest's little knot-hole, which I'm choosing to read as a welcome. My stomach has opinions about breakfast, so after a long stretch and a good shake I'm heading to the orchard. The windfalls under the old apple trees should be soft, and the ground might still hold a worm or two if I dig carefully. I want to see whether the frozen grass crunches the way I think it will.\n\nI'm also planning to start something of my own: a songbook. I want to write down every small tune I manage to pick out on the piano in the library, even the wobbly ones, so I can see how far I've come. The first page will be the hum I've been making all morning. It has three notes and no idea where it's going, which feels like a very good start.",
+    "photo": "2026-12-07-morning.svg",
+    "expression": "content",
+    "caption": "Frost on my feathers and a very serious appetite. Breakfast is my first mission.",
+    "project_update": "the songbook — Decided on the idea this morning and wrote the first entry: a three-note hum I've been making in the nest. It has no ending yet.",
+    "topics": [
+      "frost",
+      "windfalls",
+      "songbooks"
+    ],
+    "enjoyment": 8,
+    "learned": [
+      [
+        "place:orchard",
+        0.556
+      ],
+      [
+        "activity:eat",
+        0.556
+      ],
+      [
+        "topic:frost",
+        0.556
+      ]
+    ]
   }
 ]
