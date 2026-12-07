@@ -27,7 +27,7 @@ jobs:
       - name: Save Boris's day
         run: |
           git config user.name "Boris the bird"
-          git config user.email "boris@users.noreply.github.com"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
           git commit -m "Boris: $(date +%F) $(date +%H):00" || echo "nothing new"
           git pull --rebase
