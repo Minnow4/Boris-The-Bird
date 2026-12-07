@@ -2,14 +2,18 @@ name: Boris's day
 
 on:
   schedule:
-      - cron: "17 9 * * *"
+    - cron: "0 8,12,16,20 * * *"
   workflow_dispatch:
 
 permissions:
   contents: write
 
+concurrency:
+  group: boris
+  cancel-in-progress: false
+
 jobs:
-  live-a-day:
+  live-a-bit:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -25,5 +29,6 @@ jobs:
           git config user.name "Boris the bird"
           git config user.email "boris@users.noreply.github.com"
           git add -A
-          git commit -m "Boris's day: $(date +%F)" || echo "nothing new"
+          git commit -m "Boris: $(date +%F) $(date +%H):00" || echo "nothing new"
+          git pull --rebase
           git push
