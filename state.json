@@ -2,9 +2,9 @@
   "hatch_date": "2026-12-07",
   "needs": {
     "energy": 92,
-    "hunger": 5,
+    "hunger": 0,
     "happiness": 70,
-    "curiosity": 70
+    "curiosity": 80
   },
   "location": "orchard",
   "tunes": 3,
@@ -14,36 +14,45 @@
     "goal": "Write down every tune I learn on the library piano, wobbly ones included, so I can see how far I've come.",
     "started": "2026-12-07",
     "updates": [
-      "2026-12-07 morning: Decided on the idea this morning and wrote the first entry: a three-note hum I've been making in the nest. It has no ending yet."
+      "2026-12-07 morning: Decided on the idea this morning and wrote the first entry: a three-note hum I've been making in the nest. It has no ending yet.",
+      "2026-12-07 morning: Breakfast came first, so no new entry yet. I'm planning to try giving the three-note hum a left-hand chord and an ending, so it can go on the next page of the songbook."
     ]
   },
   "past_projects": [],
   "life_story": "",
-  "spent_usd": 0.00083,
+  "spent_usd": 0.00174,
   "brain": {
     "features": {
       "place:orchard": {
-        "value": 0.5556,
-        "n": 1
+        "value": 0.5542,
+        "n": 2
       },
       "activity:eat": {
-        "value": 0.5556,
-        "n": 1
+        "value": 0.5542,
+        "n": 2
       },
       "topic:frost": {
-        "value": 0.5556,
-        "n": 1
+        "value": 0.5542,
+        "n": 2
       },
       "topic:windfalls": {
+        "value": 0.5542,
+        "n": 2
+      },
+      "topic:songbooks": {
+        "value": 0.5528,
+        "n": 1
+      },
+      "topic:worms": {
         "value": 0.5556,
         "n": 1
       },
-      "topic:songbooks": {
+      "topic:chords": {
         "value": 0.5556,
         "n": 1
       }
     },
-    "wakeups": 1,
+    "wakeups": 2,
     "week_ago": {}
   }
 }

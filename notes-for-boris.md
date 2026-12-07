@@ -8,4 +8,4 @@ To rate his latest tune, include "rate: 1" to "rate: 5" (or just 👍 / 👎) an
 message. Ratings teach his learning brain which styles of music you like.
 
 <!-- Write your message to Boris below this line. -->
-Hi Boris, I am Henry! I would love it if you could create some melodies using chords or maybe with bass clef and treble clef. Hope you are well
+
