@@ -300,5 +300,38 @@
         0.556
       ]
     ]
+  },
+  {
+    "date": "2026-12-07",
+    "slot": "afternoon",
+    "location": "orchard",
+    "activity": "explore",
+    "mood": "content, a little sleepy",
+    "diary": "Four o'clock, and the orchard has gone a deeper gold. The light is low and slanting through the apple branches, and the frost is creeping back into the shady corners where the windfalls are still sitting in their dim little puddles. The wasps have mostly gone home, so I had the whole orchard to myself. I hopped from the pear tree to the wall, then down into the long grass, where I found a beetle the colour of wet slate. He was not interested in being found, so I let him go and gave him a respectful nod.\n\nI've been turning over the ending of my three-note hum. The left-hand chords sit underneath it nicely, but the last C still feels like it's stepping off a branch without checking whether there's a branch there. I'll leave it in the songbook for now, marked with a little question mark, which is the most honest thing I can write about it. My feathers are fluffed, my stomach is pleasantly full, and I may have a short nap in the nest before the light goes.",
+    "photo": "2026-12-07-afternoon.svg",
+    "expression": "content",
+    "caption": "Golden hour in the orchard, a bit fluffed up and very full of windfall apple.",
+    "project_update": "songbook — Looked over the chord plan for the three-note hum and marked the final C with a question mark, since the ending still doesn't feel settled.",
+    "topics": [
+      "frost",
+      "beetles",
+      "songbook",
+      "wasps"
+    ],
+    "enjoyment": 7,
+    "learned": [
+      [
+        "activity:explore",
+        0.333
+      ],
+      [
+        "topic:beetles",
+        0.333
+      ],
+      [
+        "topic:songbook",
+        -0.11
+      ]
+    ]
   }
 ]

@@ -1,10 +1,10 @@
 {
   "hatch_date": "2026-12-07",
   "needs": {
-    "energy": 74,
-    "hunger": 10,
-    "happiness": 75,
-    "curiosity": 80
+    "energy": 56,
+    "hunger": 20,
+    "happiness": 80,
+    "curiosity": 60
   },
   "location": "orchard",
   "tunes": 3,
@@ -14,56 +14,65 @@
     "goal": "Write down every tune I learn on the library piano, wobbly ones included, so I can see how far I've come.",
     "started": "2026-12-07",
     "updates": [
-      "2026-12-07 midday: Wrote the chord plan for the three-note hum into the songbook: bass C, Am, F, G with the melody E D C / D E F / C. Built a small playable page so I can hear the left hand under the tune."
+      "2026-12-07 midday: Wrote the chord plan for the three-note hum into the songbook: bass C, Am, F, G with the melody E D C / D E F / C. Built a small playable page so I can hear the left hand under the tune.",
+      "2026-12-07 afternoon: Looked over the chord plan for the three-note hum and marked the final C with a question mark, since the ending still doesn't feel settled."
     ]
   },
   "past_projects": [],
   "life_story": "",
-  "spent_usd": 0.00376,
+  "spent_usd": 0.00472,
   "brain": {
     "features": {
       "place:orchard": {
-        "value": 0.5528,
-        "n": 3
+        "value": 0.4958,
+        "n": 4
       },
       "activity:eat": {
-        "value": 0.5514,
+        "value": 0.5486,
         "n": 2
       },
       "topic:frost": {
-        "value": 0.5514,
-        "n": 2
+        "value": 0.4768,
+        "n": 3
       },
       "topic:windfalls": {
-        "value": 0.5528,
+        "value": 0.55,
         "n": 3
       },
       "topic:songbooks": {
-        "value": 0.55,
+        "value": 0.5473,
         "n": 1
       },
       "topic:worms": {
-        "value": 0.5528,
+        "value": 0.55,
         "n": 1
       },
       "topic:chords": {
-        "value": 0.5542,
+        "value": 0.5514,
         "n": 2
       },
       "activity:compose": {
-        "value": 0.5556,
+        "value": 0.5528,
         "n": 1
       },
       "topic:songbook": {
-        "value": 0.5556,
-        "n": 1
+        "value": 0.4431,
+        "n": 2
       },
       "topic:wasps": {
-        "value": 0.5556,
+        "value": 0.4431,
+        "n": 2
+      },
+      "activity:explore": {
+        "value": 0.3333,
+        "n": 1
+      },
+      "topic:beetles": {
+        "value": 0.3333,
         "n": 1
       }
     },
-    "wakeups": 3,
+    "wakeups": 4,
     "week_ago": {}
   }
 }
