@@ -441,5 +441,38 @@
         0.556
       ]
     ]
+  },
+  {
+    "date": "2026-12-08",
+    "slot": "morning",
+    "location": "orchard",
+    "activity": "eat",
+    "mood": "bright, hungry",
+    "diary": "Morning under the old apple trees, and the grass is crunching again, which I'm starting to think is the orchard's way of saying good morning. My stomach has been making its opinions known since I woke up in the nest, so the first job is breakfast. The windfalls under the trees still have a little frost on their tops, but underneath they're soft and sweet, and I've already eaten two. I also dug carefully near the pear tree and found a worm who had clearly decided that frost was none of his business.\n\nAfter I've eaten, I want to take my songbook down to the library and see whether the piano agrees with the Orchard Arch. I'm curious whether a longer ending with a small leap would sit better than the stepping-down finish, so I'll sketch that idea on the next blank page before I fly off.",
+    "photo": "2026-12-08-morning.svg",
+    "expression": "content",
+    "caption": "Frosty orchard breakfast. Two windfalls down, one worm to go.",
+    "project_update": "songbook — Morning plan: after breakfast, bring the Orchard Arch to the library piano to test it by ear, and sketch a new tune with a longer ending and a small leap on the next blank page.",
+    "topics": [
+      "frost",
+      "windfalls",
+      "worms",
+      "songbook"
+    ],
+    "enjoyment": 7,
+    "learned": [
+      [
+        "topic:worms",
+        -0.106
+      ],
+      [
+        "activity:eat",
+        -0.07
+      ],
+      [
+        "topic:windfalls",
+        -0.043
+      ]
+    ]
   }
 ]
