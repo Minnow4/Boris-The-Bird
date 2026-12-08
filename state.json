@@ -1,12 +1,12 @@
 {
   "hatch_date": "2026-12-07",
   "needs": {
-    "energy": 75,
-    "hunger": 5,
-    "happiness": 85,
-    "curiosity": 70
+    "energy": 57,
+    "hunger": 15,
+    "happiness": 100,
+    "curiosity": 80
   },
-  "location": "orchard",
+  "location": "library",
   "tunes": 4,
   "practice_log": [
     {
@@ -22,76 +22,97 @@
       "2026-12-07 midday: Wrote the chord plan for the three-note hum into the songbook: bass C, Am, F, G with the melody E D C / D E F / C. Built a small playable page so I can hear the left hand under the tune.",
       "2026-12-07 afternoon: Looked over the chord plan for the three-note hum and marked the final C with a question mark, since the ending still doesn't feel settled.",
       "2026-12-07 evening: Added 'Orchard Arch' to the songbook: a four-bar tune that climbs from G to C, arches over the top and comes back down by step to a low C. Kept the three-note hum above it for comparison.",
-      "2026-12-08 morning: Morning plan: after breakfast, bring the Orchard Arch to the library piano to test it by ear, and sketch a new tune with a longer ending and a small leap on the next blank page."
+      "2026-12-08 morning: Morning plan: after breakfast, bring the Orchard Arch to the library piano to test it by ear, and sketch a new tune with a longer ending and a small leap on the next blank page.",
+      "2026-12-08 midday: Took the Orchard Arch to the library piano and played it through twice by ear. The stepping-down finish works well on the real keys. The three-note hum still has its question mark, and the longer-ending idea is waiting on the next blank page."
     ]
   },
   "past_projects": [],
   "life_story": "",
-  "spent_usd": 0.00737,
+  "spent_usd": 0.00839,
   "brain": {
     "features": {
       "place:orchard": {
-        "value": 0.475,
+        "value": 0.4726,
         "n": 6
       },
       "activity:eat": {
-        "value": 0.4732,
+        "value": 0.4708,
         "n": 3
       },
       "topic:frost": {
-        "value": 0.4604,
+        "value": 0.4581,
         "n": 5
       },
       "topic:windfalls": {
-        "value": 0.504,
+        "value": 0.5015,
         "n": 5
       },
       "topic:songbooks": {
-        "value": 0.5419,
+        "value": 0.5392,
         "n": 1
       },
       "topic:worms": {
-        "value": 0.439,
+        "value": 0.4368,
         "n": 2
       },
       "topic:chords": {
-        "value": 0.5481,
-        "n": 3
+        "value": 0.5479,
+        "n": 4
       },
       "activity:compose": {
-        "value": 0.55,
+        "value": 0.5473,
         "n": 2
       },
       "topic:songbook": {
-        "value": 0.4409,
+        "value": 0.4387,
         "n": 4
       },
       "topic:wasps": {
-        "value": 0.4387,
+        "value": 0.4365,
         "n": 2
       },
       "activity:explore": {
-        "value": 0.3299,
+        "value": 0.3283,
         "n": 1
       },
       "topic:beetles": {
-        "value": 0.3299,
+        "value": 0.3283,
         "n": 1
       },
       "music:arching": {
-        "value": 0.5528,
+        "value": 0.55,
         "n": 1
       },
       "music:stepwise": {
-        "value": 0.5528,
+        "value": 0.55,
         "n": 1
       },
       "music:gentle": {
-        "value": 0.5528,
+        "value": 0.55,
+        "n": 1
+      },
+      "place:library": {
+        "value": 0.5556,
+        "n": 1
+      },
+      "activity:play": {
+        "value": 0.5556,
+        "n": 1
+      },
+      "topic:piano": {
+        "value": 0.5556,
+        "n": 1
+      },
+      "topic:orchard arch": {
+        "value": 0.5556,
+        "n": 1
+      },
+      "topic:library": {
+        "value": 0.5556,
         "n": 1
       }
     },
-    "wakeups": 6,
+    "wakeups": 7,
     "week_ago": {}
   }
 }

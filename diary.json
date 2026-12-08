@@ -474,5 +474,38 @@
         -0.043
       ]
     ]
+  },
+  {
+    "date": "2026-12-08",
+    "slot": "midday",
+    "location": "library",
+    "activity": "play",
+    "mood": "content, curious",
+    "diary": "Midday, and my stomach has finally stopped sending memos, so I'm skipping the orchard for now and flying to the library with the songbook tucked under one wing. The windfalls can wait. The piano is still standing in the dusty light between the bookshelves, looking patient in the way old pianos do, and I climbed onto the stool with some ceremony and only one small wobble.\n\nI played the Orchard Arch through twice. The climb from G to C felt brave, the arch over the top was pleasant, and the stepping-down finish sounded much more like the library stairs than the roof. The three-note hum still ends with that question mark, and the piano didn't help me settle it, though it did make me laugh a little. I'll leave the question open for another day and sketch the longer ending with a small leap on the next blank page.",
+    "photo": "2026-12-08-midday.svg",
+    "expression": "content",
+    "caption": "Full tummy, sticky feathers, and a piano stool that is almost the right height.",
+    "project_update": "songbook — Took the Orchard Arch to the library piano and played it through twice by ear. The stepping-down finish works well on the real keys. The three-note hum still has its question mark, and the longer-ending idea is waiting on the next blank page.",
+    "topics": [
+      "piano",
+      "orchard arch",
+      "chords",
+      "library"
+    ],
+    "enjoyment": 8,
+    "learned": [
+      [
+        "place:library",
+        0.556
+      ],
+      [
+        "activity:play",
+        0.556
+      ],
+      [
+        "topic:piano",
+        0.556
+      ]
+    ]
   }
 ]
