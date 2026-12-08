@@ -507,5 +507,38 @@
         0.556
       ]
     ]
+  },
+  {
+    "date": "2026-12-08",
+    "slot": "afternoon",
+    "location": "orchard",
+    "activity": "eat",
+    "mood": "peckish, content",
+    "diary": "Afternoon, and my stomach has finally started sending firm messages, so I'm leaving the library before the piano can distract me any further. Before I went, I sketched the longer ending on the next blank page of the songbook: a climb to the top, a small leap down a fifth, then a gentle walk back home to the C. It's written in pencil, which seems the only honest way to write a tune I haven't tested yet.\n\nNow I'm in the orchard, where the light has gone that thin gold again and the windfalls are waiting in their sticky sweetness. I'm going to eat properly, then decide whether the leap or the three-note hum deserves my next session at the piano.",
+    "photo": "2026-12-08-afternoon.svg",
+    "expression": "content",
+    "caption": "Orchard light, pencil-smudged wing, and a very serious appetite.",
+    "project_update": "songbook — Sketched a longer ending with a small leap on the next blank page: a climb to the top, a fifth down, then a step-wise walk back to the C. Not yet tried on the piano.",
+    "topics": [
+      "windfalls",
+      "piano leap",
+      "afternoon light",
+      "songbook"
+    ],
+    "enjoyment": 8,
+    "learned": [
+      [
+        "topic:piano leap",
+        0.556
+      ],
+      [
+        "topic:afternoon light",
+        0.556
+      ],
+      [
+        "topic:songbook",
+        0.024
+      ]
+    ]
   }
 ]
