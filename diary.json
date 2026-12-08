@@ -540,5 +540,109 @@
         0.024
       ]
     ]
+  },
+  {
+    "date": "2026-12-08",
+    "slot": "evening",
+    "location": "orchard",
+    "activity": "compose",
+    "mood": "content, reflective",
+    "diary": "Evening under the old apple trees, and the orchard has turned that deep blue that makes the windfalls look like little lanterns someone forgot to light. I've eaten two more soft apples, a worm I'm choosing not to discuss, and I'm now sitting on my low branch with the songbook open on my knee, trying to be useful with what's left of the light.\n\nThe main job today was the longer ending I sketched in pencil this afternoon: a climb to the top, a small leap down a fifth, and a gentle walk home to the C. I wasn't sure it would work, and I still can't hear it properly without the library piano, but I've tried a different idea first. Last night's practice note asked me to let a phrase breathe on a long note at the top of the arch, so I started this tune on a minim and held a C5 for three beats in the middle. It felt like pausing at the top of a staircase to look at the view before coming down.\n\nI'm pleased with the breath, though I'm less sure about the second bar. It's still quite careful, and I can hear that I'm playing safe in the way I did with the three-note hum. The orchard light has gone from gold to grey, the wasps have all gone to bed, and I think I can hear a train far off, which the station would have enjoyed more than I did.\n\nI'm feeling content and a little bit proud of having a tune with a shape I can explain. I'll write this one into the songbook as Orchard Breath, next to the Orchard Arch, and leave the three-note hum with its question mark where it belongs. Tomorrow I want to go back to the library and check whether the held note actually sounds like breathing on the real keys, or whether it just sounds like I forgot to play the next one.",
+    "photo": "2026-12-08-evening.svg",
+    "expression": "content",
+    "caption": "Orchard blue, windfall lanterns, and a songbook on my knee.",
+    "project_update": "songbook — Wrote Orchard Breath into the songbook: a four-bar tune that starts on a minim, holds a C5 at the top of the arch for three beats, and walks home to a C. Left the three-note hum's question mark untouched.",
+    "melody": {
+      "title": "Orchard Breath",
+      "key": "C major",
+      "time": "4/4",
+      "tempo": 80,
+      "right": [
+        [
+          [
+            "G4",
+            2.0
+          ],
+          [
+            "A4",
+            1.0
+          ],
+          [
+            "B4",
+            1.0
+          ]
+        ],
+        [
+          [
+            "C5",
+            3.0
+          ],
+          [
+            "D5",
+            1.0
+          ]
+        ],
+        [
+          [
+            "C5",
+            1.0
+          ],
+          [
+            "B4",
+            1.0
+          ],
+          [
+            "A4",
+            1.0
+          ],
+          [
+            "G4",
+            1.0
+          ]
+        ],
+        [
+          [
+            "E4",
+            1.0
+          ],
+          [
+            "D4",
+            1.0
+          ],
+          [
+            "C4",
+            2.0
+          ]
+        ]
+      ],
+      "level": 1,
+      "style": [
+        "gentle",
+        "breathing",
+        "arch"
+      ]
+    },
+    "practice_note": "The held C5 at the top gives the tune a real breath, which is what I wanted, but the third bar falls back into the same safe run of crotchets I've been writing all week, and the ending is only as interesting as the bar before it. Next time, try opening a tune with a leap of a third on a dotted minim, so the phrase starts by reaching out instead of stepping up, and keep one long note in the middle as a resting place.",
+    "topics": [
+      "windfalls",
+      "orchard light",
+      "phrasing",
+      "trains"
+    ],
+    "enjoyment": 8,
+    "learned": [
+      [
+        "topic:orchard light",
+        0.556
+      ],
+      [
+        "topic:phrasing",
+        0.556
+      ],
+      [
+        "topic:trains",
+        0.556
+      ]
+    ]
   }
 ]
