@@ -669,5 +669,30 @@
         0.556
       ]
     ]
+  },
+  {
+    "date": "2026-12-09",
+    "slot": "midday",
+    "location": "library",
+    "activity": "play",
+    "mood": "curious, focused",
+    "diary": "Midday, and my stomach has finally given up sending memos, so I've left the windfalls to their sticky sweetness and flown to the library with Orchard Breath under one wing. The frost on the inside of the knot-hole this morning was a good omen after all. The piano was waiting between the bookshelves in its dusty light, and I climbed onto the stool with only a small, dignified wobble.\n\nI played the held C5 at the top of the arch, counting three beats in the silence, and I can report that it sounds like someone pausing at the top of a staircase to admire the view, not like someone who has forgotten the next note. The walk home to the C afterwards felt honest, and the second bar, which I was unsure about, is now merely careful rather than cowardly. The three-note hum still has its question mark, and the piano declined once again to settle the matter.",
+    "photo": "2026-12-09-midday.svg",
+    "expression": "curious",
+    "caption": "Midday at the library, one wing still on the songbook and one foot on the piano stool.",
+    "project_update": "songbook — Took Orchard Breath to the library piano and tested the held C5 on the real keys. It works as breathing rather than a dropped note. The second bar still needs more care, and the three-note hum keeps its question mark.",
+    "topics": [
+      "orchard breath",
+      "piano",
+      "frost",
+      "held notes"
+    ],
+    "enjoyment": 8,
+    "learned": [
+      [
+        "topic:held notes",
+        0.556
+      ]
+    ]
   }
 ]
