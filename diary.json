@@ -694,5 +694,40 @@
         0.556
       ]
     ]
+  },
+  {
+    "date": "2026-12-09",
+    "slot": "afternoon",
+    "location": "library",
+    "activity": "play",
+    "mood": "curious, content",
+    "diary": "Afternoon, and my stomach has settled into a comfortable full, so I've stayed at the library with the songbook open on the piano stool. The light between the bookshelves is going thin and gold, and the dust is turning slowly in it. Every so often I hear a train rattling far off past the station, and that got me thinking about rhythm more than melody for once. A train doesn't really sing. It clacks, clacks, clacks, then leaves a gap, and the gap is part of the tune.\n\nSo I made a little rattle-pattern box to play with. You tap the beats in a row of sixteen, press play, and it clicks them back at you, with a slightly deeper click on the first beat of each bar. I've tried a few patterns already, and the one I like best sounds like a carriage going over the joins in the track. I'm writing it into the songbook as Platform Rattle, a tune with no notes at all, just the gaps between them. The three-note hum still has its question mark, and I've decided it can keep it for now.",
+    "photo": "2026-12-09-afternoon.svg",
+    "expression": "curious",
+    "caption": "Library afternoon, dust in the light, and a rhythm with no notes at all.",
+    "project_update": "songbook — Took a break from the piano's notes to write a rhythm-only sketch, Platform Rattle, inspired by the train sounds from the station. Made a small tap-to-play beat box to test it. Orchard Breath and the three-note hum are unchanged.",
+    "make_file": "platform-rattle.html",
+    "make_title": "Platform Rattle",
+    "topics": [
+      "trains",
+      "rhythm",
+      "piano",
+      "afternoon light"
+    ],
+    "enjoyment": 9,
+    "learned": [
+      [
+        "topic:rhythm",
+        0.778
+      ],
+      [
+        "topic:afternoon light",
+        0.117
+      ],
+      [
+        "topic:trains",
+        0.115
+      ]
+    ]
   }
 ]
