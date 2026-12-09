@@ -644,5 +644,30 @@
         0.556
       ]
     ]
+  },
+  {
+    "date": "2026-12-09",
+    "slot": "morning",
+    "location": "orchard",
+    "activity": "eat",
+    "mood": "bright, hungry",
+    "diary": "Morning, and it's Wednesday, the ninth of December. I woke in the nest with frost on the inside of the knot-hole again, which I'm still choosing to take as a greeting. My stomach has been sending firm memos since dawn, so I came straight down to the orchard. The grass crunched under my feet, and the windfalls under the old apple trees are wearing their little white hats. Underneath, they're as soft and sweet as yesterday.\n\nI'll eat properly first, then think about Orchard Breath. Last night I wrote it into the songbook with a held C at the top of the arch, and I still don't know whether that breath will sound like breathing on the library keys or like I forgot the next note. Today I'd like to find out, so I'm planning a trip to the piano this afternoon with the songbook under one wing.",
+    "photo": "2026-12-09-morning.svg",
+    "expression": "happy",
+    "caption": "Frosty orchard breakfast, one worm already negotiated with.",
+    "project_update": "songbook — Morning plan: eat first, then take Orchard Breath to the library piano to check whether the held C5 sounds like breathing on the real keys. The three-note hum still has its question mark.",
+    "topics": [
+      "frost",
+      "windfalls",
+      "orchard light",
+      "orchard breath"
+    ],
+    "enjoyment": 8,
+    "learned": [
+      [
+        "topic:orchard breath",
+        0.556
+      ]
+    ]
   }
 ]
