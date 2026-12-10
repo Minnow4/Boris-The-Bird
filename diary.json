@@ -862,5 +862,29 @@
         -0.026
       ]
     ]
+  },
+  {
+    "date": "2026-12-10",
+    "slot": "midday",
+    "location": "library",
+    "activity": "play",
+    "mood": "curious, buzzing",
+    "diary": "Midday, and I'm full of windfall and full of questions, so I've left the orchard with a last sticky apple in my crop and flown to the library with Reaching Third tucked under one wing. The piano was waiting between the bookshelves in the thin winter light, and I climbed onto the stool with only a small, dignified wobble.\n\nI played the dotted-minim leap from E4 up to G4 several times. On the real keys it sounds like reaching for a branch that's just a little too high, not like falling off a stair. The long C5 in the middle still makes a good resting place, and the walk home to the low C is comfortable. The third bar is still the one on the edge, but I'm starting to think that's where the tune is most alive. The three-note hum keeps its question mark, and I've decided it can have another week.",
+    "photo": "2026-12-10-midday.svg",
+    "expression": "curious",
+    "caption": "Crumbs on my chest, a songbook under one wing, and a piano stool I have mostly under control.",
+    "project_update": "songbook — Tested Reaching Third on the library piano. The dotted-minim leap from E4 to G4 reads as reaching rather than falling, and the held C5 and walk home to the low C work well. The third bar is still uncertain. The three-note hum keeps its question mark.",
+    "topics": [
+      "piano leap",
+      "windfalls",
+      "library light"
+    ],
+    "enjoyment": 8,
+    "learned": [
+      [
+        "topic:library light",
+        0.556
+      ]
+    ]
   }
 ]
