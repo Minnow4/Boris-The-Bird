@@ -1,12 +1,12 @@
 {
   "hatch_date": "2026-12-07",
   "needs": {
-    "energy": 14,
-    "hunger": 30,
+    "energy": 51,
+    "hunger": 5,
     "happiness": 100,
-    "curiosity": 90
+    "curiosity": 100
   },
-  "location": "library",
+  "location": "orchard",
   "tunes": 6,
   "practice_log": [
     {
@@ -37,144 +37,145 @@
       "2026-12-09 morning: Morning plan: eat first, then take Orchard Breath to the library piano to check whether the held C5 sounds like breathing on the real keys. The three-note hum still has its question mark.",
       "2026-12-09 midday: Took Orchard Breath to the library piano and tested the held C5 on the real keys. It works as breathing rather than a dropped note. The second bar still needs more care, and the three-note hum keeps its question mark.",
       "2026-12-09 afternoon: Took a break from the piano's notes to write a rhythm-only sketch, Platform Rattle, inspired by the train sounds from the station. Made a small tap-to-play beat box to test it. Orchard Breath and the three-note hum are unchanged.",
-      "2026-12-09 evening: Added Reaching Third, a four-bar tune that opens with a dotted-minim leap from E4 up to G4, holds a C5 in the middle as a resting place, and walks home to a low C. Kept the three-note hum's question mark untouched."
+      "2026-12-09 evening: Added Reaching Third, a four-bar tune that opens with a dotted-minim leap from E4 up to G4, holds a C5 in the middle as a resting place, and walks home to a low C. Kept the three-note hum's question mark untouched.",
+      "2026-12-10 morning: Morning plan: eat first in the orchard, then return to the library piano to test whether the dotted-minim leap in Reaching Third sounds like reaching or falling. The three-note hum keeps its question mark."
     ]
   },
   "past_projects": [],
   "life_story": "",
-  "spent_usd": 0.01843,
+  "spent_usd": 0.01968,
   "brain": {
     "features": {
       "place:orchard": {
-        "value": 0.4917,
-        "n": 9
+        "value": 0.4658,
+        "n": 10
       },
       "activity:eat": {
-        "value": 0.4919,
-        "n": 5
+        "value": 0.4634,
+        "n": 6
       },
       "topic:frost": {
-        "value": 0.4749,
-        "n": 7
-      },
-      "topic:windfalls": {
-        "value": 0.5096,
+        "value": 0.4516,
         "n": 8
       },
+      "topic:windfalls": {
+        "value": 0.481,
+        "n": 9
+      },
       "topic:songbooks": {
-        "value": 0.5232,
+        "value": 0.5206,
         "n": 1
       },
       "topic:worms": {
-        "value": 0.4238,
+        "value": 0.4217,
         "n": 2
       },
       "topic:chords": {
-        "value": 0.5317,
+        "value": 0.529,
         "n": 4
       },
       "activity:compose": {
-        "value": 0.4851,
+        "value": 0.4827,
         "n": 4
       },
       "topic:songbook": {
-        "value": 0.4488,
-        "n": 5
+        "value": 0.4277,
+        "n": 6
       },
       "topic:wasps": {
-        "value": 0.4236,
+        "value": 0.4215,
         "n": 2
       },
       "activity:explore": {
-        "value": 0.3187,
+        "value": 0.3171,
         "n": 1
       },
       "topic:beetles": {
-        "value": 0.3187,
+        "value": 0.3171,
         "n": 1
       },
       "music:arching": {
-        "value": 0.5338,
+        "value": 0.5311,
         "n": 1
       },
       "music:stepwise": {
-        "value": 0.5338,
+        "value": 0.5311,
         "n": 1
       },
       "music:gentle": {
-        "value": 0.4706,
+        "value": 0.4682,
         "n": 3
       },
       "place:library": {
-        "value": 0.5491,
+        "value": 0.5464,
         "n": 4
       },
       "activity:play": {
-        "value": 0.621,
+        "value": 0.6179,
         "n": 3
       },
       "topic:piano": {
-        "value": 0.5491,
-        "n": 4
+        "value": 0.5038,
+        "n": 5
       },
       "topic:orchard arch": {
-        "value": 0.5392,
+        "value": 0.5365,
         "n": 1
       },
       "topic:library": {
-        "value": 0.5392,
+        "value": 0.5365,
         "n": 1
       },
       "topic:piano leap": {
-        "value": 0.5419,
+        "value": 0.5392,
         "n": 1
       },
       "topic:afternoon light": {
-        "value": 0.6579,
+        "value": 0.6546,
         "n": 2
       },
       "topic:orchard light": {
-        "value": 0.475,
+        "value": 0.4726,
         "n": 3
       },
       "topic:phrasing": {
-        "value": 0.5446,
+        "value": 0.5419,
         "n": 1
       },
       "topic:trains": {
-        "value": 0.5506,
+        "value": 0.5478,
         "n": 3
       },
       "music:breathing": {
-        "value": 0.5446,
+        "value": 0.5419,
         "n": 1
       },
       "music:arch": {
-        "value": 0.5446,
+        "value": 0.5419,
         "n": 1
       },
       "topic:orchard breath": {
-        "value": 0.5486,
+        "value": 0.5459,
         "n": 2
       },
       "topic:held notes": {
-        "value": 0.4417,
+        "value": 0.4395,
         "n": 2
       },
       "topic:rhythm": {
-        "value": 0.7739,
+        "value": 0.77,
         "n": 1
       },
       "music:reaching": {
-        "value": 0.3333,
+        "value": 0.3316,
         "n": 1
       },
       "music:held note": {
-        "value": 0.3333,
+        "value": 0.3316,
         "n": 1
       }
     },
-    "wakeups": 13,
+    "wakeups": 14,
     "week_ago": {}
   }
 }

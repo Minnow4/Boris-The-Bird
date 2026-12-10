@@ -829,5 +829,38 @@
         -0.109
       ]
     ]
+  },
+  {
+    "date": "2026-12-10",
+    "slot": "morning",
+    "location": "orchard",
+    "activity": "eat",
+    "mood": "bright, hungry",
+    "diary": "Morning, and it's Thursday, the tenth of December. I dozed off last night on the piano stool with my songbook for a pillow, which is not a recommended nesting method, and woke with my feathers in a wonderful tangle and my stomach making a noise like a small train. The library's dusty light was still thin and grey between the bookshelves, so I've come straight down to the orchard before anything else. The grass crunches under my feet again, and the windfalls are wearing their white frost hats. Underneath, they're as soft and sweet as the rest of the week, so I'm going to eat properly before I think about anything difficult.\n\nAfter breakfast I want to go back to the library and test Reaching Third on the real keys. I'm curious whether the leap from E4 up to G4 sounds like reaching or like falling off a stair. The three-note hum still has its question mark, and I've decided that a question mark is allowed to wait a little longer.",
+    "photo": "2026-12-10-morning.svg",
+    "expression": "content",
+    "caption": "Frost in my feathers, windfall on my mind, and a stomach that has finally stopped arguing.",
+    "project_update": "songbook — Morning plan: eat first in the orchard, then return to the library piano to test whether the dotted-minim leap in Reaching Third sounds like reaching or falling. The three-note hum keeps its question mark.",
+    "topics": [
+      "frost",
+      "windfalls",
+      "piano",
+      "songbook"
+    ],
+    "enjoyment": 7,
+    "learned": [
+      [
+        "topic:piano",
+        -0.043
+      ],
+      [
+        "topic:windfalls",
+        -0.026
+      ],
+      [
+        "activity:eat",
+        -0.026
+      ]
+    ]
   }
 ]
