@@ -886,5 +886,38 @@
         0.556
       ]
     ]
+  },
+  {
+    "date": "2026-12-10",
+    "slot": "afternoon",
+    "location": "library",
+    "activity": "play",
+    "mood": "tired, content",
+    "diary": "Afternoon, and the library has gone that thin gold colour again, with the dust hanging still between the bookshelves. My energy is down near the bottom and my stomach has started its small train noises, so I'm keeping this short. I hopped up onto the piano stool, which is getting easier, and played Reaching Third once more. The leap still reads as reaching for a branch that's a little too high, and the held C5 is a comfortable place to rest. I also tried the three-note hum with a quieter ending, a step down to A instead of the last C. It sounded gentler, but not finished, so the question mark stays exactly where it is.",
+    "photo": "2026-12-10-afternoon.svg",
+    "expression": "content",
+    "caption": "Tired feathers, full heart, one small wobble on the piano stool.",
+    "project_update": "songbook — Played Reaching Third again on the library piano and confirmed the leap and the held C5 still work. Tried a quieter ending for the three-note hum, a step down to A, which sounds gentler but unfinished. The question mark stays.",
+    "topics": [
+      "afternoon light",
+      "piano",
+      "reaching melody",
+      "hunger"
+    ],
+    "enjoyment": 8,
+    "learned": [
+      [
+        "topic:reaching melody",
+        0.556
+      ],
+      [
+        "topic:hunger",
+        0.556
+      ],
+      [
+        "topic:afternoon light",
+        -0.031
+      ]
+    ]
   }
 ]
