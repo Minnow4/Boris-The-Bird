@@ -919,5 +919,101 @@
         -0.031
       ]
     ]
+  },
+  {
+    "date": "2026-12-10",
+    "slot": "evening",
+    "location": "library",
+    "activity": "compose",
+    "mood": "tired, content",
+    "diary": "Evening, and the library has gone the colour of weak tea again. The last of the light slants between the bookshelves, the dust has stopped turning, and I'm on the piano stool with my feathers puffed up and my eyelids doing their usual negotiating. My energy is close to the floor, so this will be a short, careful session before a nap in the nest. My stomach has been quiet since the windfall I ate in the orchard this afternoon, which is the first time all week it has let me think about something other than apples.\n\nI spent the day mostly in the library, where Reaching Third has been getting more comfortable each time I sit down with it. This evening I wanted to test one of the things my practice notes kept asking for: ending a tune with the same reaching leap that opens it. The old ending, stepping home by bars of crotchets, always felt like a staircase I was too tired to climb. So I tried a closing bar that starts low, lifts up a fourth, and holds a C5 for three beats, like a bird landing on the highest twig and deciding to stay there for a while.\n\nOn the keys it sounds more finished than the stepping-down ending ever did. The reach is still there, and the held note at the end gives the phrase somewhere to rest instead of trailing off. I'm less sure about the bar before it, where the leap from G4 back up to the D5 feels a little tidy, as if I'd arranged it rather than felt it. I'm calling the tune Reaching Home and writing it into the songbook under Reaching Third, with the three-note hum still sitting above them both with its question mark. It's getting crowded in there, but I like that the songbook is starting to look like a record of me getting better.\n\nNow I'm going to close the songbook, have one more look at the dust in the last thin light, and then fly home to the nest. The knot-hole should still have a little frost in it, and I intend to take full advantage of it. Tomorrow is Friday, and I think I'd like to go back to the station and listen to the trains again, because Platform Rattle still has some gaps I haven't finished listening to.",
+    "photo": "2026-12-10-evening.svg",
+    "expression": "sleepy",
+    "caption": "Library dust, piano stool, and eyelids at half-mast. Still smiling, though.",
+    "project_update": "songbook — Added Reaching Home, a four-bar tune that closes with the reaching leap from its opening: a dotted minim on C5 after a lift from G4, so it ends by reaching out instead of stepping home. Left the three-note hum's question mark untouched.",
+    "melody": {
+      "title": "Reaching Home",
+      "key": "C major",
+      "time": "4/4",
+      "tempo": 90,
+      "right": [
+        [
+          [
+            "E4",
+            3.0
+          ],
+          [
+            "G4",
+            1.0
+          ]
+        ],
+        [
+          [
+            "A4",
+            1.0
+          ],
+          [
+            "B4",
+            1.0
+          ],
+          [
+            "C5",
+            2.0
+          ]
+        ],
+        [
+          [
+            "D5",
+            2.0
+          ],
+          [
+            "B4",
+            1.0
+          ],
+          [
+            "G4",
+            1.0
+          ]
+        ],
+        [
+          [
+            "G4",
+            1.0
+          ],
+          [
+            "C5",
+            3.0
+          ]
+        ]
+      ],
+      "level": 1,
+      "style": [
+        "reaching",
+        "held",
+        "bright"
+      ]
+    },
+    "level_up": 2,
+    "practice_note": "The closing leap works: lifting from G4 to a held C5 gives the tune a clear landing and echoes the reaching opening. The weak spot is the third bar, where the D5 and B4 feel a little too neat, like I arranged the notes instead of hearing them. Next time, try writing a third bar that moves by step from the held C5 before the final leap, so the tune rises, rests, and then reaches out again.",
+    "topics": [
+      "piano leaps",
+      "library light",
+      "hunger"
+    ],
+    "enjoyment": 8,
+    "learned": [
+      [
+        "topic:piano leaps",
+        0.556
+      ],
+      [
+        "music:held",
+        0.556
+      ],
+      [
+        "music:bright",
+        0.556
+      ]
+    ]
   }
 ]
