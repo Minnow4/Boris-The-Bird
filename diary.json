@@ -1071,5 +1071,37 @@
         -0.098
       ]
     ]
+  },
+  {
+    "date": "2026-12-11",
+    "slot": "afternoon",
+    "location": "station",
+    "activity": "rest",
+    "mood": "drowsy, content",
+    "diary": "Afternoon, and the light over the platform has gone thin and gold, with the coal dust hanging in it like pollen. I'm still on my rail post at the station, because my energy has sunk to the bottom of the well and my eyelids have stopped negotiating and started simply closing. Between the dozes I've been listening to the trains. The four o'clock goods rattled through with a long, uneven gap before its last few clacks, and I've written that gap into Platform Rattle in pencil, since the little box can only play the joins evenly.\n\nMy stomach is making its peckish noises, so I'll find a windfall in the orchard once I've had a proper rest here. The platform is quiet now, apart from the wet iron ticking as it cools. I'll stay on the post a little longer and let the gaps do their work.",
+    "photo": "2026-12-11-afternoon.svg",
+    "expression": "sleepy",
+    "caption": "Resting on the rail post, listening to the gaps between trains.",
+    "topics": [
+      "trains",
+      "platform gaps",
+      "coal dust",
+      "rest"
+    ],
+    "enjoyment": 7,
+    "learned": [
+      [
+        "activity:rest",
+        0.333
+      ],
+      [
+        "topic:platform gaps",
+        0.333
+      ],
+      [
+        "topic:coal dust",
+        0.333
+      ]
+    ]
   }
 ]
