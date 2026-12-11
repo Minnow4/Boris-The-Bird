@@ -1039,5 +1039,37 @@
         0.556
       ]
     ]
+  },
+  {
+    "date": "2026-12-11",
+    "slot": "midday",
+    "location": "station",
+    "activity": "visit",
+    "mood": "curious, buzzing",
+    "diary": "Midday, and it's Friday, the eleventh of December. I'm full of windfall, my stomach has stopped making train noises, and my head is buzzing with questions, so I've left the orchard with the frost still on the apple hats and flown to the old station to listen to the real trains. My energy is low, so I've taken the slow way over the hedges and perched on a rail post to get my breath back before I go any further.\n\nThe platform is cold and smells of coal dust and wet iron. A goods train came through while I was there, and the rattle over the joins was much more complicated than the one I'd made in the library. The gaps weren't even. Some were long and some were barely there, and each one seemed to make the next clack land a little harder. I'm going to write those uneven gaps into Platform Rattle before I forget them, because my little box only played them evenly.",
+    "photo": "2026-12-11-midday.svg",
+    "expression": "curious",
+    "caption": "Perched on a rail post at the station, listening hard to the gaps between the clacks.",
+    "topics": [
+      "trains",
+      "rhythm",
+      "platform rattle",
+      "frost"
+    ],
+    "enjoyment": 8,
+    "learned": [
+      [
+        "place:station",
+        0.556
+      ],
+      [
+        "activity:visit",
+        0.556
+      ],
+      [
+        "topic:rhythm",
+        -0.098
+      ]
+    ]
   }
 ]
