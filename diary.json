@@ -1015,5 +1015,29 @@
         0.556
       ]
     ]
+  },
+  {
+    "date": "2026-12-11",
+    "slot": "morning",
+    "location": "orchard",
+    "activity": "eat",
+    "mood": "hungry, joyful",
+    "diary": "Morning, and it's Friday, the eleventh of December. I woke on the piano stool with the songbook for a pillow again. I'm going to have to stop doing that, or at least stop admitting it. My stomach was making train noises before I'd even found my feathers, so I left the library's grey light behind and came straight down to the orchard. The grass crunched all the way to the pear tree, and the windfalls are still wearing their white frost hats. Underneath, they're as soft and sweet as they were all week, and I'm going to eat properly before I think about anything difficult.\n\nAfter breakfast I'm planning a visit to the station to listen to the trains again. Platform Rattle still has some gaps I haven't finished listening to, and I suspect the real rattle will tell me more than my memory of it.",
+    "photo": "2026-12-11-morning.svg",
+    "expression": "excited",
+    "caption": "Frost on my feathers, a windfall in sight, and a stomach that has finally stopped negotiating.",
+    "topics": [
+      "windfalls",
+      "frost",
+      "trains",
+      "platform rattle"
+    ],
+    "enjoyment": 8,
+    "learned": [
+      [
+        "topic:platform rattle",
+        0.556
+      ]
+    ]
   }
 ]
