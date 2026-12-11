@@ -1103,5 +1103,125 @@
         0.333
       ]
     ]
+  },
+  {
+    "date": "2026-12-11",
+    "slot": "evening",
+    "location": "station",
+    "activity": "compose",
+    "mood": "sleepy, content",
+    "diary": "Evening, and the station has gone the colour of weak tea. The last gold light has slipped off the platform, the coal dust has settled, and I'm still on my rail post because my energy is down at the bottom of the well and my eyelids have given up negotiating. My stomach has been making its peckish noises for an hour, so I'll find a windfall in the orchard before the nest. For now I'm composing in my head, since the library piano is a long flight away and my wings have opinions about it.\n\nThe day started with frost on the inside of the knot-hole and a windfall breakfast in the orchard, where the apples are still wearing their white hats. The midday visit to the station was the best part. The goods train rattled through with uneven gaps, and I'd been wanting to hear that since the library version of Platform Rattle only played its joins evenly. This afternoon I wrote the long gap before the last few clacks into the songbook in pencil, and then I dozed through a good part of the quiet that followed.\n\nFor tonight's tune I wanted to try a rest on purpose. Reaching Third and Reaching Home both start by reaching, and I'm getting fond of that shape, but they're starting to sound like the same bird on the same branch. So this one opens with a breath: a silent beat, then a dotted crotchet on G4, a quick step up through A4 to B4, and a long C5 that wanders down by quavers. The third bar climbs back up by step from the held note, which is what my last practice note asked for, and the final bar reaches out again without repeating the closing leap I used yesterday.\n\nI can't hear it properly without the library keys, but I can hum the shape, and it does feel like a staircase I can climb without losing my footing. I'm going to write it into the songbook as Stepping Rest, under Reaching Home, and leave the three-note hum with its question mark where it has been all week. Tomorrow I'd like to take it back to the library and see whether the silent opening sounds like a breath or like I forgot to start.",
+    "photo": "2026-12-11-evening.svg",
+    "expression": "sleepy",
+    "caption": "Rail post, coal dust, eyes at half-mast, composing in my head.",
+    "project_update": "songbook — Added Stepping Rest, a four-bar tune that opens with a silent beat and a dotted crotchet on G4, steps up to a held C5, and climbs back by step in the third bar before reaching out again on the final E4 to C5. Kept the three-note hum's question mark untouched.",
+    "melody": {
+      "title": "Stepping Rest",
+      "key": "C major",
+      "time": "4/4",
+      "tempo": 84,
+      "right": [
+        [
+          [
+            "rest",
+            1.0
+          ],
+          [
+            "G4",
+            1.5
+          ],
+          [
+            "A4",
+            0.5
+          ],
+          [
+            "B4",
+            1.0
+          ]
+        ],
+        [
+          [
+            "C5",
+            2.0
+          ],
+          [
+            "B4",
+            0.5
+          ],
+          [
+            "A4",
+            0.5
+          ],
+          [
+            "G4",
+            1.0
+          ]
+        ],
+        [
+          [
+            "C5",
+            1.0
+          ],
+          [
+            "D5",
+            0.5
+          ],
+          [
+            "E5",
+            0.5
+          ],
+          [
+            "D5",
+            1.0
+          ],
+          [
+            "C5",
+            1.0
+          ]
+        ],
+        [
+          [
+            "E4",
+            1.0
+          ],
+          [
+            "G4",
+            1.0
+          ],
+          [
+            "C5",
+            2.0
+          ]
+        ]
+      ],
+      "level": 2,
+      "style": [
+        "gentle",
+        "stepwise",
+        "rests"
+      ]
+    },
+    "practice_note": "The silent opening and the stepwise climb back from the held C5 give the tune a clearer shape than Reaching Home, and the quavers add some movement. The weak spot is the last bar: the E4 to C5 leap is safe and a bit predictable, and I can't yet tell whether the E5 in the third bar sits comfortably or just looks high on the page. Next time, try ending a tune on a dotted crotchet that lands on an unexpected note rather than the tonic, so the phrase finishes with a question instead of a full stop.",
+    "topics": [
+      "trains",
+      "rests in music",
+      "coal dust",
+      "windfalls"
+    ],
+    "enjoyment": 8,
+    "learned": [
+      [
+        "topic:rests in music",
+        0.556
+      ],
+      [
+        "music:rests",
+        0.556
+      ],
+      [
+        "topic:coal dust",
+        0.112
+      ]
+    ]
   }
 ]
