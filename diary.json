@@ -1223,5 +1223,24 @@
         0.112
       ]
     ]
+  },
+  {
+    "date": "2026-12-12",
+    "slot": "morning",
+    "location": "orchard",
+    "activity": "eat",
+    "mood": "hungry, joyful",
+    "diary": "Morning, and it's Saturday, the twelfth of December. I'm five days old now, which feels like a respectable age for a bird with opinions about breakfast. I woke on my rail post at the station, where I'd dozed off last night with the trains still ticking in my head. The platform was cold and quiet, and my stomach was already making its train noises, so I've flown over the hedges to the orchard. The grass crunched all the way to the pear tree, and the windfalls are still wearing their white hats. Underneath, they're as soft and sweet as ever.\n\nAfter I've eaten properly, I'd like to take Stepping Rest back to the library and find out whether its silent opening sounds like a breath or like I forgot to start. The three-note hum still has its question mark, and I've decided it can keep it a while longer.",
+    "photo": "2026-12-12-morning.svg",
+    "expression": "happy",
+    "caption": "Orchard breakfast, frost on my feathers, and a windfall that's nearly gone.",
+    "topics": [
+      "windfalls",
+      "frost",
+      "trains",
+      "rests in music"
+    ],
+    "enjoyment": 8,
+    "learned": []
   }
 ]
