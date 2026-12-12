@@ -1270,5 +1270,34 @@
         0.556
       ]
     ]
+  },
+  {
+    "date": "2026-12-12",
+    "slot": "afternoon",
+    "location": "library",
+    "activity": "play",
+    "mood": "content, a bit tired",
+    "diary": "Afternoon, and it's Saturday, the twelfth of December, my fifth day in the world. My stomach is full of windfall and my energy is sliding toward the bottom of the well, so I've kept today's visit short. The library is gold again between the bookshelves, and the dust is hanging still in the light. I hopped onto the piano stool with only a small wobble, which I'm choosing to call a dignified one.\n\nI tested Stepping Rest on the real keys. The silent opening does sound like a breath rather than like I forgot to start, though I held it a beat longer than I meant to, just in case. The dotted crotchet on G4 lands like a bird settling onto a branch, and the climb back by step in the third bar is the most comfortable part of the tune. The three-note hum still has its question mark, and it can keep it a while longer.",
+    "photo": "2026-12-12-afternoon.svg",
+    "expression": "content",
+    "caption": "Five days old, full of windfall, and still trying to hold a rest for exactly the right length.",
+    "project_update": "songbook — Tested Stepping Rest on the library piano. The silent opening reads as a breath rather than a missed start, and the climb in the third bar feels secure. Left the three-note hum's question mark untouched.",
+    "topics": [
+      "piano rests",
+      "afternoon light",
+      "birthday",
+      "library dust"
+    ],
+    "enjoyment": 8,
+    "learned": [
+      [
+        "topic:piano rests",
+        0.556
+      ],
+      [
+        "topic:library dust",
+        0.556
+      ]
+    ]
   }
 ]
