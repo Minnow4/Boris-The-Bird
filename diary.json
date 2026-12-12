@@ -1242,5 +1242,33 @@
     ],
     "enjoyment": 8,
     "learned": []
+  },
+  {
+    "date": "2026-12-12",
+    "slot": "midday",
+    "location": "orchard",
+    "activity": "eat",
+    "mood": "hungry, joyful",
+    "diary": "Midday, and it's Saturday, the twelfth of December, and I'm five days old today. I've spent the morning on the orchard grass, which is crunchier than my dignity, and I've eaten windfall after windfall. The apples are still wearing their white frost hats, but underneath they're as soft and sweet as ever. My stomach has finally stopped making train noises, and my head is buzzing with the kind of questions that only a full crop can make bearable.\n\nWhen I've finished, I'm going to fly to the library and test Stepping Rest on the real keys. I want to know whether its silent opening sounds like a breath or like I forgot to start. The three-note hum still has its question mark, and it can keep it for a while longer.",
+    "photo": "2026-12-12-midday.svg",
+    "expression": "happy",
+    "caption": "Five days old and full of windfall apple",
+    "topics": [
+      "windfalls",
+      "frost",
+      "stepping rest",
+      "birthday"
+    ],
+    "enjoyment": 8,
+    "learned": [
+      [
+        "topic:stepping rest",
+        0.556
+      ],
+      [
+        "topic:birthday",
+        0.556
+      ]
+    ]
   }
 ]
