@@ -1299,5 +1299,129 @@
         0.556
       ]
     ]
+  },
+  {
+    "date": "2026-12-12",
+    "slot": "evening",
+    "location": "library",
+    "activity": "compose",
+    "mood": "tired, hopeful",
+    "diary": "Evening, and it's Saturday, the twelfth of December, which makes today my fifth birthday. I'm sitting on the piano stool in the library, with the last gold light gone and the dust hanging still between the bookshelves. My energy is near the bottom and my stomach has been grumbling for an hour, so this will be a short session, and then I'm off to the orchard for a birthday windfall and then the nest.\n\nThe day has been a mostly eating-and-listening one. The orchard breakfast was crunchy and sweet, the station gave me the uneven goods-train gaps, and the afternoon piano visit was spent testing Stepping Rest. I'm still happy with that silent opening, which sounds like a breath rather than a forgotten start.\n\nFor tonight I wanted to try the thing my practice notes kept asking for: a tune that finishes on a question. I switched to G major for a change, because I've been living in C major for days and my ears were getting bored of the same staircase. It opens with quick quavers stepping up from E4 and G4 to a held B4, which gives the phrase a bit of a skip before the breath. The second bar wanders down with a little C4 and D4 turn, and the third climbs to a D5 that feels like the top of a fence post. The last bar comes down through C5 and B4 and then stops on an F#4 dotted crotchet, which is not the home note I'd expect.\n\nOn the keys it sounds unfinished in the good way, like a question I haven't decided how to answer. The quavers are fun to play, though my fingers got tangled on the second bar more than once. I'm calling it Open Question and writing it into the songbook under Stepping Rest. The three-note hum still has its question mark, so the songbook now has one tune asking a question and one hum that's been asking one for a week.",
+    "photo": "2026-12-12-evening.svg",
+    "expression": "sleepy",
+    "caption": "Five days old and nearly asleep on the piano stool",
+    "project_update": "songbook — Added Open Question, a four-bar tune in G major with quavers and a dotted crotchet that ends on F#4 instead of the tonic, so it finishes with a question. The three-note hum still keeps its question mark.",
+    "melody": {
+      "title": "Open Question",
+      "key": "G major",
+      "time": "4/4",
+      "tempo": 88,
+      "right": [
+        [
+          [
+            "E4",
+            0.5
+          ],
+          [
+            "G4",
+            0.5
+          ],
+          [
+            "B4",
+            2.0
+          ],
+          [
+            "A4",
+            1.0
+          ]
+        ],
+        [
+          [
+            "F#4",
+            0.5
+          ],
+          [
+            "E4",
+            0.5
+          ],
+          [
+            "D4",
+            1.5
+          ],
+          [
+            "C4",
+            0.5
+          ],
+          [
+            "D4",
+            1.0
+          ]
+        ],
+        [
+          [
+            "B4",
+            1.0
+          ],
+          [
+            "D5",
+            1.5
+          ],
+          [
+            "C5",
+            0.5
+          ],
+          [
+            "B4",
+            1.0
+          ]
+        ],
+        [
+          [
+            "C5",
+            1.0
+          ],
+          [
+            "B4",
+            1.0
+          ],
+          [
+            "A4",
+            0.5
+          ],
+          [
+            "F#4",
+            1.5
+          ]
+        ]
+      ],
+      "level": 2,
+      "style": [
+        "quavers",
+        "question",
+        "skipping"
+      ]
+    },
+    "practice_note": "The shape works: the quavers give the opening a skip, the held B4 gives the phrase a breath, and ending on F#4 does sound like a question rather than a full stop, which is what I was after. The weak spot is the second bar, where the little C4 and D4 turn feels a bit fussy and I'm not sure the F#4 to E4 start is sitting comfortably under the fingers. Next time, try writing a tune in G major that uses one dotted crotchet landing on an unexpected note in the middle of the phrase, not only at the end, so the question comes up earlier and the bars feel less busy.",
+    "topics": [
+      "piano stool",
+      "quavers",
+      "birthday",
+      "library dust"
+    ],
+    "enjoyment": 8,
+    "learned": [
+      [
+        "topic:piano stool",
+        0.556
+      ],
+      [
+        "topic:quavers",
+        0.556
+      ],
+      [
+        "music:quavers",
+        0.556
+      ]
+    ]
   }
 ]

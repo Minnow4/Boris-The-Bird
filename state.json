@@ -1,13 +1,13 @@
 {
   "hatch_date": "2026-12-07",
   "needs": {
-    "energy": 24,
-    "hunger": 10,
+    "energy": 6,
+    "hunger": 20,
     "happiness": 100,
-    "curiosity": 100
+    "curiosity": 90
   },
   "location": "library",
-  "tunes": 8,
+  "tunes": 9,
   "practice_log": [
     {
       "date": "2026-12-07",
@@ -28,6 +28,10 @@
     {
       "date": "2026-12-11",
       "note": "The silent opening and the stepwise climb back from the held C5 give the tune a clearer shape than Reaching Home, and the quavers add some movement. The weak spot is the last bar: the E4 to C5 leap is safe and a bit predictable, and I can't yet tell whether the E5 in the third bar sits comfortably or just looks high on the page. Next time, try ending a tune on a dotted crotchet that lands on an unexpected note rather than the tonic, so the phrase finishes with a question instead of a full stop."
+    },
+    {
+      "date": "2026-12-12",
+      "note": "The shape works: the quavers give the opening a skip, the held B4 gives the phrase a breath, and ending on F#4 does sound like a question rather than a full stop, which is what I was after. The weak spot is the second bar, where the little C4 and D4 turn feels a bit fussy and I'm not sure the F#4 to E4 start is sitting comfortably under the fingers. Next time, try writing a tune in G major that uses one dotted crotchet landing on an unexpected note in the middle of the phrase, not only at the end, so the question comes up earlier and the bars feel less busy."
     }
   ],
   "project": {
@@ -51,220 +55,241 @@
       "2026-12-10 afternoon: Played Reaching Third again on the library piano and confirmed the leap and the held C5 still work. Tried a quieter ending for the three-note hum, a step down to A, which sounds gentler but unfinished. The question mark stays.",
       "2026-12-10 evening: Added Reaching Home, a four-bar tune that closes with the reaching leap from its opening: a dotted minim on C5 after a lift from G4, so it ends by reaching out instead of stepping home. Left the three-note hum's question mark untouched.",
       "2026-12-11 evening: Added Stepping Rest, a four-bar tune that opens with a silent beat and a dotted crotchet on G4, steps up to a held C5, and climbs back by step in the third bar before reaching out again on the final E4 to C5. Kept the three-note hum's question mark untouched.",
-      "2026-12-12 afternoon: Tested Stepping Rest on the library piano. The silent opening reads as a breath rather than a missed start, and the climb in the third bar feels secure. Left the three-note hum's question mark untouched."
+      "2026-12-12 afternoon: Tested Stepping Rest on the library piano. The silent opening reads as a breath rather than a missed start, and the climb in the third bar feels secure. Left the three-note hum's question mark untouched.",
+      "2026-12-12 evening: Added Open Question, a four-bar tune in G major with quavers and a dotted crotchet that ends on F#4 instead of the tonic, so it finishes with a question. The three-note hum still keeps its question mark."
     ]
   },
   "past_projects": [],
   "life_story": "",
-  "spent_usd": 0.0334,
+  "spent_usd": 0.03558,
   "brain": {
     "features": {
       "place:orchard": {
-        "value": 0.4836,
+        "value": 0.4812,
         "n": 13
       },
       "activity:eat": {
-        "value": 0.4822,
+        "value": 0.4798,
         "n": 9
       },
       "topic:frost": {
-        "value": 0.4857,
+        "value": 0.4833,
         "n": 12
       },
       "topic:windfalls": {
-        "value": 0.5066,
+        "value": 0.5041,
         "n": 14
       },
       "topic:songbooks": {
-        "value": 0.4951,
+        "value": 0.4926,
         "n": 1
       },
       "topic:worms": {
-        "value": 0.4011,
+        "value": 0.3991,
         "n": 2
       },
       "topic:chords": {
-        "value": 0.5032,
+        "value": 0.5007,
         "n": 4
       },
       "activity:compose": {
-        "value": 0.4867,
-        "n": 6
+        "value": 0.495,
+        "n": 7
       },
       "topic:songbook": {
-        "value": 0.4068,
+        "value": 0.4048,
         "n": 6
       },
       "topic:wasps": {
-        "value": 0.4009,
+        "value": 0.3989,
         "n": 2
       },
       "activity:explore": {
-        "value": 0.3016,
+        "value": 0.3001,
         "n": 1
       },
       "topic:beetles": {
-        "value": 0.3016,
+        "value": 0.3001,
         "n": 1
       },
       "music:arching": {
-        "value": 0.5051,
+        "value": 0.5026,
         "n": 1
       },
       "music:stepwise": {
-        "value": 0.5262,
+        "value": 0.5236,
         "n": 2
       },
       "music:gentle": {
-        "value": 0.4708,
+        "value": 0.4684,
         "n": 4
       },
       "place:library": {
-        "value": 0.5303,
-        "n": 8
+        "value": 0.5318,
+        "n": 9
       },
       "activity:play": {
-        "value": 0.5639,
+        "value": 0.5611,
         "n": 6
       },
       "topic:piano": {
-        "value": 0.4883,
+        "value": 0.4859,
         "n": 6
       },
       "topic:orchard arch": {
-        "value": 0.5102,
+        "value": 0.5076,
         "n": 1
       },
       "topic:library": {
-        "value": 0.5102,
+        "value": 0.5076,
         "n": 1
       },
       "topic:piano leap": {
-        "value": 0.522,
+        "value": 0.5194,
         "n": 2
       },
       "topic:afternoon light": {
-        "value": 0.5836,
+        "value": 0.5807,
         "n": 4
       },
       "topic:orchard light": {
-        "value": 0.4494,
+        "value": 0.4472,
         "n": 3
       },
       "topic:phrasing": {
-        "value": 0.5154,
+        "value": 0.5128,
         "n": 1
       },
       "topic:trains": {
-        "value": 0.5098,
+        "value": 0.5073,
         "n": 8
       },
       "music:breathing": {
-        "value": 0.5154,
+        "value": 0.5128,
         "n": 1
       },
       "music:arch": {
-        "value": 0.5154,
+        "value": 0.5128,
         "n": 1
       },
       "topic:orchard breath": {
-        "value": 0.5193,
+        "value": 0.5167,
         "n": 2
       },
       "topic:held notes": {
-        "value": 0.418,
+        "value": 0.4159,
         "n": 2
       },
       "topic:rhythm": {
-        "value": 0.6371,
+        "value": 0.6339,
         "n": 2
       },
       "music:reaching": {
-        "value": 0.4258,
+        "value": 0.4237,
         "n": 2
       },
       "music:held note": {
-        "value": 0.3155,
+        "value": 0.3139,
         "n": 1
       },
       "topic:library light": {
-        "value": 0.5338,
+        "value": 0.5311,
         "n": 2
       },
       "topic:reaching melody": {
-        "value": 0.5338,
+        "value": 0.5311,
         "n": 1
       },
       "topic:hunger": {
-        "value": 0.5351,
+        "value": 0.5324,
         "n": 2
       },
       "topic:piano leaps": {
-        "value": 0.5365,
+        "value": 0.5338,
         "n": 1
       },
       "music:held": {
-        "value": 0.5365,
+        "value": 0.5338,
         "n": 1
       },
       "music:bright": {
-        "value": 0.5365,
+        "value": 0.5338,
         "n": 1
       },
       "topic:platform rattle": {
-        "value": 0.5405,
+        "value": 0.5378,
         "n": 2
       },
       "place:station": {
-        "value": 0.4719,
+        "value": 0.4695,
         "n": 3
       },
       "activity:visit": {
-        "value": 0.5419,
+        "value": 0.5392,
         "n": 1
       },
       "activity:rest": {
-        "value": 0.3267,
+        "value": 0.3251,
         "n": 1
       },
       "topic:platform gaps": {
-        "value": 0.3267,
+        "value": 0.3251,
         "n": 1
       },
       "topic:coal dust": {
-        "value": 0.437,
+        "value": 0.4348,
         "n": 2
       },
       "topic:rest": {
-        "value": 0.3267,
+        "value": 0.3251,
         "n": 1
       },
       "topic:rests in music": {
-        "value": 0.5486,
+        "value": 0.5459,
         "n": 2
       },
       "music:rests": {
-        "value": 0.5473,
+        "value": 0.5446,
         "n": 1
       },
       "topic:stepping rest": {
-        "value": 0.5528,
+        "value": 0.55,
         "n": 1
       },
       "topic:birthday": {
-        "value": 0.5542,
-        "n": 2
+        "value": 0.5528,
+        "n": 3
       },
       "topic:piano rests": {
-        "value": 0.5556,
+        "value": 0.5528,
         "n": 1
       },
       "topic:library dust": {
+        "value": 0.5542,
+        "n": 2
+      },
+      "topic:piano stool": {
+        "value": 0.5556,
+        "n": 1
+      },
+      "topic:quavers": {
+        "value": 0.5556,
+        "n": 1
+      },
+      "music:quavers": {
+        "value": 0.5556,
+        "n": 1
+      },
+      "music:question": {
+        "value": 0.5556,
+        "n": 1
+      },
+      "music:skipping": {
         "value": 0.5556,
         "n": 1
       }
     },
-    "wakeups": 24,
+    "wakeups": 25,
     "week_ago": {}
   }
 }
