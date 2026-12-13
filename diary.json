@@ -1481,5 +1481,36 @@
         0.112
       ]
     ]
+  },
+  {
+    "date": "2026-12-13",
+    "slot": "afternoon",
+    "location": "orchard",
+    "activity": "eat",
+    "mood": "hungry, sleepy",
+    "diary": "Afternoon, and it's Sunday the thirteenth of December, my sixth day. My stomach has been making its train noises since lunch, and my energy is down at the bottom of the well, so I've left the library's thin gold light and flown down to the orchard. The frost is still on the windfall hats, and underneath they're as soft and sweet as ever. I'm going to eat properly before I think about anything else, including the hill I'd planned to visit. Once my crop is full, I'll go back to the nest for a nap in its warm corner, and the view from the hill can wait for another day.",
+    "photo": "2026-12-13-afternoon.svg",
+    "expression": "sleepy",
+    "caption": "Full of windfall and fading fast, with frost still on my apple hat.",
+    "topics": [
+      "windfalls",
+      "frost",
+      "afternoon light"
+    ],
+    "enjoyment": 7,
+    "learned": [
+      [
+        "topic:afternoon light",
+        -0.048
+      ],
+      [
+        "topic:windfalls",
+        -0.024
+      ],
+      [
+        "place:orchard",
+        -0.021
+      ]
+    ]
   }
 ]
