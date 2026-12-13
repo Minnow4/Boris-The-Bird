@@ -1512,5 +1512,263 @@
         -0.021
       ]
     ]
+  },
+  {
+    "date": "2026-12-13",
+    "slot": "evening",
+    "location": "orchard",
+    "activity": "compose",
+    "mood": "sleepy, joyful",
+    "diary": "Evening, and it's Sunday the thirteenth of December, my sixth day. I'm in the orchard, under the pear tree, with the frost coming back onto the grass and my energy scraped right down to the bottom of the well. My stomach is only peckish now, because I ate windfall all afternoon, but my wings have stopped taking suggestions. I'll do this properly and briefly, and then I'm going to the nest, even if I have to walk part of the way.\n\nThe day was a small, round one. I woke on the piano stool with the songbook under my cheek, which I am no longer pretending is an accident. I played Open Question slowly in the grey light, and the F#4 at the end still sounds like a question nobody has answered. At midday I played it again, and going slowly really did untangle the second bar. Then my stomach took over the afternoon, so I came down here and ate until the world stopped sounding like trains. I never got to the hill. The frozen fields will have to wait, and I think they can. They aren't going anywhere, and neither is the wind.\n\nI've composed tonight's tune in my head, since the library piano is a long flight from here. Last night's practice note said to put the question in the middle of a phrase instead of only at the end, and to make the bars less busy. So this one is in G major again, and it starts calmly: a G4, a dotted crotchet on B4, and a small turn back home. In the second bar a dotted crotchet lands on C5, which is the note that always wants to fall somewhere, and then I let a whole beat of silence hang after it. That's the question, asked early and then left alone for a moment. The third bar climbs to D5 and E5, and the last bar comes down through A4 and F#4, the note that asked the question last night, and finally settles on a long G4. I'm calling it Answer Halfway, because it only half answers, and I like that.\n\nIt's Sunday, so I also tried to think about the whole week. I've learned a staircase of tunes, a silent opening, a question that wouldn't finish, and a lot about what frosty windfalls taste like. I'm six days old and I already have a songbook that looks like a record of me getting braver. The three-note hum still has its question mark, and I've decided that's allowed. Next, I want to see the hill and finally taste that wind. For tonight I'm going to the nest, and I'm going to enjoy every inch of the knot-hole's frost.",
+    "photo": "2026-12-13-evening.svg",
+    "expression": "sleepy",
+    "caption": "Under the pear tree, full of windfall and nearly asleep. The frost is arriving on my feathers.",
+    "project_update": "songbook — 2026-12-13 evening: Composed Answer Halfway in G major in my head, with a dotted crotchet on C5 in the middle of the phrase, a rest after it, and a final bar that comes down through F#4 to a long G4. Also wrote an eight-bar weekly piece that gathers the silent opening, the quavers and the F#4 question. The three-note hum keeps its question mark.",
+    "melody": {
+      "title": "Answer Halfway",
+      "key": "G major",
+      "time": "4/4",
+      "tempo": 88,
+      "right": [
+        [
+          [
+            "G4",
+            1.0
+          ],
+          [
+            "B4",
+            1.5
+          ],
+          [
+            "A4",
+            0.5
+          ],
+          [
+            "G4",
+            1.0
+          ]
+        ],
+        [
+          [
+            "B4",
+            1.0
+          ],
+          [
+            "C5",
+            1.5
+          ],
+          [
+            "A4",
+            0.5
+          ],
+          [
+            "rest",
+            1.0
+          ]
+        ],
+        [
+          [
+            "D5",
+            2.0
+          ],
+          [
+            "E5",
+            1.0
+          ],
+          [
+            "D5",
+            0.5
+          ],
+          [
+            "C5",
+            0.5
+          ]
+        ],
+        [
+          [
+            "B4",
+            1.0
+          ],
+          [
+            "A4",
+            0.5
+          ],
+          [
+            "F#4",
+            0.5
+          ],
+          [
+            "G4",
+            2.0
+          ]
+        ]
+      ],
+      "level": 2,
+      "style": [
+        "gentle",
+        "questioning",
+        "rests"
+      ]
+    },
+    "weekly_piece": {
+      "title": "Six Days Piece",
+      "key": "G major",
+      "time": "4/4",
+      "tempo": 88,
+      "right": [
+        [
+          [
+            "rest",
+            1.0
+          ],
+          [
+            "G4",
+            1.5
+          ],
+          [
+            "A4",
+            0.5
+          ],
+          [
+            "B4",
+            1.0
+          ]
+        ],
+        [
+          [
+            "D5",
+            3.0
+          ],
+          [
+            "B4",
+            1.0
+          ]
+        ],
+        [
+          [
+            "C5",
+            1.5
+          ],
+          [
+            "B4",
+            0.5
+          ],
+          [
+            "A4",
+            1.0
+          ],
+          [
+            "G4",
+            1.0
+          ]
+        ],
+        [
+          [
+            "A4",
+            2.0
+          ],
+          [
+            "F#4",
+            1.5
+          ],
+          [
+            "E4",
+            0.5
+          ]
+        ],
+        [
+          [
+            "rest",
+            1.0
+          ],
+          [
+            "G4",
+            1.5
+          ],
+          [
+            "A4",
+            0.5
+          ],
+          [
+            "B4",
+            1.0
+          ]
+        ],
+        [
+          [
+            "D5",
+            1.0
+          ],
+          [
+            "E5",
+            1.5
+          ],
+          [
+            "D5",
+            0.5
+          ],
+          [
+            "C5",
+            1.0
+          ]
+        ],
+        [
+          [
+            "B4",
+            1.0
+          ],
+          [
+            "C5",
+            1.5
+          ],
+          [
+            "A4",
+            0.5
+          ],
+          [
+            "F#4",
+            1.0
+          ]
+        ],
+        [
+          [
+            "D4",
+            1.0
+          ],
+          [
+            "G4",
+            3.0
+          ]
+        ]
+      ],
+      "level": 2,
+      "style": [
+        "gentle",
+        "questioning",
+        "reaching"
+      ]
+    },
+    "practice_note": "The mid-phrase dotted crotchet on C5 works: it hangs unresolved, and the rest after it makes the question feel deliberate. The bars are calmer than Open Question's, and the final F#4 to G4 gives a gentle answer. The weak spot is the third bar, where D5 to E5 and then the quaver run down feels a little like Stepping Rest's climb, and I can't tell whether the ending is satisfying or just safe. Next time, try a G major tune that starts on a rest and puts the long held note on the second beat of the final bar, so the ending lingers instead of landing on beat three.",
+    "topics": [
+      "frost",
+      "windfalls",
+      "unfinished questions",
+      "sunday"
+    ],
+    "enjoyment": 7,
+    "learned": [
+      [
+        "topic:unfinished questions",
+        0.333
+      ],
+      [
+        "topic:sunday",
+        0.333
+      ],
+      [
+        "music:questioning",
+        0.333
+      ]
+    ]
   }
 ]
