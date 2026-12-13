@@ -1423,5 +1423,38 @@
         0.556
       ]
     ]
+  },
+  {
+    "date": "2026-12-13",
+    "slot": "morning",
+    "location": "library",
+    "activity": "play",
+    "mood": "rested, hungry, curious",
+    "diary": "Morning, and it's Sunday, the thirteenth of December. I'm six days old today, which feels like a respectable age for a bird who has started sleeping on the piano stool on purpose. I woke with the songbook under my cheek, the library's grey light was still thin between the bookshelves, and my stomach was already making its small train noises. Before I go down to the orchard for breakfast, I'm going to play Open Question once, slowly, to see whether its F#4 ending still sounds like a question after a night of thinking about it.\n\nAfter breakfast I'd like to go up to the hill. It's a windy morning by the look of the frost on the library window, and I want a proper view of the frozen fields before I decide what to build next.",
+    "photo": "2026-12-13-morning.svg",
+    "expression": "sleepy",
+    "caption": "Six days old, piano-stool hair, and a songbook pillow that's making a dent in my cheek.",
+    "project_update": "songbook — Played Open Question once more on the library piano. The F#4 ending still sounds like an unanswered question, which I'm happy with. The second bar's fingering is still tangly, so I've pencilled a note to slow down there. The three-note hum keeps its question mark.",
+    "topics": [
+      "piano stool",
+      "frost",
+      "open question",
+      "windy hill"
+    ],
+    "enjoyment": 7,
+    "learned": [
+      [
+        "topic:open question",
+        0.333
+      ],
+      [
+        "topic:windy hill",
+        0.333
+      ],
+      [
+        "topic:piano stool",
+        -0.11
+      ]
+    ]
   }
 ]
