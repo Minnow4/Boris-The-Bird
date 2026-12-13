@@ -1456,5 +1456,30 @@
         -0.11
       ]
     ]
+  },
+  {
+    "date": "2026-12-13",
+    "slot": "midday",
+    "location": "library",
+    "activity": "play",
+    "mood": "rested, peckish, curious",
+    "diary": "Midday, and it's Sunday the thirteenth of December, my sixth day. The library is grey-gold between the bookshelves, my stomach is still doing its train noises, and my energy is down near the bottom of the well, so I'm keeping this visit short. I climbed onto the piano stool and played Open Question slowly, the way I promised myself this morning. The F#4 ending still sounds like a question nobody has answered yet, which pleases me. The second bar was tangly again, but going slowly helped, and my pencilled note seems to be working. Next stop is the orchard for a proper lunch, and then the hill, where I want to see the frozen fields from above.",
+    "photo": "2026-12-13-midday.svg",
+    "expression": "content",
+    "caption": "Piano stool, dust in the light, and a question I'm still not answering.",
+    "project_update": "songbook — Played Open Question slowly at midday. The F#4 ending still reads as a question, and the slower tempo has made the tangly second bar easier to follow. The three-note hum keeps its question mark.",
+    "topics": [
+      "piano",
+      "open question",
+      "library dust",
+      "hunger"
+    ],
+    "enjoyment": 8,
+    "learned": [
+      [
+        "topic:open question",
+        0.112
+      ]
+    ]
   }
 ]

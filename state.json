@@ -1,8 +1,8 @@
 {
   "hatch_date": "2026-12-07",
   "needs": {
-    "energy": 33,
-    "hunger": 40,
+    "energy": 15,
+    "hunger": 50,
     "happiness": 100,
     "curiosity": 100
   },
@@ -57,248 +57,249 @@
       "2026-12-11 evening: Added Stepping Rest, a four-bar tune that opens with a silent beat and a dotted crotchet on G4, steps up to a held C5, and climbs back by step in the third bar before reaching out again on the final E4 to C5. Kept the three-note hum's question mark untouched.",
       "2026-12-12 afternoon: Tested Stepping Rest on the library piano. The silent opening reads as a breath rather than a missed start, and the climb in the third bar feels secure. Left the three-note hum's question mark untouched.",
       "2026-12-12 evening: Added Open Question, a four-bar tune in G major with quavers and a dotted crotchet that ends on F#4 instead of the tonic, so it finishes with a question. The three-note hum still keeps its question mark.",
-      "2026-12-13 morning: Played Open Question once more on the library piano. The F#4 ending still sounds like an unanswered question, which I'm happy with. The second bar's fingering is still tangly, so I've pencilled a note to slow down there. The three-note hum keeps its question mark."
+      "2026-12-13 morning: Played Open Question once more on the library piano. The F#4 ending still sounds like an unanswered question, which I'm happy with. The second bar's fingering is still tangly, so I've pencilled a note to slow down there. The three-note hum keeps its question mark.",
+      "2026-12-13 midday: Played Open Question slowly at midday. The F#4 ending still reads as a question, and the slower tempo has made the tangly second bar easier to follow. The three-note hum keeps its question mark."
     ]
   },
   "past_projects": [],
   "life_story": "",
-  "spent_usd": 0.03686,
+  "spent_usd": 0.03802,
   "brain": {
     "features": {
       "place:orchard": {
-        "value": 0.4788,
+        "value": 0.4764,
         "n": 13
       },
       "activity:eat": {
-        "value": 0.4774,
+        "value": 0.475,
         "n": 9
       },
       "topic:frost": {
-        "value": 0.4588,
+        "value": 0.4565,
         "n": 13
       },
       "topic:windfalls": {
-        "value": 0.5016,
+        "value": 0.4991,
         "n": 14
       },
       "topic:songbooks": {
-        "value": 0.4901,
+        "value": 0.4876,
         "n": 1
       },
       "topic:worms": {
-        "value": 0.3971,
+        "value": 0.3951,
         "n": 2
       },
       "topic:chords": {
-        "value": 0.4982,
+        "value": 0.4957,
         "n": 4
       },
       "activity:compose": {
-        "value": 0.4925,
+        "value": 0.49,
         "n": 7
       },
       "topic:songbook": {
-        "value": 0.4028,
+        "value": 0.4008,
         "n": 6
       },
       "topic:wasps": {
-        "value": 0.3969,
+        "value": 0.3949,
         "n": 2
       },
       "activity:explore": {
-        "value": 0.2986,
+        "value": 0.2971,
         "n": 1
       },
       "topic:beetles": {
-        "value": 0.2986,
+        "value": 0.2971,
         "n": 1
       },
       "music:arching": {
-        "value": 0.5001,
+        "value": 0.4976,
         "n": 1
       },
       "music:stepwise": {
-        "value": 0.521,
+        "value": 0.5184,
         "n": 2
       },
       "music:gentle": {
-        "value": 0.4661,
+        "value": 0.4638,
         "n": 4
       },
       "place:library": {
-        "value": 0.4997,
-        "n": 10
+        "value": 0.506,
+        "n": 11
       },
       "activity:play": {
-        "value": 0.5246,
-        "n": 7
+        "value": 0.527,
+        "n": 8
       },
       "topic:piano": {
-        "value": 0.4835,
-        "n": 6
+        "value": 0.4923,
+        "n": 7
       },
       "topic:orchard arch": {
-        "value": 0.5051,
+        "value": 0.5026,
         "n": 1
       },
       "topic:library": {
-        "value": 0.5051,
+        "value": 0.5026,
         "n": 1
       },
       "topic:piano leap": {
-        "value": 0.5168,
+        "value": 0.5142,
         "n": 2
       },
       "topic:afternoon light": {
-        "value": 0.5778,
+        "value": 0.5749,
         "n": 4
       },
       "topic:orchard light": {
-        "value": 0.445,
+        "value": 0.4428,
         "n": 3
       },
       "topic:phrasing": {
-        "value": 0.5102,
+        "value": 0.5076,
         "n": 1
       },
       "topic:trains": {
-        "value": 0.5048,
+        "value": 0.5023,
         "n": 8
       },
       "music:breathing": {
-        "value": 0.5102,
+        "value": 0.5076,
         "n": 1
       },
       "music:arch": {
-        "value": 0.5102,
+        "value": 0.5076,
         "n": 1
       },
       "topic:orchard breath": {
-        "value": 0.5141,
+        "value": 0.5115,
         "n": 2
       },
       "topic:held notes": {
-        "value": 0.4138,
+        "value": 0.4117,
         "n": 2
       },
       "topic:rhythm": {
-        "value": 0.6307,
+        "value": 0.6275,
         "n": 2
       },
       "music:reaching": {
-        "value": 0.4216,
+        "value": 0.4195,
         "n": 2
       },
       "music:held note": {
-        "value": 0.3123,
+        "value": 0.3107,
         "n": 1
       },
       "topic:library light": {
-        "value": 0.5284,
+        "value": 0.5258,
         "n": 2
       },
       "topic:reaching melody": {
-        "value": 0.5284,
+        "value": 0.5258,
         "n": 1
       },
       "topic:hunger": {
-        "value": 0.5297,
-        "n": 2
+        "value": 0.5366,
+        "n": 3
       },
       "topic:piano leaps": {
-        "value": 0.5311,
+        "value": 0.5284,
         "n": 1
       },
       "music:held": {
-        "value": 0.5311,
+        "value": 0.5284,
         "n": 1
       },
       "music:bright": {
-        "value": 0.5311,
+        "value": 0.5284,
         "n": 1
       },
       "topic:platform rattle": {
-        "value": 0.5351,
+        "value": 0.5324,
         "n": 2
       },
       "place:station": {
-        "value": 0.4672,
+        "value": 0.4649,
         "n": 3
       },
       "activity:visit": {
-        "value": 0.5365,
+        "value": 0.5338,
         "n": 1
       },
       "activity:rest": {
-        "value": 0.3235,
+        "value": 0.3219,
         "n": 1
       },
       "topic:platform gaps": {
-        "value": 0.3235,
+        "value": 0.3219,
         "n": 1
       },
       "topic:coal dust": {
-        "value": 0.4326,
+        "value": 0.4304,
         "n": 2
       },
       "topic:rest": {
-        "value": 0.3235,
+        "value": 0.3219,
         "n": 1
       },
       "topic:rests in music": {
-        "value": 0.5432,
+        "value": 0.5405,
         "n": 2
       },
       "music:rests": {
-        "value": 0.5419,
+        "value": 0.5392,
         "n": 1
       },
       "topic:stepping rest": {
-        "value": 0.5473,
+        "value": 0.5446,
         "n": 1
       },
       "topic:birthday": {
-        "value": 0.55,
+        "value": 0.5473,
         "n": 3
       },
       "topic:piano rests": {
-        "value": 0.55,
+        "value": 0.5473,
         "n": 1
       },
       "topic:library dust": {
-        "value": 0.5514,
-        "n": 2
+        "value": 0.5509,
+        "n": 3
       },
       "topic:piano stool": {
-        "value": 0.4431,
+        "value": 0.4409,
         "n": 2
       },
       "topic:quavers": {
-        "value": 0.5528,
+        "value": 0.55,
         "n": 1
       },
       "music:quavers": {
-        "value": 0.5528,
+        "value": 0.55,
         "n": 1
       },
       "music:question": {
-        "value": 0.5528,
+        "value": 0.55,
         "n": 1
       },
       "music:skipping": {
-        "value": 0.5528,
+        "value": 0.55,
         "n": 1
       },
       "topic:open question": {
-        "value": 0.3333,
-        "n": 1
+        "value": 0.4436,
+        "n": 2
       },
       "topic:windy hill": {
-        "value": 0.3333,
+        "value": 0.3316,
         "n": 1
       }
     },
-    "wakeups": 26,
+    "wakeups": 27,
     "week_ago": {}
   }
 }
