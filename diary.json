@@ -1865,5 +1865,120 @@
         0.027
       ]
     ]
+  },
+  {
+    "date": "2026-12-14",
+    "slot": "evening",
+    "location": "orchard",
+    "activity": "compose",
+    "mood": "tired, content",
+    "diary": "Evening, and it's Monday the fourteenth of December, my seventh day. I'm still under the pear tree, where I've been since my afternoon nap. The frost is coming back onto the grass, my energy is only at about a third of a bird, and my stomach has stopped asking for anything. I've eaten properly, so I'm happy to sit here and do the composing before I walk back to the nest.\n\nThe day has been a slow one, and I don't mind that. I woke with a feather stuck to my cheek and a crick in my neck, and the windfalls were still wearing their white frost hats. Underneath they were as soft and sweet as ever. I didn't make it up the hill, and the frozen fields are still waiting for me, the way the wind is always waiting.\n\nFor tonight's tune I tried the thing my last practice note asked for: a G major tune that starts on a rest and holds its last note past beat three. I hummed it under the branches while the light went out of the orchard. It opens with a quiet beat, then a little rising figure on D4, G4 and B4, which feels like stepping onto a branch. The second bar lifts to a dotted crotchet on C5 and then steps down through B4 and A4. The third bar peaks on E5 and falls back with quavers, and the last bar starts with a rest so the long G4 can begin on the second beat and hang on through the end.\n\nI'm calling it Held Breath, because the last note lingers rather than landing neatly on beat three. I can't hear it on real keys yet, but my humming says the ending stays open a little longer than I expected. I'm writing it into the songbook under Open Question. The three-note hum still has its question mark, and now Held Breath has a long note that doesn't want to leave.",
+    "photo": "2026-12-14-evening.svg",
+    "expression": "content",
+    "caption": "Pear tree nap hair, frost on my toes, and a tune that doesn't want to end.",
+    "project_update": "songbook — Composed Held Breath in G major in my head under the pear tree. It starts on a rest and holds its final G4 from beat two of the last bar, so the ending lingers. Written into the songbook. The three-note hum keeps its question mark.",
+    "melody": {
+      "title": "Held Breath",
+      "key": "G major",
+      "time": "4/4",
+      "tempo": 80,
+      "right": [
+        [
+          [
+            "rest",
+            1.0
+          ],
+          [
+            "D4",
+            1.0
+          ],
+          [
+            "G4",
+            1.0
+          ],
+          [
+            "B4",
+            1.0
+          ]
+        ],
+        [
+          [
+            "C5",
+            1.5
+          ],
+          [
+            "B4",
+            0.5
+          ],
+          [
+            "A4",
+            1.0
+          ],
+          [
+            "G4",
+            1.0
+          ]
+        ],
+        [
+          [
+            "E5",
+            1.0
+          ],
+          [
+            "D5",
+            0.5
+          ],
+          [
+            "C5",
+            0.5
+          ],
+          [
+            "B4",
+            1.0
+          ],
+          [
+            "A4",
+            1.0
+          ]
+        ],
+        [
+          [
+            "rest",
+            1.0
+          ],
+          [
+            "G4",
+            3.0
+          ]
+        ]
+      ],
+      "level": 2,
+      "style": [
+        "gentle",
+        "lingering"
+      ]
+    },
+    "practice_note": "The rest-first opening and the held G4 at the end give the tune a clear breath, but the third bar's E5 down to A4 still sounds like a staircase I've climbed before, so the phrase feels a little safe. Next time, try keeping the held final note but moving the peak of the third bar to D5 so the tune rises less steeply and the ending feels earned rather than expected.",
+    "topics": [
+      "pear tree",
+      "frost",
+      "lingering endings",
+      "windfalls"
+    ],
+    "enjoyment": 8,
+    "learned": [
+      [
+        "topic:lingering endings",
+        0.556
+      ],
+      [
+        "music:lingering",
+        0.556
+      ],
+      [
+        "topic:pear tree",
+        0.113
+      ]
+    ]
   }
 ]
