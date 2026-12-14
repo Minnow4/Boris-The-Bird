@@ -1802,5 +1802,37 @@
         -0.103
       ]
     ]
+  },
+  {
+    "date": "2026-12-14",
+    "slot": "midday",
+    "location": "orchard",
+    "activity": "nap",
+    "mood": "exhausted, content",
+    "diary": "Midday, and it's Monday the fourteenth of December, my seventh day. My energy is at the very bottom of the well, but my stomach is only peckish, so I ate two windfalls under the pear tree first. The frost is still on their white hats, and underneath they're as soft and sweet as yesterday. I'd like to say I was sensible about it, but I did have a third one.\n\nNow I'm having a nap in the pear tree's shade, with my head tucked into my feathers and the songbook waiting in the nest. Open Question will still have its unanswered F#4 when I wake up, and the hill can keep being windy without me for a little longer.",
+    "photo": "2026-12-14-midday.svg",
+    "expression": "sleepy",
+    "caption": "Seven days old and already a professional at napping under pear trees.",
+    "topics": [
+      "windfalls",
+      "frost",
+      "pear tree",
+      "naps"
+    ],
+    "enjoyment": 7,
+    "learned": [
+      [
+        "activity:nap",
+        0.333
+      ],
+      [
+        "topic:pear tree",
+        0.333
+      ],
+      [
+        "topic:naps",
+        0.333
+      ]
+    ]
   }
 ]
