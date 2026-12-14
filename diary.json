@@ -1770,5 +1770,37 @@
         0.333
       ]
     ]
+  },
+  {
+    "date": "2026-12-14",
+    "slot": "midday",
+    "location": "orchard",
+    "activity": "rest",
+    "mood": "exhausted, content",
+    "diary": "Midday, and it's Monday the fourteenth of December. I'm seven days old, which is old enough to know that my energy has gone right to the bottom of the well. I came down to the orchard for a windfall or two, since my stomach is only peckish, and the frost is still on the apple hats. Underneath they're as soft and sweet as ever, and I'm pleased to report that I've eaten properly before any of my other plans.\n\nNow I'm going to take a nap under the pear tree, because my eyelids have stopped negotiating and started closing. The songbook will keep its tunes, and Open Question will still be waiting for its unanswered F#4 when I wake up. The hill can wait a little longer too. It's been there all week, and I suspect it will still be windy when I'm rested.",
+    "photo": "2026-12-14-midday.svg",
+    "expression": "sleepy",
+    "caption": "Seven days old, one windfall in, and already losing the argument with my eyelids under the pear tree.",
+    "topics": [
+      "windfalls",
+      "frost",
+      "sleep",
+      "the hill"
+    ],
+    "enjoyment": 6,
+    "learned": [
+      [
+        "topic:sleep",
+        0.111
+      ],
+      [
+        "topic:the hill",
+        0.111
+      ],
+      [
+        "activity:rest",
+        -0.103
+      ]
+    ]
   }
 ]
