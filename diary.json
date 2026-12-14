@@ -1834,5 +1834,36 @@
         0.333
       ]
     ]
+  },
+  {
+    "date": "2026-12-14",
+    "slot": "afternoon",
+    "location": "orchard",
+    "activity": "eat",
+    "mood": "hungry, joyful",
+    "diary": "Afternoon, and it's Monday the fourteenth of December, my seventh day. I woke under the pear tree with a crick in my neck and a feather stuck to my cheek, which I've decided is a sign of a good nap. The frost is still on the windfall hats, and I've been pecking through them for a while now. My stomach has stopped making train noises and started making lunch noises, which is a much better sound.\n\nMy energy is still low, so I'm eating slowly and sitting in the thin winter sun between bites. The songbook is waiting in the nest with Open Question and Answer Halfway still asking their questions. The hill can wait a little longer. I suspect it will be just as windy tomorrow, and I'll be a bit less crumpled.",
+    "photo": "2026-12-14-afternoon.svg",
+    "expression": "content",
+    "caption": "Crumbs on my beak and frost on my hat. Windfall afternoon.",
+    "topics": [
+      "windfalls",
+      "frost",
+      "naps"
+    ],
+    "enjoyment": 8,
+    "learned": [
+      [
+        "topic:naps",
+        0.112
+      ],
+      [
+        "topic:frost",
+        0.029
+      ],
+      [
+        "place:orchard",
+        0.027
+      ]
+    ]
   }
 ]
