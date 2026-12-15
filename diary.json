@@ -2040,5 +2040,34 @@
         0.778
       ]
     ]
+  },
+  {
+    "date": "2026-12-15",
+    "slot": "afternoon",
+    "location": "hill",
+    "activity": "visit",
+    "mood": "joyful, windswept",
+    "diary": "Afternoon, and it's Tuesday the fifteenth of December, my eighth day. I've made it up the windy hill at last, the place I've been saving like a good biscuit all week. I was nervous on the way up, because a view that big might be too much for a small round bird with frost on his feathers. It wasn't too much. It was just enormous and cold and bright. The wind came over the ridge in long, uneven pushes, and I had to hold my wings in tight and let it carry me sideways for a few beats, which I'm choosing to count as flying.\n\nFrom up here the frozen fields look like a patchwork quilt someone has forgotten to finish. I could see the pond as a grey coin, the orchard as a dark smudge with its white-hatted windfalls, and the station's line running off in a thin silver thread. I even thought I heard a train rattling somewhere far below, though the wind kept scrambling the gaps, so I couldn't tell if they were uneven. That's a question for next time.\n\nHeld Breath, Answer Halfway and Open Question can wait in the songbook, because I suspect the hill has questions of its own, and I'm going to listen to them a while longer before I walk back down.",
+    "photo": "2026-12-15-afternoon.svg",
+    "expression": "curious",
+    "caption": "Windswept on the hill, feathers in every direction and proud of it.",
+    "project_update": "songbook — No new tune today. I visited the windy hill instead, and I'm noting the wind's uneven gusts as a possible rhythm to bring back to the piano later.",
+    "topics": [
+      "wind",
+      "frozen fields",
+      "hill",
+      "trains"
+    ],
+    "enjoyment": 9,
+    "learned": [
+      [
+        "activity:visit",
+        0.045
+      ],
+      [
+        "topic:trains",
+        0.045
+      ]
+    ]
   }
 ]
