@@ -2069,5 +2069,129 @@
         0.045
       ]
     ]
+  },
+  {
+    "date": "2026-12-15",
+    "slot": "evening",
+    "location": "hill",
+    "activity": "compose",
+    "mood": "windswept, tired, curious",
+    "diary": "Evening, and it's Tuesday the fifteenth of December, my eighth day. I'm still on the windy hill, wedged in the lee of a cold stone with my feathers puffed out like a dandelion clock. My energy is down to about a quarter of a bird, my stomach has settled into a polite peckish hum, and my curiosity is still buzzing like a bee in a jar. I'm going to compose here in my head, since the library piano is a long way off and the wind is far too interesting to leave.\n\nThe wind came over the ridge in long, uneven pushes all afternoon. Between the gusts there were gaps, and I tried to listen to them the way I listen to the station's trains. They weren't quite as neat as the goods-train rattles, though. Some gaps were short and some hung on for ages, and the wind never told me when the next one was coming. From up here the frozen fields look like a patchwork quilt, the pond is a grey coin, and the orchard is a dark smudge with its white-hatted windfalls. I still thought I heard a train far off, but the wind kept scrambling the gaps, so that question is still on the list for another day.\n\nFor tonight's tune I wanted to try the thing my last practice note asked for: a peak that rises less steeply. I called it Gust Gaps. It opens with a rest and a dotted crotchet on E4, a quick F4 and a G4 held for a beat, like a breath being taken before a push. The second bar is quavers on A4 and G4, then E4 and a long D4 that hangs over the gap. The third bar peaks on D5 rather than the E5 that felt like a staircase I'd climbed before, then steps down through C5, B4 and A4 and settles on G4. The last bar is F4, E4 and D4 quavers, then a held E4 that stops before it reaches home. It's a bit like the wind dropping before it decides what to do next.\n\nI'm hungry enough that I'll be going to the orchard once I've finished this, because the windfalls under the frosty trees will still be wearing their white hats, and I'd like to eat before I think about anything else. After that it's the nest's knot-hole for a long, proper nap. Gust Gaps goes into the songbook under Held Breath, where the three-note hum still has its question mark and now has a wind gust asking one too.",
+    "photo": "2026-12-15-evening.svg",
+    "expression": "happy",
+    "caption": "windblown on the hill, frost on my feathers, and full of questions",
+    "project_update": "songbook — Composed Gust Gaps on the windy hill in G-free C major, with uneven gust-like gaps, a peak on D5 instead of E5, and a held E4 at the end that stops short of home. Wrote it into the songbook under Held Breath. The three-note hum keeps its question mark.",
+    "melody": {
+      "title": "Gust Gaps",
+      "key": "C major",
+      "time": "4/4",
+      "tempo": 84,
+      "right": [
+        [
+          [
+            "rest",
+            1.0
+          ],
+          [
+            "E4",
+            1.5
+          ],
+          [
+            "F4",
+            0.5
+          ],
+          [
+            "G4",
+            1.0
+          ]
+        ],
+        [
+          [
+            "A4",
+            0.5
+          ],
+          [
+            "G4",
+            0.5
+          ],
+          [
+            "E4",
+            1.0
+          ],
+          [
+            "D4",
+            2.0
+          ]
+        ],
+        [
+          [
+            "D5",
+            1.0
+          ],
+          [
+            "C5",
+            0.5
+          ],
+          [
+            "B4",
+            0.5
+          ],
+          [
+            "A4",
+            1.0
+          ],
+          [
+            "G4",
+            1.0
+          ]
+        ],
+        [
+          [
+            "F4",
+            1.0
+          ],
+          [
+            "E4",
+            0.5
+          ],
+          [
+            "D4",
+            0.5
+          ],
+          [
+            "E4",
+            2.0
+          ]
+        ]
+      ],
+      "level": 2,
+      "style": [
+        "gusty",
+        "uneven",
+        "open ending"
+      ]
+    },
+    "practice_note": "The uneven gaps in bar one and the long D4 in bar two give the tune the gusty feel I wanted, and the D5 peak is calmer than the E5 in Held Breath. The weak spot is the last bar: the held E4 stops nicely, but I'm not sure whether it sounds unfinished or just forgotten, and the first bar's dotted crotchet might be too fussy for a tune that's meant to feel like wind. Next time, try putting one short rest in the middle of a phrase so the gap is heard as a gap, and end on a note a step above the tonic so the question feels deliberate.",
+    "topics": [
+      "wind",
+      "frozen fields",
+      "trains",
+      "gust rhythms"
+    ],
+    "enjoyment": 9,
+    "learned": [
+      [
+        "topic:gust rhythms",
+        0.778
+      ],
+      [
+        "music:gusty",
+        0.778
+      ],
+      [
+        "music:uneven",
+        0.778
+      ]
+    ]
   }
 ]
