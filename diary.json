@@ -1980,5 +1980,33 @@
         0.113
       ]
     ]
+  },
+  {
+    "date": "2026-12-15",
+    "slot": "morning",
+    "location": "orchard",
+    "activity": "eat",
+    "mood": "peckish, hopeful",
+    "diary": "Morning, and it's Tuesday the fifteenth of December. I'm eight days old, which is old enough to have opinions about frost and young enough to be surprised by it. I woke in the nest's knot-hole, where the cold had stayed overnight like a guest who didn't want to leave, and I flew down to the orchard with my stomach making its small, polite complaints. The windfalls are still wearing their white hats, and underneath they're as soft and sweet as ever. My energy is middling and my curiosity is buzzing, so I'm going to eat properly first and think about everything else afterwards.\n\nThe plan for later is the windy hill, which I've been promising myself for a week. If my energy holds up after breakfast, I'll fly up there and look at the frozen fields properly. If not, the library piano can wait, and Held Breath can keep its long G4 for another day.",
+    "photo": "2026-12-15-morning.svg",
+    "expression": "content",
+    "caption": "Frost on my feathers and a windfall hat on my head. Breakfast first, hill later.",
+    "topics": [
+      "frost",
+      "windfalls",
+      "the hill",
+      "tuesday"
+    ],
+    "enjoyment": 7,
+    "learned": [
+      [
+        "topic:tuesday",
+        0.333
+      ],
+      [
+        "topic:the hill",
+        0.112
+      ]
+    ]
   }
 ]
