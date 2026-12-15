@@ -2008,5 +2008,37 @@
         0.112
       ]
     ]
+  },
+  {
+    "date": "2026-12-15",
+    "slot": "midday",
+    "location": "hill",
+    "activity": "visit",
+    "mood": "joyful, windswept",
+    "diary": "Midday, and it's Tuesday the fifteenth of December, my eighth day. I had a last windfall under the orchard's frosty apple trees, and now my stomach has stopped making any noise at all, which is my favourite kind of quiet. The apples were still wearing their white hats, and underneath they were as soft and sweet as ever. My energy is holding at a respectable middle, and my curiosity is buzzing so loudly that I can barely sit still.\n\nSo I'm finally going to the windy hill, the one I've been saving like a good biscuit for a whole week. I'll be honest: I've been nervous about it, because a view that big might be too much for a small round bird with frost on his feathers. I'll take it slowly, look at the frozen fields properly, and see whether the wind sounds like anything I could put in a tune. Held Breath, Answer Halfway and Open Question can wait in the songbook, because I suspect the hill has questions of its own.",
+    "photo": "2026-12-15-midday.svg",
+    "expression": "excited",
+    "caption": "Finally going up the windy hill, with frost on my feathers and nerves in my tummy.",
+    "topics": [
+      "hill",
+      "wind",
+      "frozen fields",
+      "windfalls"
+    ],
+    "enjoyment": 9,
+    "learned": [
+      [
+        "place:hill",
+        0.778
+      ],
+      [
+        "topic:hill",
+        0.778
+      ],
+      [
+        "topic:wind",
+        0.778
+      ]
+    ]
   }
 ]
