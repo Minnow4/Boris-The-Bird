@@ -2258,5 +2258,37 @@
         0.03
       ]
     ]
+  },
+  {
+    "date": "2026-12-16",
+    "slot": "afternoon",
+    "location": "orchard",
+    "activity": "eat",
+    "mood": "content, peckish",
+    "diary": "Midday, and it's Wednesday the sixteenth of December, my ninth day. I slept on the hill, but my stomach wasn't willing to wait any longer, so I've flown down to the orchard. The frost is still on the windfall hats, and underneath they're as soft and sweet as ever. The hill's wind has gone quiet, so the only gusts I'm hearing today are the ones in my stomach, which is a fair trade. My energy is middling, my curiosity is still buzzing, and my happiness is high.\n\nI'm going to eat properly before I think about tunes. Gust Gaps is waiting in my head, and I'll try it on the library piano once my crop is full and my feathers have stopped puffing out. A robin has just landed on the next branch to watch me, so I'm pretending to be very interested in the grass.",
+    "photo": "2026-12-16-afternoon.svg",
+    "expression": "content",
+    "caption": "Frost on my feathers, windfall on my beak, and a robin judging my table manners.",
+    "topics": [
+      "frost",
+      "windfalls",
+      "wind gusts",
+      "robins"
+    ],
+    "enjoyment": 8,
+    "learned": [
+      [
+        "topic:robins",
+        0.556
+      ],
+      [
+        "topic:frost",
+        0.027
+      ],
+      [
+        "place:orchard",
+        0.021
+      ]
+    ]
   }
 ]
