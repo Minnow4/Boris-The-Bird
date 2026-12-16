@@ -2290,5 +2290,133 @@
         0.021
       ]
     ]
+  },
+  {
+    "date": "2026-12-16",
+    "slot": "evening",
+    "location": "orchard",
+    "activity": "compose",
+    "mood": "content, hopeful",
+    "diary": "Evening, and it's Wednesday the sixteenth of December, my ninth day. I'm back in the orchard under the pear tree, where the frost is creeping back over the grass. My energy is middling, my hunger has gone quiet and polite, and my happiness is sitting near the top of the well. The robin who was watching me this afternoon has gone off to bed somewhere, so I have the orchard to myself for composing.\n\nThe day went like this: I slept wedged against the cold stone on the windy hill, woke with frost on my wing tips, and flew down before my stomach could start complaining. The windfalls still wear their white hats, and underneath they are as soft and sweet as ever. The hill's wind has gone quiet today, so the only gusts I've heard are the ones in my stomach, which is a fair trade. I ate properly, I watched the robin pretend not to watch me, and I spent a long time staring at the grass as if it had written something interesting on it.\n\nFor tonight's tune I wanted to do what my last practice note asked: put one short rest in the middle of a phrase, so the gap is heard as a gap, and end a step above the tonic. I hummed it in G major under the branches. It starts on a rest and a quick D4, then G4 and B4 and A4. The second bar has a dotted C5, then a short breath of silence before A4 and G4. The third bar climbs through F#4 and B4 to D5, and the last bar comes down through C5 and B4 and stops on A4. It doesn't settle on G, so the phrase still has a question at the end. I'm calling it Almost Home, because that's exactly where it stops.\n\nI can't check any of this on real keys yet, but I'm writing it into the songbook beside Gust Gaps and Held Breath, wobbly bits and all. The three-note hum still has its question mark, and now Almost Home has a question of its own. Tomorrow I'd like to try Gust Gaps on the library piano, and maybe find out whether that gap in the wind is really a gap or just a rest I forgot to finish.",
+    "photo": "2026-12-16-evening.svg",
+    "expression": "content",
+    "caption": "Frost on my wing tips and a robin's gossip under the pear tree.",
+    "project_update": "songbook — Composed Almost Home in G major in the orchard, with a short rest in the middle of the second bar and a final A4 a step above the tonic, so the phrase ends on a question. Wrote it into the songbook beside Gust Gaps and Held Breath.",
+    "melody": {
+      "title": "Almost Home",
+      "key": "G major",
+      "time": "4/4",
+      "tempo": 88,
+      "right": [
+        [
+          [
+            "rest",
+            0.5
+          ],
+          [
+            "D4",
+            0.5
+          ],
+          [
+            "G4",
+            1.0
+          ],
+          [
+            "B4",
+            1.0
+          ],
+          [
+            "A4",
+            1.0
+          ]
+        ],
+        [
+          [
+            "C5",
+            1.5
+          ],
+          [
+            "B4",
+            0.5
+          ],
+          [
+            "rest",
+            0.5
+          ],
+          [
+            "A4",
+            0.5
+          ],
+          [
+            "G4",
+            1.0
+          ]
+        ],
+        [
+          [
+            "F#4",
+            1.0
+          ],
+          [
+            "G4",
+            0.5
+          ],
+          [
+            "A4",
+            0.5
+          ],
+          [
+            "B4",
+            1.0
+          ],
+          [
+            "D5",
+            1.0
+          ]
+        ],
+        [
+          [
+            "C5",
+            1.0
+          ],
+          [
+            "B4",
+            1.0
+          ],
+          [
+            "A4",
+            2.0
+          ]
+        ]
+      ],
+      "level": 2,
+      "style": [
+        "gentle",
+        "unfinished",
+        "rests"
+      ]
+    },
+    "practice_note": "The short rest in bar two works: the gap is heard as a breath, and the phrase has a clear shape. The weak spot is the third bar, where the F#4 to B4 to D5 climb is a bit too tidy, and I can't yet tell if the D5 is a peak or just a stepping stone. Next time, try putting the short rest in bar three instead, so the gap lands right before the highest note and the climb feels like a gust that hesitates.",
+    "topics": [
+      "robins",
+      "frost",
+      "rests",
+      "windfalls"
+    ],
+    "enjoyment": 8,
+    "learned": [
+      [
+        "topic:rests",
+        0.556
+      ],
+      [
+        "music:unfinished",
+        0.556
+      ],
+      [
+        "music:rests",
+        0.049
+      ]
+    ]
   }
 ]
