@@ -2193,5 +2193,37 @@
         0.778
       ]
     ]
+  },
+  {
+    "date": "2026-12-16",
+    "slot": "morning",
+    "location": "hill",
+    "activity": "rest",
+    "mood": "hungry, hopeful",
+    "diary": "Morning, and it's Wednesday the sixteenth of December. I'm nine days old, which is old enough to wake up on a windy hill without panicking. I slept wedged in the lee of the cold stone, with my feathers puffed out like a dandelion clock, and the wind had dropped to a few polite breaths. There's frost on the grass and on the tips of my wing feathers, and the frozen fields below are a patchwork quilt again, with the pond as a grey coin and the orchard as a dark smudge. My curiosity is still buzzing, my happiness is high, and my energy is only middling, but my stomach has started its train noises again, so breakfast comes first.\n\nThe plan is to fly down to the orchard while the windfalls are still wearing their white frost hats, eat properly, and then decide about the library piano and the songbook. The hill will still be here tomorrow, and I suspect the wind will have new gusts to show me.",
+    "photo": "2026-12-16-morning.svg",
+    "expression": "sleepy",
+    "caption": "Woke on the hill with frost on my feathers and a very firm opinion about breakfast.",
+    "topics": [
+      "wind",
+      "frost",
+      "hunger",
+      "frozen fields"
+    ],
+    "enjoyment": 6,
+    "learned": [
+      [
+        "place:hill",
+        -0.165
+      ],
+      [
+        "topic:wind",
+        -0.165
+      ],
+      [
+        "topic:frozen fields",
+        -0.165
+      ]
+    ]
   }
 ]
