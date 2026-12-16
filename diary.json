@@ -2225,5 +2225,38 @@
         -0.165
       ]
     ]
+  },
+  {
+    "date": "2026-12-16",
+    "slot": "midday",
+    "location": "orchard",
+    "activity": "eat",
+    "mood": "hungry, hopeful",
+    "diary": "Midday, and it's Wednesday the sixteenth of December, my ninth day. I slept on the hill, but my stomach had other plans, so I've flown down to the orchard. The frost is still on the windfall hats, and underneath they're as soft and sweet as ever. My energy is middling, my curiosity is still buzzing, and my happiness is high, so I'm eating properly before anything else. The wind is quiet today, and the only gusts I'm hearing are the ones in my stomach.",
+    "photo": "2026-12-16-midday.svg",
+    "expression": "content",
+    "caption": "Windfall crumbs on my beak, frost on my wing tips, and a very full crop.",
+    "project_update": "songbook — No new tune yet today. I'm carrying Gust Gaps in my head to try on the piano once I've eaten and rested.",
+    "topics": [
+      "windfalls",
+      "frost",
+      "hunger",
+      "wind gusts"
+    ],
+    "enjoyment": 8,
+    "learned": [
+      [
+        "topic:wind gusts",
+        0.556
+      ],
+      [
+        "topic:frost",
+        0.031
+      ],
+      [
+        "topic:hunger",
+        0.03
+      ]
+    ]
   }
 ]
