@@ -2462,5 +2462,38 @@
         0.556
       ]
     ]
+  },
+  {
+    "date": "2026-12-17",
+    "slot": "afternoon",
+    "location": "library",
+    "activity": "compose",
+    "mood": "curious, content",
+    "diary": "Afternoon, and it's Thursday the seventeenth of December, my tenth day. The library windows have gone the colour of weak tea, and the dust sheet on the upright piano has slipped sideways, as if it's trying to see what I'm up to. My stomach is full of frosty windfalls, so I'm not hungry at all. My energy is steady, and my curiosity has been buzzing since the morning.\n\nI spent the midday practice on Gust Gaps and Almost Home, so this time I wanted to try something new. I've called it Lamplight at Four, because the library lamps came on at exactly that hour and the room suddenly felt like a little brown nest. The tune starts on a rest and then a quick C4, E4 and G4, like someone switching on a light. The second bar holds a long E4, then steps down to D4 and C4. The third bar climbs to A4 and falls back through G4 to F4, and the last bar lands on C5 and stays there for a moment before it lets go. I can't check the notes on real keys yet, but I'm writing them into the songbook under Almost Home, with a small pencil note that the last bar might be too pleased with itself. The three-note hum still has its question mark, and now the lamp has one too.",
+    "photo": "2026-12-17-afternoon.svg",
+    "expression": "happy",
+    "caption": "Lamp on, dust sheet askew, very pleased with myself.",
+    "project_update": "songbook — Composed Lamplight at Four in C major on the library piano, starting on a rest and ending on a held C5. Wrote it into the songbook beside Almost Home with a note that the last bar may be too pleased with itself.",
+    "topics": [
+      "piano",
+      "lamplight",
+      "dust sheets",
+      "winter afternoons"
+    ],
+    "enjoyment": 8,
+    "learned": [
+      [
+        "topic:lamplight",
+        0.556
+      ],
+      [
+        "topic:dust sheets",
+        0.556
+      ],
+      [
+        "topic:winter afternoons",
+        0.556
+      ]
+    ]
   }
 ]
