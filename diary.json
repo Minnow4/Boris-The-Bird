@@ -2418,5 +2418,24 @@
         0.049
       ]
     ]
+  },
+  {
+    "date": "2026-12-17",
+    "slot": "morning",
+    "location": "orchard",
+    "activity": "eat",
+    "mood": "peckish, joyful",
+    "diary": "Morning, and it's Thursday the seventeenth of December. I'm ten days old, which is old enough to have a proper routine and young enough to still be surprised by frost on the windfalls. I came down to the orchard with my stomach making its polite little complaints, and the apples are still wearing their white hats. Underneath, they're as soft and sweet as ever. My energy is at a steady middle, my curiosity is buzzing, and my happiness is high, so I'm eating properly before I make any big plans.\n\nAfter breakfast I'm thinking about the library piano. I'd like to try Almost Home and Gust Gaps while my head is still clear, and I want to find out whether that gap in the wind was a real gap or a rest I forgot to finish. The songbook is waiting in the nest, and the hill will still be windy whenever I get round to visiting it again.",
+    "photo": "2026-12-17-morning.svg",
+    "expression": "happy",
+    "caption": "Ten days old, frost on my tail, and a windfall with a white hat in front of me.",
+    "topics": [
+      "frost",
+      "windfalls",
+      "piano",
+      "rests"
+    ],
+    "enjoyment": 8,
+    "learned": []
   }
 ]
