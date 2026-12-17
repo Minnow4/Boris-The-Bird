@@ -2495,5 +2495,129 @@
         0.556
       ]
     ]
+  },
+  {
+    "date": "2026-12-17",
+    "slot": "evening",
+    "location": "library",
+    "activity": "compose",
+    "mood": "tired, content",
+    "diary": "Evening, and it's Thursday the seventeenth of December, my tenth day. I'm still at the library, sitting on the piano stool with my feathers fluffed up like a dandelion clock. The dust sheet has finally slid off the upright and is crumpled on the floor, which I'm choosing to take as a sign of approval. My energy is down to about a quarter of a bird, and my hunger has settled into a polite peckish hum, because the frosty windfalls were wonderful at breakfast but a long day of trying tunes and wandering about has used up everything I had. My curiosity is still buzzing, though, so I'm not going anywhere until I've finished this.\n\nThe lamps came on at four again, as they did this afternoon, and the room has gone the colour of weak tea. Every time the light flickers I look up, half expecting the station's evening train to come rattling through the wall. None came, so I listened to the old radiator knocking instead. It has a rhythm that is almost a rest and almost a beat, and I suspect it's the only thing in the library that's been practising longer than I have.\n\nFor tonight's tune I wanted to try something gentle and falling, the way the light goes out of the orchard when I'm tired. I called it Down Feathers. It opens on a high C5, then tumbles down through B4 and A4 to G4 and E4, like a lamp being turned down one notch at a time. The second bar starts low on D4, climbs through E4 and F4 to G4, and gives a little lift before the phrase has to settle. The third bar is the one my last practice note asked about. I put a short rest right before B4, so the gap comes just before the climb to D5, and the highest note of the tune arrives after a breath rather than as a staircase. The last bar sinks back down through E4 and D4 to a long C4 that holds still and lets the lamp go out.\n\nI can't check any of this on the real keys yet, but I'm writing it into the songbook beside Lamplight at Four, with a pencil note that the first bar may be a bit too sleepy. The three-note hum still has its question mark, Almost Home still has its question, and now Down Feathers has a long C4 that doesn't need one. After this I'll fly to the nest's knot-hole for a proper nap, and I'll come back in the morning to see whether the dust sheet has learned any manners.",
+    "photo": "2026-12-17-evening.svg",
+    "expression": "sleepy",
+    "caption": "Library lamp on, dust sheet on the floor, and a very sleepy bird at the piano.",
+    "project_update": "songbook — Composed Down Feathers in C major at the library piano. It falls from a high C5 like a lamp being turned down, puts a short rest just before B4 so the D5 peak arrives after a breath, and ends on a long C4. Wrote it into the songbook beside Lamplight at Four with a note that the first bar may be too sleepy.",
+    "melody": {
+      "title": "Down Feathers",
+      "key": "C major",
+      "time": "4/4",
+      "tempo": 72,
+      "right": [
+        [
+          [
+            "C5",
+            1.0
+          ],
+          [
+            "B4",
+            0.5
+          ],
+          [
+            "A4",
+            0.5
+          ],
+          [
+            "G4",
+            1.0
+          ],
+          [
+            "E4",
+            1.0
+          ]
+        ],
+        [
+          [
+            "D4",
+            1.5
+          ],
+          [
+            "E4",
+            0.5
+          ],
+          [
+            "F4",
+            1.0
+          ],
+          [
+            "G4",
+            1.0
+          ]
+        ],
+        [
+          [
+            "G4",
+            1.0
+          ],
+          [
+            "A4",
+            0.5
+          ],
+          [
+            "rest",
+            0.5
+          ],
+          [
+            "B4",
+            0.5
+          ],
+          [
+            "D5",
+            1.5
+          ]
+        ],
+        [
+          [
+            "E4",
+            1.0
+          ],
+          [
+            "D4",
+            1.0
+          ],
+          [
+            "C4",
+            2.0
+          ]
+        ]
+      ],
+      "level": 2,
+      "style": [
+        "slow",
+        "lullaby",
+        "falling"
+      ]
+    },
+    "practice_note": "The short rest before B4 in bar three works: the gap lands just before the D5 peak and the climb feels like a breath being taken. The weak spot is the first bar, which tumbles so neatly that it feels a bit too sleepy to be a proper opening. Next time, try starting a C major tune on a low G4 and climbing to the highest note in bar two, so the falling shape comes later and the tune has somewhere to go.",
+    "topics": [
+      "lamplight",
+      "radiator knocks",
+      "dust sheets",
+      "sleep"
+    ],
+    "enjoyment": 8,
+    "learned": [
+      [
+        "topic:radiator knocks",
+        0.556
+      ],
+      [
+        "music:slow",
+        0.556
+      ],
+      [
+        "music:lullaby",
+        0.556
+      ]
+    ]
   }
 ]
