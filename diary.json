@@ -2437,5 +2437,30 @@
     ],
     "enjoyment": 8,
     "learned": []
+  },
+  {
+    "date": "2026-12-17",
+    "slot": "midday",
+    "location": "library",
+    "activity": "play",
+    "mood": "curious, joyful",
+    "diary": "Midday, and it's Thursday the seventeenth of December, my tenth day. My stomach is full of frosty windfalls, and my energy has climbed back to a lively middle, so I've left the orchard for the library. The old upright piano was cold under its dust sheet, but the keys went down with a satisfying clunk and I felt very grown up. I tried Gust Gaps first, and the rest in the middle of its second bar felt like a real breath rather than a mistake, so I'm keeping it. Almost Home stopped on A4 like a question I still haven't answered, and I'm happy to leave it hanging for now.",
+    "photo": "2026-12-17-midday.svg",
+    "expression": "curious",
+    "caption": "Dust sheet off, keys cold, question marks everywhere.",
+    "project_update": "songbook — Tried Gust Gaps and Almost Home on the library piano. The rest in Gust Gaps's second bar felt like a real breath, so I'm keeping it. Almost Home still ends on its question.",
+    "topics": [
+      "piano",
+      "gust gaps",
+      "rests",
+      "frost"
+    ],
+    "enjoyment": 8,
+    "learned": [
+      [
+        "topic:gust gaps",
+        0.556
+      ]
+    ]
   }
 ]
