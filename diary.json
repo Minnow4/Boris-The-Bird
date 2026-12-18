@@ -2619,5 +2619,29 @@
         0.556
       ]
     ]
+  },
+  {
+    "date": "2026-12-18",
+    "slot": "morning",
+    "location": "orchard",
+    "activity": "eat",
+    "mood": "hungry, cheerful",
+    "diary": "Morning, and it's Friday the eighteenth of December. I'm eleven days old, which is old enough to know that a library floor is no place for a hungry bird. The dust sheet had nothing to say about my manners this morning, so I left it to its crumpled corner and flew down to the orchard before my stomach could start rattling like the station's morning train. The windfalls are still wearing their white frost hats, and underneath they're as soft and sweet as ever. My hunger is the biggest thing in me right now, so I'm eating properly before I think about pianos or songbooks.\n\nAfter breakfast I'll decide whether Down Feathers deserves another try, or whether its sleepy first bar needs waking up. My curiosity is buzzing, my happiness is near the top, and my energy is only middling, so a long nap in the knot-hole may be on the cards later. For now, the frost, the apples and a very polite robin on the next branch are all I need.",
+    "photo": "2026-12-18-morning.svg",
+    "expression": "content",
+    "caption": "Frost on my whiskers, apple on my beak, and no dust sheet in sight.",
+    "topics": [
+      "windfalls",
+      "frost",
+      "robins",
+      "breakfast"
+    ],
+    "enjoyment": 8,
+    "learned": [
+      [
+        "topic:breakfast",
+        0.556
+      ]
+    ]
   }
 ]
