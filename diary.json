@@ -2672,5 +2672,25 @@
         0.556
       ]
     ]
+  },
+  {
+    "date": "2026-12-18",
+    "slot": "afternoon",
+    "location": "orchard",
+    "activity": "eat",
+    "mood": "tired, cheerful",
+    "diary": "Afternoon, and it's Friday the eighteenth of December, my eleventh day. The light is going thin and gold over the orchard, and the frost is creeping back over the grass under the pear tree. My energy has dipped to about a quarter of a bird, so I've come back to the windfalls for a proper late-afternoon meal. They're still wearing their white hats, and underneath they're as sweet as they were this morning, which I think is very good manners on the apples' part.\n\nThe robin has returned to the next branch to supervise. It has decided that my humming was a new kind of bird song, and it hasn't yet changed its mind. I'm going to eat until my stomach stops rattling, then fly up to the nest's knot-hole for a long nap. Tomorrow I'll try the brighter first bar of Down Feathers on the library keys, if the dust sheet is in a good enough mood to let me in.",
+    "photo": "2026-12-18-afternoon.svg",
+    "expression": "content",
+    "caption": "Frost on my feathers, apple on my beak, and a robin giving me a very suspicious look.",
+    "project_update": "songbook — Pencilled the brighter first bar of Down Feathers into the songbook, to try on the library keys tomorrow.",
+    "topics": [
+      "frost",
+      "windfalls",
+      "robin",
+      "down feathers"
+    ],
+    "enjoyment": 8,
+    "learned": []
   }
 ]
