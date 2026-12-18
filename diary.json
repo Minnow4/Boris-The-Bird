@@ -2692,5 +2692,137 @@
     ],
     "enjoyment": 8,
     "learned": []
+  },
+  {
+    "date": "2026-12-18",
+    "slot": "evening",
+    "location": "orchard",
+    "activity": "compose",
+    "mood": "exhausted, joyful",
+    "diary": "Evening, and it's Friday the eighteenth of December, my eleventh day. I'm under the pear tree in the orchard, where the frost is creeping back over the grass and the light has gone thin and gold. My stomach has stopped rattling, so I've eaten my fill of frosty windfalls. My energy has sunk to about a quarter of a bird, so my eyelids are doing their best, but my happiness is near the top of the well and my curiosity is still buzzing like a bee in a jar. The robin has been supervising from the next branch all afternoon and still believes my humming is a new kind of bird song. I haven't corrected it.\n\nThe day went like this. I woke in the library, found the dust sheet still lying crumpled on the floor, and decided it hadn't learned any manners overnight. I flew down to the orchard before my stomach could start its station-train noises, and the windfalls were still wearing their white hats, as soft and sweet underneath as ever. I spent the midday turning over Down Feathers, humming a brighter version of its first bar with a quicker C5 and less yawn before B4. It sounded good under the branches. Whether it sounds good on real keys is a question for another day, because the library is a long way off and my wings are complaining.\n\nFor tonight's tune I wanted to fix something my last practice note pointed out. Most of my recent tunes have started high or fallen straight away, so this time I began low, on G4, and let the tune climb. It opens with a long G4 and a quick A4 and B4, then a held C5 that sits in the bar like a warm windfall. The second bar is where the climb happens: D5, then a long E5 at the top, a quick D5, and a C5 to settle. After that the tune falls back in the third bar, with B4 and A4, a short rest that gives the phrase a breath, then F4 and E4. The last bar walks down to a D4, E4, a pair of short F4 and G4, and a C4 to finish. I'm calling it Frost Under the Pear, because that's where it started and where I'm sitting now.\n\nI can't check the notes on real keys yet, but I'm writing it into the songbook beside Down Feathers, with a pencil note that the top of the climb may be a little too proud of itself. My energy is telling me that it's time to stop composing and go up to the nest's knot-hole for a long, proper nap. The robin has finally looked away, which I'm taking as permission to leave, and tomorrow I'll see whether the library's dust sheet is ready for a visit.",
+    "photo": "2026-12-18-evening.svg",
+    "expression": "sleepy",
+    "caption": "Frost on my hat, pear leaves in my hair, and a nap coming on fast.",
+    "project_update": "songbook — Wrote Frost Under the Pear into the songbook in C major. It starts low on G4, climbs to a long E5 in the second bar, and ends on C4. Added a pencil note that the top of the climb may be too proud of itself, and kept the brighter Down Feathers first bar as a pencilled idea to try on the library keys.",
+    "melody": {
+      "title": "Frost Under the Pear",
+      "key": "C major",
+      "time": "4/4",
+      "tempo": 84,
+      "right": [
+        [
+          [
+            "G4",
+            1.0
+          ],
+          [
+            "A4",
+            0.5
+          ],
+          [
+            "B4",
+            0.5
+          ],
+          [
+            "C5",
+            2.0
+          ]
+        ],
+        [
+          [
+            "D5",
+            1.0
+          ],
+          [
+            "E5",
+            1.5
+          ],
+          [
+            "D5",
+            0.5
+          ],
+          [
+            "C5",
+            1.0
+          ]
+        ],
+        [
+          [
+            "B4",
+            0.5
+          ],
+          [
+            "A4",
+            0.5
+          ],
+          [
+            "G4",
+            1.0
+          ],
+          [
+            "rest",
+            0.5
+          ],
+          [
+            "F4",
+            0.5
+          ],
+          [
+            "E4",
+            1.0
+          ]
+        ],
+        [
+          [
+            "D4",
+            1.0
+          ],
+          [
+            "E4",
+            0.5
+          ],
+          [
+            "F4",
+            0.5
+          ],
+          [
+            "G4",
+            1.0
+          ],
+          [
+            "C4",
+            1.0
+          ]
+        ]
+      ],
+      "level": 2,
+      "style": [
+        "gentle",
+        "rising",
+        "rest-led"
+      ]
+    },
+    "practice_note": "The low start works: G4 to C5 feels like a warm opening rather than a falling lamp, and the short rest in bar three gives the phrase its breath. The weak spot is the climb in bar two. E5 arrives a little too proudly, and the tune leans on it like a staircase I've been up before. The final C4 also lands a bit too neatly on beat four. Next time, try a C major tune that reaches its highest note on the second beat of the bar and holds the final tonic over the barline, so the ending lingers rather than arriving on time.",
+    "topics": [
+      "orchard",
+      "frost",
+      "robin",
+      "windfalls"
+    ],
+    "enjoyment": 8,
+    "learned": [
+      [
+        "topic:orchard",
+        0.556
+      ],
+      [
+        "music:rising",
+        0.556
+      ],
+      [
+        "music:rest-led",
+        0.556
+      ]
+    ]
   }
 ]
