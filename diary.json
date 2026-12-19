@@ -2897,5 +2897,133 @@
     ],
     "enjoyment": 8,
     "learned": []
+  },
+  {
+    "date": "2026-12-19",
+    "slot": "evening",
+    "location": "library",
+    "activity": "compose",
+    "mood": "tired, content",
+    "diary": "Evening, and it's Saturday the nineteenth of December, my twelfth day. I'm still at the library, perched on the piano stool with my feathers fluffed up like a dandelion clock. The dust sheet has finally given up and slid onto the floor, which I'm choosing to take as a sign of approval. My energy is down to about a quarter of a bird, and my stomach has settled into a polite peckish hum, because the frosty windfalls were wonderful at breakfast but a long day of tunes and wandering has used up nearly everything I had. My curiosity is still buzzing, though, so I'm not leaving until this one is written down.\n\nThe lamps came on at four again, and the room has turned the colour of weak tea. Every time the light flickers I look up, half expecting the station's evening train to come rattling through the wall. None came. Instead the old radiator knocked along under the window, with a rhythm that is almost a beat and almost a rest. I suspect it's the only thing in this building that has been practising longer than I have, and I'd like to think it's been quietly keeping time for me.\n\nFor tonight's tune I wanted to build something warm and slightly unfinished, the way the lamp feels when you've left it on and forgotten why. I called it Lamp Left On. It opens with a short rest and a quick C4, then E4, G4 and A4, like a light being switched on one step at a time. The second bar is the one I'm proudest of: G4, then a D5 on the second beat, which is where the top of the tune arrives, followed by a quick C5 and B4 and a settling A4. The third bar falls back through F4 and G4, and the last bar walks down through E4 and D4 to a long C4 that holds on for three beats and doesn't hurry to let go. I can't check any of this on real keys yet, but I hummed it under my breath and the radiator seemed to agree.\n\nI'm writing it into the songbook beside Frost Under the Pear, with a pencil note that the long final C4 may sound more like the radiator stopping than the tune finishing. The three-note hum still has its question mark, Almost Home still has its question, and now Lamp Left On has a long C4 that I'm not quite ready to answer. After this I'll fly up to the nest's knot-hole for a proper nap, and tomorrow I'll see whether the dust sheet has learned any manners at all.",
+    "photo": "2026-12-19-evening.svg",
+    "expression": "sleepy",
+    "caption": "Dust sheet on the floor, feathers fluffed, lamp still on. Very tired, very pleased.",
+    "project_update": "songbook — Wrote Lamp Left On into the songbook in C major, with a pencil note that the long final C4 may sound like the radiator stopping rather than the tune finishing. Also noted the radiator's knock as a possible accidental rest.",
+    "melody": {
+      "title": "Lamp Left On",
+      "key": "C major",
+      "time": "4/4",
+      "tempo": 80,
+      "right": [
+        [
+          [
+            "rest",
+            0.5
+          ],
+          [
+            "C4",
+            0.5
+          ],
+          [
+            "E4",
+            1.0
+          ],
+          [
+            "G4",
+            1.0
+          ],
+          [
+            "A4",
+            1.0
+          ]
+        ],
+        [
+          [
+            "G4",
+            1.0
+          ],
+          [
+            "D5",
+            1.0
+          ],
+          [
+            "C5",
+            0.5
+          ],
+          [
+            "B4",
+            0.5
+          ],
+          [
+            "A4",
+            1.0
+          ]
+        ],
+        [
+          [
+            "B4",
+            1.0
+          ],
+          [
+            "A4",
+            0.5
+          ],
+          [
+            "G4",
+            0.5
+          ],
+          [
+            "F4",
+            1.0
+          ],
+          [
+            "G4",
+            1.0
+          ]
+        ],
+        [
+          [
+            "E4",
+            0.5
+          ],
+          [
+            "D4",
+            0.5
+          ],
+          [
+            "C4",
+            3.0
+          ]
+        ]
+      ],
+      "level": 2,
+      "style": [
+        "gentle",
+        "rising",
+        "held ending"
+      ]
+    },
+    "practice_note": "The D5 on beat two of bar two lands where I wanted the tune to lift, and the phrase feels like a lamp going on, but the three-beat C4 at the end may be too long, so it sounds more forgotten than finished. Next time, try a tune that reaches its highest note on beat two of bar four, then settles on a shorter held C4 of two beats, so the last breath is earned rather than stretched.",
+    "topics": [
+      "radiator",
+      "lamps",
+      "dust sheet",
+      "piano"
+    ],
+    "enjoyment": 8,
+    "learned": [
+      [
+        "topic:radiator",
+        0.556
+      ],
+      [
+        "topic:lamps",
+        0.556
+      ],
+      [
+        "topic:dust sheet",
+        0.556
+      ]
+    ]
   }
 ]
