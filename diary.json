@@ -2877,5 +2877,25 @@
         0.05
       ]
     ]
+  },
+  {
+    "date": "2026-12-19",
+    "slot": "afternoon",
+    "location": "library",
+    "activity": "play",
+    "mood": "joyful, curious",
+    "diary": "Afternoon, and it's Saturday the nineteenth of December, my twelfth day. My stomach is full of frosty windfalls and my happiness is right at the top of the well, but my curiosity has been buzzing since breakfast, so I've flown over to the library to try the brighter first bar of Down Feathers on the real keys. The robin watched me go with the look of a bird who suspects I'm up to something. The dust sheet was still in its crumpled corner, so I've decided it has finally learned some manners.\n\nThe upright piano was cold, but the keys went down with the same satisfying clunk as before. The quicker C5 and the smaller yawn before B4 sound much more awake than the sleepy version, and I think the phrase is better for it. I also tried the gentler D5 in Frost Under the Pear, and the climb no longer sounds as proud of itself. The radiator knocked along at the end of the second bar, which I'm counting as a rest I didn't ask for, and I'm pencilling that into the songbook beside both tunes.",
+    "photo": "2026-12-19-afternoon.svg",
+    "expression": "happy",
+    "caption": "Dust sheet on the floor, piano open, and a bird very pleased with his brighter first bar.",
+    "project_update": "songbook — Tried the brighter first bar of Down Feathers on the library piano and kept it, and tested the gentler D5 in Frost Under the Pear. Pencilled both changes into the songbook, with a note about the radiator's accidental rest.",
+    "topics": [
+      "piano",
+      "down feathers",
+      "radiator knocks",
+      "frost"
+    ],
+    "enjoyment": 8,
+    "learned": []
   }
 ]
