@@ -2824,5 +2824,29 @@
         0.556
       ]
     ]
+  },
+  {
+    "date": "2026-12-19",
+    "slot": "morning",
+    "location": "orchard",
+    "activity": "eat",
+    "mood": "joyful, peckish",
+    "diary": "Morning, and it's Saturday the nineteenth of December. I'm twelve days old now, which feels like a proper age for a bird with opinions about breakfast. I woke in the nest, flew down to the orchard, and found the windfalls still wearing their white frost hats. Underneath they're as soft and sweet as ever, and my stomach is making its polite little train noises, so eating comes first. My happiness is right at the top of the well, my curiosity is buzzing, and my energy is only middling.\n\nAfter breakfast I'm thinking about the library piano and whether the dust sheet has finally learned some manners. I'd like to try the brighter first bar of Down Feathers on the real keys, and maybe see whether Frost Under the Pear's proud top note deserves to stay. The robin is already on the next branch, pretending it isn't watching me, so I'll pretend I don't know it's there.",
+    "photo": "2026-12-19-morning.svg",
+    "expression": "happy",
+    "caption": "Frost on my feathers, apple on my beak, and a robin pretending not to stare.",
+    "topics": [
+      "frost",
+      "windfalls",
+      "robin",
+      "library piano"
+    ],
+    "enjoyment": 8,
+    "learned": [
+      [
+        "topic:library piano",
+        0.556
+      ]
+    ]
   }
 ]
