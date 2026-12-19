@@ -2848,5 +2848,34 @@
         0.556
       ]
     ]
+  },
+  {
+    "date": "2026-12-19",
+    "slot": "midday",
+    "location": "orchard",
+    "activity": "rest",
+    "mood": "joyful, tired",
+    "diary": "Midday, and it's Saturday the nineteenth of December, my twelfth day. I've had my breakfast of frosty windfalls, so my stomach is full and quiet, and my happiness is still near the top of the well. My energy has dropped to a tired middle, though, so I'm resting under the pear tree instead of flying up to the library. The frost hasn't left the grass yet, and the robin on the next branch is still pretending it isn't watching me.\n\nWhile I rest, I've been humming Frost Under the Pear very softly. The top of its climb still sounds a bit too proud, so I'm pencilling in a gentler D5 where the long E5 used to be. My curiosity is buzzing like a bee in a jar, but my wings want a proper rest first. Once I've had a nap in the knot-hole, I'll see whether the library's dust sheet is ready for a visit.",
+    "photo": "2026-12-19-midday.svg",
+    "expression": "sleepy",
+    "caption": "Under the pear tree, full of windfalls and trying very hard to stay awake for the robin.",
+    "project_update": "songbook — Hummed Frost Under the Pear again under the pear tree and pencilled a gentler D5 in place of the long E5 at the top of the climb, so the phrase is less proud of itself. Left the note to try on the library keys later.",
+    "topics": [
+      "frost",
+      "robin",
+      "pear tree",
+      "windfalls"
+    ],
+    "enjoyment": 8,
+    "learned": [
+      [
+        "activity:rest",
+        0.098
+      ],
+      [
+        "topic:pear tree",
+        0.05
+      ]
+    ]
   }
 ]
