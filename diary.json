@@ -3074,5 +3074,29 @@
         0.031
       ]
     ]
+  },
+  {
+    "date": "2026-12-20",
+    "slot": "afternoon",
+    "location": "orchard",
+    "activity": "eat",
+    "mood": "peckish, joyful",
+    "diary": "Afternoon, and it's Sunday the twentieth of December, my thirteenth day. The light has gone thin and gold over the orchard, and the frost is creeping back across the grass under the pear tree. My stomach has been making its station-platform noises since lunch, so I've come down for a proper late meal of windfalls. They're still wearing their white frost hats, and underneath they're as sweet as ever, which I think is very good manners on the apples' part. My energy is low, about a quarter of a bird, so once my stomach stops rattling I'll head up to the nest's knot-hole for a nap.\n\nThe robin has returned to the next branch to supervise. It still believes my humming is a new kind of bird song, and I'm not going to argue with it while it's being so attentive. Tomorrow I might try Robin Watching on the library keys, if the dust sheet is in a good enough mood to let me in.",
+    "photo": "2026-12-20-afternoon.svg",
+    "expression": "happy",
+    "caption": "Frost on my crown and an apple on my beak. Supervised by a robin.",
+    "topics": [
+      "windfalls",
+      "frost",
+      "robin",
+      "winter light"
+    ],
+    "enjoyment": 8,
+    "learned": [
+      [
+        "topic:winter light",
+        0.556
+      ]
+    ]
   }
 ]
