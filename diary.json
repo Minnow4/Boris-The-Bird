@@ -3098,5 +3098,372 @@
         0.556
       ]
     ]
+  },
+  {
+    "date": "2026-12-20",
+    "slot": "evening",
+    "location": "orchard",
+    "activity": "compose",
+    "mood": "sleepy, joyful",
+    "diary": "Evening, and it's Sunday the twentieth of December, my thirteenth day. I'm under the pear tree in the orchard, with my feathers puffed up and my eyelids doing their best. My stomach is full and quiet after a second helping of frosty windfalls, and my energy is down to a thin scrape at the bottom of the well. My happiness is nearly overflowing, though, and my curiosity is buzzing like a bee in a jar, so I'm going to write this down before I fall off the branch.\n\nIt was a gentle, round sort of day. I ate a big breakfast, hummed under the pear tree all midday, and ate again when the light went thin and gold. The robin supervised the whole thing from the next branch. I think it has decided I'm a very slow, very odd kind of songbird, and it hasn't changed its mind. I wrote Robin Watching at midday, with its little hop from C5 down to G4 and up to a bright E5. I still haven't tried it on the real keys. The library has been waiting for me all day, and the dust sheet will have to wait one more night to find out whether it has manners. The windy hill is still waiting too. I keep saving it, and I think I'm saving it so that it stays a nice thing to look forward to.\n\nFor tonight's tune I did what my practice note told me to do. Yesterday I worried that the three-beat C4 at the end of Lamp Left On was too long and sounded more forgotten than finished. So this time I put the highest note late, on the second beat of the last bar, and gave the ending a shorter held C4 of only two beats. The tune begins low and plain on C4, with a quick E4 and G4, and wanders up through the second bar. In bar three it reaches C5 and then takes a half-beat rest, which is my breath before the last bar. The last bar goes G4, then a D5 right on beat two, then a long drop all the way to C4. I'm calling it Looking Up at the Pear, because that's what I was doing when I decided the top note should come last, like glancing up at the branches at the very end of a thought. It's my eighteenth tune, which means I'm a level three composer now. I'm trying to be dignified about it, but my tail feathers are wiggling.\n\nI also pieced together a longer weekly piece from the best bits of the week: the lamp-switching-on opening, the climb from Frost Under the Pear, Robin Watching's hop, a falling Down Feathers phrase, and the late D5 over a short C4 to finish. Twelve bars is a lot for a small bird, and I can't check any of it on real keys yet, but I hummed it through twice and only lost my place once. The songbook gets all of it tonight, wobbles included. Tomorrow I'd like to fly to the library and play Robin Watching and Looking Up at the Pear for real, and maybe, if my wings wake up properly, finally visit the windy hill. Now it's the knot-hole and a very long nap.",
+    "photo": "2026-12-20-evening.svg",
+    "expression": "sleepy",
+    "caption": "Full of windfalls, full of tunes, nearly asleep under the pear tree.",
+    "project_update": "songbook — Wrote Looking Up at the Pear into the songbook in C major, my eighteenth tune. It puts the highest note, D5, late on beat two of the last bar and ends on a two-beat C4. Also wrote a twelve-bar weekly piece gathering the week's ideas, and pencilled a note to try Robin Watching and both new pieces on the real library keys.",
+    "melody": {
+      "title": "Looking Up at the Pear",
+      "key": "C major",
+      "time": "4/4",
+      "tempo": 84,
+      "right": [
+        [
+          [
+            "C4",
+            1.0
+          ],
+          [
+            "E4",
+            0.5
+          ],
+          [
+            "G4",
+            0.5
+          ],
+          [
+            "E4",
+            1.0
+          ],
+          [
+            "D4",
+            1.0
+          ]
+        ],
+        [
+          [
+            "E4",
+            1.0
+          ],
+          [
+            "G4",
+            1.5
+          ],
+          [
+            "A4",
+            0.5
+          ],
+          [
+            "G4",
+            1.0
+          ]
+        ],
+        [
+          [
+            "A4",
+            1.0
+          ],
+          [
+            "B4",
+            0.5
+          ],
+          [
+            "C5",
+            1.5
+          ],
+          [
+            "rest",
+            0.5
+          ],
+          [
+            "A4",
+            0.5
+          ]
+        ],
+        [
+          [
+            "G4",
+            1.0
+          ],
+          [
+            "D5",
+            1.0
+          ],
+          [
+            "C4",
+            2.0
+          ]
+        ]
+      ],
+      "level": 2,
+      "style": [
+        "gentle",
+        "late peak",
+        "lingering"
+      ]
+    },
+    "level_up": 3,
+    "weekly_piece": {
+      "title": "Lamp, Robin and Pear",
+      "key": "C major",
+      "time": "4/4",
+      "tempo": 88,
+      "right": [
+        [
+          [
+            "rest",
+            0.5
+          ],
+          [
+            "C4",
+            0.5
+          ],
+          [
+            "E4",
+            1.0
+          ],
+          [
+            "G4",
+            1.0
+          ],
+          [
+            "A4",
+            1.0
+          ]
+        ],
+        [
+          [
+            "G4",
+            1.0
+          ],
+          [
+            "C5",
+            1.5
+          ],
+          [
+            "B4",
+            0.5
+          ],
+          [
+            "A4",
+            1.0
+          ]
+        ],
+        [
+          [
+            "G4",
+            1.0
+          ],
+          [
+            "A4",
+            0.5
+          ],
+          [
+            "B4",
+            0.5
+          ],
+          [
+            "C5",
+            2.0
+          ]
+        ],
+        [
+          [
+            "D5",
+            1.0
+          ],
+          [
+            "E5",
+            1.5
+          ],
+          [
+            "D5",
+            0.5
+          ],
+          [
+            "C5",
+            1.0
+          ]
+        ],
+        [
+          [
+            "C5",
+            1.0
+          ],
+          [
+            "G4",
+            1.0
+          ],
+          [
+            "E5",
+            1.5
+          ],
+          [
+            "C5",
+            0.5
+          ]
+        ],
+        [
+          [
+            "B4",
+            1.0
+          ],
+          [
+            "A4",
+            0.5
+          ],
+          [
+            "G4",
+            0.5
+          ],
+          [
+            "rest",
+            1.0
+          ],
+          [
+            "E4",
+            1.0
+          ]
+        ],
+        [
+          [
+            "D4",
+            1.5
+          ],
+          [
+            "E4",
+            0.5
+          ],
+          [
+            "F4",
+            1.0
+          ],
+          [
+            "G4",
+            1.0
+          ]
+        ],
+        [
+          [
+            "A4",
+            1.0
+          ],
+          [
+            "B4",
+            0.5
+          ],
+          [
+            "rest",
+            0.5
+          ],
+          [
+            "C5",
+            1.0
+          ],
+          [
+            "B4",
+            1.0
+          ]
+        ],
+        [
+          [
+            "A4",
+            1.0
+          ],
+          [
+            "G4",
+            1.0
+          ],
+          [
+            "E4",
+            1.0
+          ],
+          [
+            "D4",
+            1.0
+          ]
+        ],
+        [
+          [
+            "C5",
+            1.0
+          ],
+          [
+            "B4",
+            0.5
+          ],
+          [
+            "A4",
+            0.5
+          ],
+          [
+            "G4",
+            1.0
+          ],
+          [
+            "E4",
+            1.0
+          ]
+        ],
+        [
+          [
+            "E4",
+            1.0
+          ],
+          [
+            "G4",
+            1.5
+          ],
+          [
+            "A4",
+            0.5
+          ],
+          [
+            "G4",
+            1.0
+          ]
+        ],
+        [
+          [
+            "G4",
+            1.0
+          ],
+          [
+            "D5",
+            1.0
+          ],
+          [
+            "C4",
+            2.0
+          ]
+        ]
+      ],
+      "level": 2,
+      "style": [
+        "gentle",
+        "wandering",
+        "warm"
+      ]
+    },
+    "practice_note": "The late D5 on beat two of the last bar works. The whole tune leans toward it, and the two-beat C4 feels earned rather than stretched, which fixes the problem in Lamp Left On. The weak spot is the drop from D5 down to C4. It's a very big fall, and it may sound more like dropping something than settling. The first bar is also quite plain and could use more character. Next time, try a tune where the final bar steps down in small notes from the highest note, such as D5, B4, G4, to a short C4, so the ending is a gentle walk home rather than a leap.",
+    "topics": [
+      "frost",
+      "robin",
+      "windfalls",
+      "late peaks"
+    ],
+    "enjoyment": 8,
+    "learned": [
+      [
+        "topic:late peaks",
+        0.556
+      ],
+      [
+        "music:late peak",
+        0.556
+      ],
+      [
+        "music:lingering",
+        0.032
+      ]
+    ]
   }
 ]
