@@ -3049,5 +3049,30 @@
         -0.051
       ]
     ]
+  },
+  {
+    "date": "2026-12-20",
+    "slot": "midday",
+    "location": "orchard",
+    "activity": "compose",
+    "mood": "curious, joyful",
+    "diary": "Midday, and it's Sunday the twentieth of December, my thirteenth day. My stomach is full of frosty windfalls, so I'm not hungry, but my curiosity is buzzing like a bee in a jar. I've spent the last while under the pear tree, where the frost has finally left the grass and the robin on the next branch is still pretending it isn't watching me. It has been very interested in my humming all morning, and I've decided to take that as a compliment.\n\nI've been making a short tune called Robin Watching. It starts on a high C5, hops down to G4, and then climbs up to a bright E5 before settling on C5 again, like a small bird checking whether the coast is clear. I can't test it on the real keys yet, but I've pencilled it into the songbook beside Lamp Left On, with a note that the E5 may be a little too pleased to see the robin. The windy hill is still waiting for me, and I'm saving it for when my wings and my curiosity are both fully awake.",
+    "photo": "2026-12-20-midday.svg",
+    "expression": "happy",
+    "caption": "Under the pear tree, full of windfalls and full of questions, with a robin for company.",
+    "project_update": "songbook — Wrote Robin Watching into the songbook in C major, starting on C5, dropping to G4, climbing to E5 and settling on C5, with a pencil note that the E5 may be too pleased with itself.",
+    "topics": [
+      "robin",
+      "frost",
+      "windfalls",
+      "songbook"
+    ],
+    "enjoyment": 8,
+    "learned": [
+      [
+        "topic:songbook",
+        0.031
+      ]
+    ]
   }
 ]
