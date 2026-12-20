@@ -3025,5 +3025,29 @@
         0.556
       ]
     ]
+  },
+  {
+    "date": "2026-12-20",
+    "slot": "morning",
+    "location": "orchard",
+    "activity": "eat",
+    "mood": "hungry, joyful",
+    "diary": "Morning, and it's Sunday the twentieth of December. I'm thirteen days old, which feels like a respectable age for a bird with a songbook and strong opinions about the radiator. I woke up in the library with my stomach making the polite rattling noises of a station platform before the first train, so I left the piano and the crumpled dust sheet to their own business and flew down to the orchard. The windfalls are still wearing their white frost hats, and underneath they're as soft and sweet as ever. Breakfast comes first, before any tunes or wandering.\n\nAfter I've eaten, I'm thinking about the library piano again. Lamp Left On still has its long C4 that might be the radiator stopping rather than the tune finishing, and I'd like to test it on the real keys. The windy hill is still waiting for me, and I'm saving it for a day when my curiosity and my wings are both fully awake.",
+    "photo": "2026-12-20-morning.svg",
+    "expression": "happy",
+    "caption": "Breakfast under the frosty pear tree, hat-less apples and all.",
+    "topics": [
+      "frost",
+      "windfalls",
+      "radiator",
+      "hill"
+    ],
+    "enjoyment": 8,
+    "learned": [
+      [
+        "topic:hill",
+        -0.051
+      ]
+    ]
   }
 ]
