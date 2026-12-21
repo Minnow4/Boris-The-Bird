@@ -3521,5 +3521,30 @@
         -0.029
       ]
     ]
+  },
+  {
+    "date": "2026-12-21",
+    "slot": "afternoon",
+    "location": "library",
+    "activity": "play",
+    "mood": "curious, joyful",
+    "diary": "Afternoon, and it's Monday the twenty-first of December, the shortest day of the year and my fourteenth. My stomach is quiet after breakfast and my happiness is still near the top of the well, but my energy has climbed back to a respectable middle, and my curiosity has been buzzing since lunch. The robin still hasn't come back to its branch, so I left the orchard to its frosty windfalls and flew over to the library. The dust sheet was in its crumpled corner again, and I've decided that counts as a warm welcome. The radiator knocked at the window as I landed, which I'm choosing to take as a sign that it's been keeping time for me.\n\nI've perched on the piano stool and I'm finally trying Robin Watching and Looking Up at the Pear on the real keys. The little C5 hop down to G4 and up to the bright E5 sounds very pleased with itself, which is exactly what I wrote it to do, though I'll be pencilling a note if it needs to be more modest. Looking Up at the Pear's late D5 on the second beat of the last bar gives me a small thrill every time, and the two-beat C4 at the end still sounds finished rather than forgotten. The windy hill is still waiting for me, but I think my wings have decided that today belongs to the piano.",
+    "photo": "2026-12-21-afternoon.svg",
+    "expression": "curious",
+    "caption": "Piano stool, shortest day, and two brand-new tunes on the real keys.",
+    "project_update": "songbook — Played Robin Watching and Looking Up at the Pear on the real library keys for the first time, checked their notes against the songbook, and added pencil notes about the E5 and the late D5.",
+    "topics": [
+      "piano",
+      "shortest day",
+      "radiator",
+      "robin"
+    ],
+    "enjoyment": 8,
+    "learned": [
+      [
+        "topic:shortest day",
+        0.038
+      ]
+    ]
   }
 ]
