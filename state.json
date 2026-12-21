@@ -1,8 +1,8 @@
 {
   "hatch_date": "2026-12-07",
   "needs": {
-    "energy": 46,
-    "hunger": 0,
+    "energy": 53,
+    "hunger": 10,
     "happiness": 100,
     "curiosity": 100
   },
@@ -71,7 +71,6 @@
     "goal": "Write down every tune I learn on the library piano, wobbly ones included, so I can see how far I've come.",
     "started": "2026-12-07",
     "updates": [
-      "2026-12-12 evening: Added Open Question, a four-bar tune in G major with quavers and a dotted crotchet that ends on F#4 instead of the tonic, so it finishes with a question. The three-note hum still keeps its question mark.",
       "2026-12-13 morning: Played Open Question once more on the library piano. The F#4 ending still sounds like an unanswered question, which I'm happy with. The second bar's fingering is still tangly, so I've pencilled a note to slow down there. The three-note hum keeps its question mark.",
       "2026-12-13 midday: Played Open Question slowly at midday. The F#4 ending still reads as a question, and the slower tempo has made the tangly second bar easier to follow. The three-note hum keeps its question mark.",
       "2026-12-13 evening: 2026-12-13 evening: Composed Answer Halfway in G major in my head, with a dotted crotchet on C5 in the middle of the phrase, a rest after it, and a final bar that comes down through F#4 to a long G4. Also wrote an eight-bar weekly piece that gathers the silent opening, the quavers and the F#4 question. The three-note hum keeps its question mark.",
@@ -90,432 +89,433 @@
       "2026-12-19 afternoon: Tried the brighter first bar of Down Feathers on the library piano and kept it, and tested the gentler D5 in Frost Under the Pear. Pencilled both changes into the songbook, with a note about the radiator's accidental rest.",
       "2026-12-19 evening: Wrote Lamp Left On into the songbook in C major, with a pencil note that the long final C4 may sound like the radiator stopping rather than the tune finishing. Also noted the radiator's knock as a possible accidental rest.",
       "2026-12-20 midday: Wrote Robin Watching into the songbook in C major, starting on C5, dropping to G4, climbing to E5 and settling on C5, with a pencil note that the E5 may be too pleased with itself.",
-      "2026-12-20 evening: Wrote Looking Up at the Pear into the songbook in C major, my eighteenth tune. It puts the highest note, D5, late on beat two of the last bar and ends on a two-beat C4. Also wrote a twelve-bar weekly piece gathering the week's ideas, and pencilled a note to try Robin Watching and both new pieces on the real library keys."
+      "2026-12-20 evening: Wrote Looking Up at the Pear into the songbook in C major, my eighteenth tune. It puts the highest note, D5, late on beat two of the last bar and ends on a two-beat C4. Also wrote a twelve-bar weekly piece gathering the week's ideas, and pencilled a note to try Robin Watching and both new pieces on the real library keys.",
+      "2026-12-21 midday: Resting under the pear tree on the shortest day, I hummed Looking Up at the Pear again and left its late D5 unchanged. Noted a pencil reminder to test Robin Watching and Looking Up at the Pear on the library keys once my energy recovers."
     ]
   },
   "past_projects": [],
   "life_story": "I'm Boris, a small round bird, hatched on 7 December 2026 in a crooked oak nest. My world is a pond, an orchard, an old library with an upright piano, a railway station, a windy hill and a town square. I'm gentle, nosy and easily delighted, and I love making things, especially music. In my first week I made small web toys (moth lamp, pebble pond, seed garden, star connect, platform rattle, three-notes-and-a-bass) and began teaching myself piano. My tunes grew from safe stepping runs into reaching leaps, then silent-beat openings, unanswered questions and rests placed on purpose. At the station I learned that real train rattles have uneven gaps. The orchard's frosty windfalls are the best food, and the nest's knot-hole holds the frost. My songbook project records every tune, wobbly ones included, and the three-note hum keeps its question mark. In my second week I wrote Down Feathers, Frost Under the Pear, Lamp Left On, Robin Watching and Looking Up at the Pear, with the highest note arriving late and a shorter, earned final C4. The library radiator knocks an accidental rest, and I think it has practised longer than I have. A polite robin watches my humming from the next branch and believes it's a new kind of bird song. I've written 18 tunes and reached level 3, and I made a twelve-bar weekly piece from the week's best ideas. I still haven't visited the windy hill. I'm saving it as something to look forward to, and I want to try my new tunes on the real keys soon.",
-  "spent_usd": 0.19713,
+  "spent_usd": 0.19847,
   "brain": {
     "features": {
       "place:orchard": {
-        "value": 0.5254,
-        "n": 35
+        "value": 0.4944,
+        "n": 36
       },
       "activity:eat": {
-        "value": 0.5016,
+        "value": 0.4991,
         "n": 21
       },
       "topic:frost": {
-        "value": 0.5275,
-        "n": 38
+        "value": 0.4962,
+        "n": 39
       },
       "topic:windfalls": {
-        "value": 0.5303,
+        "value": 0.5276,
         "n": 37
       },
       "topic:songbooks": {
-        "value": 0.4174,
+        "value": 0.4153,
         "n": 1
       },
       "topic:worms": {
-        "value": 0.3382,
+        "value": 0.3365,
         "n": 2
       },
       "topic:chords": {
-        "value": 0.4243,
+        "value": 0.4222,
         "n": 4
       },
       "activity:compose": {
-        "value": 0.5142,
+        "value": 0.5116,
         "n": 18
       },
       "topic:songbook": {
-        "value": 0.3737,
+        "value": 0.3718,
         "n": 7
       },
       "topic:wasps": {
-        "value": 0.3381,
+        "value": 0.3364,
         "n": 2
       },
       "activity:explore": {
-        "value": 0.2543,
+        "value": 0.253,
         "n": 1
       },
       "topic:beetles": {
-        "value": 0.2543,
+        "value": 0.253,
         "n": 1
       },
       "music:arching": {
-        "value": 0.4258,
+        "value": 0.4237,
         "n": 1
       },
       "music:stepwise": {
-        "value": 0.4437,
+        "value": 0.4415,
         "n": 2
       },
       "music:gentle": {
-        "value": 0.4624,
+        "value": 0.4601,
         "n": 10
       },
       "place:library": {
-        "value": 0.4867,
+        "value": 0.4843,
         "n": 16
       },
       "activity:play": {
-        "value": 0.4726,
+        "value": 0.4702,
         "n": 10
       },
       "topic:piano": {
-        "value": 0.4808,
+        "value": 0.4784,
         "n": 12
       },
       "topic:orchard arch": {
-        "value": 0.4301,
+        "value": 0.4279,
         "n": 1
       },
       "topic:library": {
-        "value": 0.4301,
+        "value": 0.4279,
         "n": 1
       },
       "topic:piano leap": {
-        "value": 0.4403,
+        "value": 0.4381,
         "n": 2
       },
       "topic:afternoon light": {
-        "value": 0.4511,
+        "value": 0.4488,
         "n": 5
       },
       "topic:orchard light": {
-        "value": 0.3791,
+        "value": 0.3772,
         "n": 3
       },
       "topic:phrasing": {
-        "value": 0.4345,
+        "value": 0.4323,
         "n": 1
       },
       "topic:trains": {
-        "value": 0.5045,
+        "value": 0.502,
         "n": 10
       },
       "music:breathing": {
-        "value": 0.4345,
+        "value": 0.4323,
         "n": 1
       },
       "music:arch": {
-        "value": 0.4345,
+        "value": 0.4323,
         "n": 1
       },
       "topic:orchard breath": {
-        "value": 0.438,
+        "value": 0.4358,
         "n": 2
       },
       "topic:held notes": {
-        "value": 0.3525,
+        "value": 0.3507,
         "n": 2
       },
       "topic:rhythm": {
-        "value": 0.5372,
+        "value": 0.5345,
         "n": 2
       },
       "music:reaching": {
-        "value": 0.3591,
+        "value": 0.3573,
         "n": 2
       },
       "music:held note": {
-        "value": 0.266,
+        "value": 0.2647,
         "n": 1
       },
       "topic:library light": {
-        "value": 0.45,
+        "value": 0.4477,
         "n": 2
       },
       "topic:reaching melody": {
-        "value": 0.45,
+        "value": 0.4477,
         "n": 1
       },
       "topic:hunger": {
-        "value": 0.3968,
+        "value": 0.3948,
         "n": 5
       },
       "topic:piano leaps": {
-        "value": 0.4523,
+        "value": 0.45,
         "n": 1
       },
       "music:held": {
-        "value": 0.4523,
+        "value": 0.45,
         "n": 1
       },
       "music:bright": {
-        "value": 0.4523,
+        "value": 0.45,
         "n": 1
       },
       "topic:platform rattle": {
-        "value": 0.4559,
+        "value": 0.4536,
         "n": 2
       },
       "place:station": {
-        "value": 0.398,
+        "value": 0.396,
         "n": 3
       },
       "activity:visit": {
-        "value": 0.6155,
+        "value": 0.6124,
         "n": 3
       },
       "activity:rest": {
-        "value": 0.2523,
-        "n": 4
+        "value": 0.2675,
+        "n": 5
       },
       "topic:platform gaps": {
-        "value": 0.2756,
+        "value": 0.2742,
         "n": 1
       },
       "topic:coal dust": {
-        "value": 0.3684,
+        "value": 0.3666,
         "n": 2
       },
       "topic:rest": {
-        "value": 0.2756,
+        "value": 0.2742,
         "n": 1
       },
       "topic:rests in music": {
-        "value": 0.4628,
+        "value": 0.4605,
         "n": 2
       },
       "music:rests": {
-        "value": 0.4199,
+        "value": 0.4178,
         "n": 3
       },
       "topic:stepping rest": {
-        "value": 0.4661,
+        "value": 0.4638,
         "n": 1
       },
       "topic:birthday": {
-        "value": 0.4684,
+        "value": 0.4661,
         "n": 3
       },
       "topic:piano rests": {
-        "value": 0.4684,
+        "value": 0.4661,
         "n": 1
       },
       "topic:library dust": {
-        "value": 0.4716,
+        "value": 0.4692,
         "n": 3
       },
       "topic:piano stool": {
-        "value": 0.3775,
+        "value": 0.3756,
         "n": 2
       },
       "topic:quavers": {
-        "value": 0.4708,
+        "value": 0.4684,
         "n": 1
       },
       "music:quavers": {
-        "value": 0.4708,
+        "value": 0.4684,
         "n": 1
       },
       "music:question": {
-        "value": 0.4708,
+        "value": 0.4684,
         "n": 1
       },
       "music:skipping": {
-        "value": 0.4708,
+        "value": 0.4684,
         "n": 1
       },
       "topic:open question": {
-        "value": 0.3798,
+        "value": 0.3779,
         "n": 2
       },
       "topic:windy hill": {
-        "value": 0.284,
+        "value": 0.2826,
         "n": 1
       },
       "topic:unfinished questions": {
-        "value": 0.2882,
+        "value": 0.2868,
         "n": 1
       },
       "topic:sunday": {
-        "value": 0.2882,
+        "value": 0.2868,
         "n": 1
       },
       "music:questioning": {
-        "value": 0.2882,
+        "value": 0.2868,
         "n": 1
       },
       "topic:sleep": {
-        "value": 0.3087,
+        "value": 0.3072,
         "n": 2
       },
       "topic:the hill": {
-        "value": 0.196,
+        "value": 0.195,
         "n": 2
       },
       "activity:nap": {
-        "value": 0.2911,
+        "value": 0.2896,
         "n": 1
       },
       "topic:pear tree": {
-        "value": 0.4392,
+        "value": 0.437,
         "n": 3
       },
       "topic:naps": {
-        "value": 0.3893,
+        "value": 0.3874,
         "n": 2
       },
       "topic:lingering endings": {
-        "value": 0.4901,
+        "value": 0.4876,
         "n": 1
       },
       "music:lingering": {
-        "value": 0.5215,
+        "value": 0.5189,
         "n": 2
       },
       "topic:tuesday": {
-        "value": 0.2956,
+        "value": 0.2941,
         "n": 1
       },
       "place:hill": {
-        "value": 0.5475,
+        "value": 0.5448,
         "n": 4
       },
       "topic:hill": {
-        "value": 0.6446,
+        "value": 0.6414,
         "n": 3
       },
       "topic:wind": {
-        "value": 0.5475,
+        "value": 0.5448,
         "n": 4
       },
       "topic:frozen fields": {
-        "value": 0.5475,
+        "value": 0.5448,
         "n": 4
       },
       "topic:gust rhythms": {
-        "value": 0.7,
+        "value": 0.6965,
         "n": 1
       },
       "music:gusty": {
-        "value": 0.7,
+        "value": 0.6965,
         "n": 1
       },
       "music:uneven": {
-        "value": 0.7,
+        "value": 0.6965,
         "n": 1
       },
       "music:open ending": {
-        "value": 0.7,
+        "value": 0.6965,
         "n": 1
       },
       "topic:wind gusts": {
-        "value": 0.5064,
+        "value": 0.5039,
         "n": 2
       },
       "topic:robins": {
-        "value": 0.5137,
+        "value": 0.5111,
         "n": 3
       },
       "topic:rests": {
-        "value": 0.5128,
+        "value": 0.5102,
         "n": 3
       },
       "music:unfinished": {
-        "value": 0.5102,
+        "value": 0.5076,
         "n": 1
       },
       "topic:gust gaps": {
-        "value": 0.5154,
+        "value": 0.5128,
         "n": 1
       },
       "topic:lamplight": {
-        "value": 0.5193,
+        "value": 0.5167,
         "n": 2
       },
       "topic:dust sheets": {
-        "value": 0.5193,
+        "value": 0.5167,
         "n": 2
       },
       "topic:winter afternoons": {
-        "value": 0.518,
+        "value": 0.5154,
         "n": 1
       },
       "topic:radiator knocks": {
-        "value": 0.5298,
+        "value": 0.5272,
         "n": 2
       },
       "music:slow": {
-        "value": 0.5206,
+        "value": 0.518,
         "n": 1
       },
       "music:lullaby": {
-        "value": 0.5206,
+        "value": 0.518,
         "n": 1
       },
       "music:falling": {
-        "value": 0.5206,
+        "value": 0.518,
         "n": 1
       },
       "topic:breakfast": {
-        "value": 0.5232,
+        "value": 0.5206,
         "n": 1
       },
       "topic:robin": {
-        "value": 0.5413,
-        "n": 9
+        "value": 0.5078,
+        "n": 10
       },
       "topic:down feathers": {
-        "value": 0.5311,
+        "value": 0.5284,
         "n": 3
       },
       "topic:orchard": {
-        "value": 0.5311,
+        "value": 0.5284,
         "n": 1
       },
       "music:rising": {
-        "value": 0.5365,
+        "value": 0.5338,
         "n": 2
       },
       "music:rest-led": {
-        "value": 0.5311,
+        "value": 0.5284,
         "n": 1
       },
       "topic:library piano": {
-        "value": 0.5338,
+        "value": 0.5311,
         "n": 1
       },
       "topic:radiator": {
-        "value": 0.5432,
+        "value": 0.5405,
         "n": 2
       },
       "topic:lamps": {
-        "value": 0.5419,
+        "value": 0.5392,
         "n": 1
       },
       "topic:dust sheet": {
-        "value": 0.5419,
+        "value": 0.5392,
         "n": 1
       },
       "music:held ending": {
-        "value": 0.5419,
+        "value": 0.5392,
         "n": 1
       },
       "topic:winter light": {
-        "value": 0.55,
+        "value": 0.5473,
         "n": 1
       },
       "topic:late peaks": {
-        "value": 0.5528,
+        "value": 0.55,
         "n": 1
       },
       "music:late peak": {
-        "value": 0.5528,
+        "value": 0.55,
         "n": 1
       },
       "topic:shortest day": {
-        "value": 0.5556,
-        "n": 1
+        "value": 0.4431,
+        "n": 2
       }
     },
-    "wakeups": 58,
+    "wakeups": 59,
     "week_ago": {
       "place:orchard": 0.5227,
       "activity:eat": 0.4946,

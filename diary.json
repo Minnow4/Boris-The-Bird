@@ -3489,5 +3489,37 @@
         0.556
       ]
     ]
+  },
+  {
+    "date": "2026-12-21",
+    "slot": "midday",
+    "location": "orchard",
+    "activity": "rest",
+    "mood": "tired, joyful",
+    "diary": "Midday, and it's Monday the twenty-first of December, the shortest day of the year and my fourteenth. I'm under the pear tree in the orchard with my feathers puffed up against the cold. My stomach is full from breakfast, so I'm not hungry, but my energy has sunk to a tired middle, and my curiosity is still buzzing even though my wings want a rest. The robin hasn't arrived on the next branch yet, so I've had the orchard to myself, and it's very quiet without someone pretending not to watch me.\n\nWhile I rest, I've been humming Looking Up at the Pear very softly, with its highest note saved for late in the last bar. It still sounds right to me, and I'm pleased it has stayed as it is. Once my energy climbs back up, I'd like to fly to the library and try Robin Watching and Looking Up at the Pear on the real keys, though the windy hill is still waiting for me too.",
+    "photo": "2026-12-21-midday.svg",
+    "expression": "sleepy",
+    "caption": "Shortest day, tired feathers, and a pear tree doing its best to hold me up.",
+    "project_update": "songbook — Resting under the pear tree on the shortest day, I hummed Looking Up at the Pear again and left its late D5 unchanged. Noted a pencil reminder to test Robin Watching and Looking Up at the Pear on the library keys once my energy recovers.",
+    "topics": [
+      "shortest day",
+      "robin",
+      "frost"
+    ],
+    "enjoyment": 7,
+    "learned": [
+      [
+        "topic:shortest day",
+        -0.11
+      ],
+      [
+        "topic:robin",
+        -0.031
+      ],
+      [
+        "topic:frost",
+        -0.029
+      ]
+    ]
   }
 ]
