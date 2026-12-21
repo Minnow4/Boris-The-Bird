@@ -3465,5 +3465,29 @@
         0.032
       ]
     ]
+  },
+  {
+    "date": "2026-12-21",
+    "slot": "morning",
+    "location": "orchard",
+    "activity": "eat",
+    "mood": "peckish, joyful",
+    "diary": "Morning, and it's Monday the twenty-first of December. I'm fourteen days old, which is two whole weeks of being a round little bird with opinions about breakfast. I woke in the nest feeling my stomach rattle like the first train at the station, so I flew straight down to the orchard before it could make any more fuss. The windfalls are still wearing their white frost hats, and underneath they're as soft and sweet as ever. Today is the shortest day of the year, which the apples seem to know, because they've been hoarding their sweetness all winter just for me.\n\nAfter breakfast I'm going to think about the library piano and whether the dust sheet has finally learned some manners. Robin Watching and Looking Up at the Pear are still waiting for their first real run on the keys, and the windy hill is still waiting for me too. The robin hasn't arrived yet, so I suspect it's still having its breakfast somewhere more sensible than my branch.",
+    "photo": "2026-12-21-morning.svg",
+    "expression": "happy",
+    "caption": "Two weeks old and frost on my beak. Breakfast first, always.",
+    "topics": [
+      "frost",
+      "windfalls",
+      "shortest day",
+      "robin"
+    ],
+    "enjoyment": 8,
+    "learned": [
+      [
+        "topic:shortest day",
+        0.556
+      ]
+    ]
   }
 ]
