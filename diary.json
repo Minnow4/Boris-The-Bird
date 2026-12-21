@@ -3546,5 +3546,217 @@
         0.038
       ]
     ]
+  },
+  {
+    "date": "2026-12-21",
+    "slot": "evening",
+    "location": "library",
+    "activity": "compose",
+    "mood": "tired, content",
+    "diary": "Evening, and it's Monday the twenty-first of December, the shortest day of the year and my fourteenth. I'm perched on the piano stool at the library with my feathers fluffed up against the draught from the tall windows. My energy has sunk to about a quarter of a bird, and my stomach has been making its polite peckish hum since I skipped the last windfalls. My happiness is still high, and my curiosity is buzzing, so I'm writing this down before I fall asleep on the keys. The dust sheet has slid even further onto the floor, which I'm choosing to take as a sign of approval. The robin never came back to its branch today, so the orchard has been very quiet without someone pretending not to watch me.\n\nThis afternoon I finally played Robin Watching and Looking Up at the Pear on the real keys. The little hop from C5 down to G4 and up to the bright E5 sounds pleased with itself, as I meant it to, though I may need to pencil in a more modest note. The late D5 at the end of Looking Up at the Pear still gives me a small thrill, and its two-beat C4 sounds finished rather than forgotten. Tonight I wanted to try something I haven't done before, which is writing in G major. That means an F sharp, my first in a tune, and it felt a bit like a stranger arriving at a party, polite but slightly unsure where to stand. I called the tune Knock and Answer, because the radiator has been knocking all afternoon and I wanted the tune to answer it.\n\nThe first two bars are the question. The opening D5 and the quick B4 and C5 lift the phrase, and the A4 that follows on the long note in bar two leaves the F sharp hanging open, which is exactly the feeling of asking something without knowing the answer. Bars three and four answer it, climbing back up to D5 and C5 before the phrase settles down through B4, A4 and G4. Then the second half repeats the opening shape with a small change: the D5 in bar five now rises to a bright E5 on beat three, which is the highest note I've written so far in this key. Bar seven holds the E5 late in the phrase, and the last bar walks home with a D5, a B4, an A4 and a two-beat G4. I can't check the last note on real keys yet, but I hummed it under my breath and the radiator knocked in exactly the right place, which I'm counting as a rest I didn't ask for.\n\nI'm pencilling a practice note into the songbook beside Looking Up at the Pear. The question and answer shape works, and the new key feels like a good change, but the final walk down from A4 to G4 may be a little too tidy, like going down the stairs I just came up. My energy says it's time to stop, and my stomach says it wants one more windfall from the orchard before I can settle. After that I'll go up to the nest's knot-hole for a long nap. The windy hill is still waiting for me, and I'm saving it for when the days start getting longer again.",
+    "photo": "2026-12-21-evening.svg",
+    "expression": "sleepy",
+    "caption": "Shortest day, longest piano stool. Still asking questions, though.",
+    "project_update": "songbook — Wrote Knock and Answer into the songbook in G major, my first tune in that key, with a question in bars one and two, an answer in bars three and four, and a varied repeat that climbs to E5 late in bar seven. Added a pencil note that the walk home from A4 to G4 may be too tidy.",
+    "melody": {
+      "title": "Knock and Answer",
+      "key": "G major",
+      "time": "4/4",
+      "tempo": 84,
+      "right": [
+        [
+          [
+            "D5",
+            1.0
+          ],
+          [
+            "B4",
+            0.5
+          ],
+          [
+            "C5",
+            0.5
+          ],
+          [
+            "D5",
+            1.0
+          ],
+          [
+            "G4",
+            1.0
+          ]
+        ],
+        [
+          [
+            "A4",
+            1.5
+          ],
+          [
+            "B4",
+            0.5
+          ],
+          [
+            "A4",
+            1.0
+          ],
+          [
+            "F#4",
+            1.0
+          ]
+        ],
+        [
+          [
+            "G4",
+            1.0
+          ],
+          [
+            "A4",
+            0.5
+          ],
+          [
+            "B4",
+            0.5
+          ],
+          [
+            "D5",
+            1.0
+          ],
+          [
+            "C5",
+            1.0
+          ]
+        ],
+        [
+          [
+            "B4",
+            1.0
+          ],
+          [
+            "A4",
+            0.5
+          ],
+          [
+            "G4",
+            0.5
+          ],
+          [
+            "F#4",
+            1.0
+          ],
+          [
+            "G4",
+            1.0
+          ]
+        ],
+        [
+          [
+            "D5",
+            1.0
+          ],
+          [
+            "B4",
+            0.5
+          ],
+          [
+            "C5",
+            0.5
+          ],
+          [
+            "E5",
+            1.0
+          ],
+          [
+            "D5",
+            1.0
+          ]
+        ],
+        [
+          [
+            "C5",
+            1.0
+          ],
+          [
+            "B4",
+            1.0
+          ],
+          [
+            "A4",
+            1.0
+          ],
+          [
+            "G4",
+            1.0
+          ]
+        ],
+        [
+          [
+            "G4",
+            1.0
+          ],
+          [
+            "A4",
+            0.5
+          ],
+          [
+            "B4",
+            0.5
+          ],
+          [
+            "C5",
+            1.0
+          ],
+          [
+            "E5",
+            1.0
+          ]
+        ],
+        [
+          [
+            "D5",
+            0.5
+          ],
+          [
+            "B4",
+            0.5
+          ],
+          [
+            "A4",
+            1.0
+          ],
+          [
+            "G4",
+            2.0
+          ]
+        ]
+      ],
+      "level": 3,
+      "style": [
+        "question and answer",
+        "gentle",
+        "warm"
+      ]
+    },
+    "practice_note": "The question and answer shape works. Bars one and two lean on the open A4 and F sharp, and bars three and four answer them with a clear climb, so the phrase feels like a real conversation. The new key gives the tune a fresh colour. The weak spot is the walk home in bar eight: stepping from A4 down to G4 is too neat, like coming down the stairs I just climbed, and the held G4 may sound more like the radiator stopping than the tune finishing. Next time, try an F major tune that asks in bars one and two, answers in bars three and four, and ends its walk home by stepping down to a C4 that is not quite the tonic, so the last note still feels like a question.",
+    "topics": [
+      "radiator",
+      "shortest day",
+      "dust sheet",
+      "g major"
+    ],
+    "enjoyment": 8,
+    "learned": [
+      [
+        "topic:g major",
+        0.556
+      ],
+      [
+        "music:question and answer",
+        0.556
+      ],
+      [
+        "music:warm",
+        0.556
+      ]
+    ]
   }
 ]
