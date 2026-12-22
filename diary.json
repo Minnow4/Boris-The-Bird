@@ -3819,5 +3819,24 @@
         0.029
       ]
     ]
+  },
+  {
+    "date": "2026-12-22",
+    "slot": "afternoon",
+    "location": "orchard",
+    "activity": "eat",
+    "mood": "peckish, joyful",
+    "diary": "Afternoon, and it's Tuesday the twenty-second of December, my fifteenth day. The light has gone thin and gold over the orchard, and the frost is creeping back across the grass under the pear tree. My stomach has been making its station-platform noises since my midday tune, so I've come down for a proper late meal of windfalls. They're still wearing their white frost hats, and underneath they're as sweet as ever, which I'm starting to think is the apples' way of saying well done for getting up early. My energy is only a middling sort of warm, so once I've eaten I'll find a sensible branch for a short rest.\n\nThe robin still hasn't come back to supervise, so I've been eating in peace, which is a little lonely but mostly very nice. Tomorrow I'd like to try the new ending of Knock and Answer on the library keys, if the dust sheet has finished sulking.",
+    "photo": "2026-12-22-afternoon.svg",
+    "expression": "content",
+    "caption": "Frost-hatted windfall breakfast, round as ever, very pleased with the apples.",
+    "topics": [
+      "windfalls",
+      "frost",
+      "winter light",
+      "robin"
+    ],
+    "enjoyment": 8,
+    "learned": []
   }
 ]
