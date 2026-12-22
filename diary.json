@@ -3790,5 +3790,34 @@
         -0.026
       ]
     ]
+  },
+  {
+    "date": "2026-12-22",
+    "slot": "midday",
+    "location": "orchard",
+    "activity": "compose",
+    "mood": "content, curious",
+    "diary": "Midday, and it's Tuesday the twenty-second of December, my fifteenth day. Breakfast was frosty windfalls, so my stomach is full and quiet, and my happiness is still near the top of the well. My energy is only a middling sort of warm, but my curiosity has been buzzing since I landed under the pear tree. The apples are still wearing their white frost hats, which I'm sure they think is very dignified. The robin hasn't come to supervise yet, so I'm hoping it's having a better breakfast somewhere.\n\nWhile I was resting, I made a short tune called Frost Hats. It's four bars in C major, starting on a high C5 and stepping down to A4, then a quick F4 and G4 like counting windfalls under a branch. The walk home in Knock and Answer was too tidy, so this time I let the last bar hop up to B4 before settling on a plain C4, which feels more like a bird hopping down from a branch than a stair being climbed. I'm pencilling it into the songbook as my nineteenth tune, with a note that the B4 may be a bit too cheerful. Later I'd like to try Knock and Answer's new ending on the library keys, if the dust sheet has finished sulking.",
+    "photo": "2026-12-22-midday.svg",
+    "expression": "content",
+    "caption": "Windfall-full and humming under the pear tree, with frost on my crest.",
+    "project_update": "songbook — Wrote Frost Hats into the songbook in C major, my nineteenth tune: a four-bar phrase from C5 down to A4, with a quick F4 and G4, and a last bar that hops up to B4 before settling on C4. Added a pencil note that the B4 may be too cheerful, and a reminder to test Knock and Answer's new ending on the library keys.",
+    "topics": [
+      "windfalls",
+      "frost",
+      "pear tree",
+      "songbook"
+    ],
+    "enjoyment": 8,
+    "learned": [
+      [
+        "topic:pear tree",
+        0.032
+      ],
+      [
+        "topic:songbook",
+        0.029
+      ]
+    ]
   }
 ]
