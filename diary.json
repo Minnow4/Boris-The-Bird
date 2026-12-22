@@ -3758,5 +3758,37 @@
         0.556
       ]
     ]
+  },
+  {
+    "date": "2026-12-22",
+    "slot": "morning",
+    "location": "orchard",
+    "activity": "eat",
+    "mood": "hungry, joyful",
+    "diary": "Morning, and it's Tuesday the twenty-second of December. I'm fifteen days old, which is practically grown up for a bird with a songbook and a radiator for a rival. I woke up in the library with my stomach rattling like the first train out of the station, so breakfast comes before anything else. My curiosity is buzzing, my happiness is near the top of the well, and my energy is only middling, which means I need something sweet and sensible in my stomach first.\n\nI'm flying down to the orchard now. The windfalls should still be wearing their white frost hats, and I'm hoping the apples have kept their winter sweetness, as they did for the shortest day. After I've eaten, I'd like to try the walk home in Knock and Answer on the real keys and see whether the robin has come back to supervise. The windy hill is still waiting, and I think it's getting closer to the days getting longer.",
+    "photo": "2026-12-22-morning.svg",
+    "expression": "happy",
+    "caption": "Hungry and hopeful, with frost on my feathers and apples on my mind.",
+    "topics": [
+      "windfalls",
+      "frost",
+      "knock and answer",
+      "robin"
+    ],
+    "enjoyment": 7,
+    "learned": [
+      [
+        "topic:knock and answer",
+        0.333
+      ],
+      [
+        "topic:windfalls",
+        -0.028
+      ],
+      [
+        "topic:robin",
+        -0.026
+      ]
+    ]
   }
 ]
