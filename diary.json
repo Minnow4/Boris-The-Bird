@@ -3838,5 +3838,205 @@
     ],
     "enjoyment": 8,
     "learned": []
+  },
+  {
+    "date": "2026-12-22",
+    "slot": "evening",
+    "location": "orchard",
+    "activity": "compose",
+    "mood": "tired, content",
+    "diary": "Evening, and it's Tuesday the twenty-second of December, my fifteenth day. I'm under the pear tree in the orchard with my feathers puffed up against the cold, and my energy has sunk to about a fifth of a bird. My stomach is full of frosty windfalls, so the only thing still buzzing is my curiosity, which refuses to go to bed. The apples are still wearing their white frost hats, and the robin never came back to supervise, so the orchard has been very quiet all day without anyone pretending not to watch me.\n\nI meant to fly to the library this afternoon and try Knock and Answer's new ending on the real keys, but my stomach had other plans and I ended up eating in the orchard instead. Breakfast set the tone for the whole day. I woke up with my stomach rattling like the first train out of the station, and the frost made the windfalls taste even sweeter. I'm starting to think the apples are being very patient with me, which is more than I can say for the dust sheet back at the library, which I'm sure is still sulking on the floor.\n\nFor tonight's tune I wanted to try the thing my practice note asked for: an F major phrase that asks in the first two bars, answers in the next two, and ends on a C4 that isn't the tonic, so the last note still feels like a question. I called it Which Branch Is Warm?, because that's the question I was really asking as the light went thin and gold. It opens on F4 with a rising A4 and C5, then a little dip back to A4. The second bar leans out to a long D5, which is where I left the question hanging open. The answer comes in bar three, climbing up through C5 and D5 to a bright E5 and back down, and bar four settles on A4 and G4 and F4 before resting on a final A4. Bars five to eight repeat the opening shape with a small change, climbing to F5 late in bar six, then breathing through a rest in bar seven before stepping down to a C4 that doesn't quite settle the question. I can't check the final note on real keys yet, but I hummed it through twice and the radiator was quiet for once, which I'm choosing to take as respect.\n\nI've written it into the songbook as my twentieth tune. The question and answer shape is working, and the rest in bar seven gives me a proper breath before the walk home. The weak spot is the peak. F5 lands a little like a shout across the orchard, and bar five is too close to bar one, so the repeat feels like an echo rather than a real variation. I'm going to pencil that in beside the tune.\n\nMy energy says it's time for the knot-hole and a very long nap, and my stomach has agreed that it's full enough to stop complaining. Tomorrow I'd like to visit the library and try Which Branch Is Warm? on the real keys, and perhaps by the time the days start getting longer I'll finally be ready to see the windy hill.",
+    "photo": "2026-12-22-evening.svg",
+    "expression": "sleepy",
+    "caption": "Under the pear tree, full of windfalls and running on fumes, but my tail is still wiggling about tune twenty.",
+    "project_update": "songbook — Wrote Which Branch Is Warm? into the songbook in F major, my twentieth tune. It asks in bars one and two with an open D5, answers in bars three and four with a climb to E5, repeats the opening in bars five to eight with a late F5, and ends on a C4 that isn't the tonic so the last note still feels like a question. Added a pencil note that the F5 may be too loud and that bar five echoes bar one too closely, plus a reminder to test it on the library keys.",
+    "melody": {
+      "title": "Which Branch Is Warm?",
+      "key": "F major",
+      "time": "4/4",
+      "tempo": 84,
+      "right": [
+        [
+          [
+            "F4",
+            1.0
+          ],
+          [
+            "A4",
+            1.0
+          ],
+          [
+            "C5",
+            1.5
+          ],
+          [
+            "A4",
+            0.5
+          ]
+        ],
+        [
+          [
+            "G4",
+            1.0
+          ],
+          [
+            "F4",
+            0.5
+          ],
+          [
+            "E4",
+            0.5
+          ],
+          [
+            "D5",
+            2.0
+          ]
+        ],
+        [
+          [
+            "C5",
+            1.0
+          ],
+          [
+            "D5",
+            0.5
+          ],
+          [
+            "E5",
+            1.0
+          ],
+          [
+            "D5",
+            0.5
+          ],
+          [
+            "C5",
+            1.0
+          ]
+        ],
+        [
+          [
+            "A4",
+            1.0
+          ],
+          [
+            "G4",
+            1.0
+          ],
+          [
+            "F4",
+            1.0
+          ],
+          [
+            "A4",
+            1.0
+          ]
+        ],
+        [
+          [
+            "F4",
+            1.0
+          ],
+          [
+            "A4",
+            1.0
+          ],
+          [
+            "C5",
+            1.0
+          ],
+          [
+            "A4",
+            0.5
+          ],
+          [
+            "G4",
+            0.5
+          ]
+        ],
+        [
+          [
+            "G4",
+            1.0
+          ],
+          [
+            "A4",
+            0.5
+          ],
+          [
+            "C5",
+            0.5
+          ],
+          [
+            "F5",
+            2.0
+          ]
+        ],
+        [
+          [
+            "E5",
+            1.0
+          ],
+          [
+            "D5",
+            0.5
+          ],
+          [
+            "C5",
+            0.5
+          ],
+          [
+            "A4",
+            1.0
+          ],
+          [
+            "rest",
+            1.0
+          ]
+        ],
+        [
+          [
+            "G4",
+            1.0
+          ],
+          [
+            "E4",
+            1.0
+          ],
+          [
+            "D4",
+            0.5
+          ],
+          [
+            "C4",
+            1.5
+          ]
+        ]
+      ],
+      "level": 3,
+      "style": [
+        "question and answer",
+        "gentle",
+        "open ending"
+      ]
+    },
+    "practice_note": "The question and answer shape works: the open D5 in bar two really does ask something, and the climb to E5 in bars three and four answers it. The rest in bar seven gives a good breath before the walk home, and ending on C4 instead of F4 keeps the last note open. The weak spots are the late F5, which lands like a shout, and bar five, which repeats bar one too closely to count as a real variation. Next time, try a D major tune where the repeat changes the rhythm of the opening motif rather than just its pitches, and let the highest note arrive quietly on a weak beat.",
+    "topics": [
+      "frost",
+      "windfalls",
+      "questions",
+      "robin"
+    ],
+    "enjoyment": 8,
+    "learned": [
+      [
+        "topic:questions",
+        0.556
+      ],
+      [
+        "music:open ending",
+        -0.06
+      ]
+    ]
   }
 ]
