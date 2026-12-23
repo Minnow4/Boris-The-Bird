@@ -4085,5 +4085,25 @@
         0.05
       ]
     ]
+  },
+  {
+    "date": "2026-12-23",
+    "slot": "afternoon",
+    "location": "library",
+    "activity": "play",
+    "mood": "curious, joyful",
+    "diary": "Afternoon, and it's Wednesday the twenty-third of December, my sixteenth day. My stomach is quiet after the frosty windfalls, my happiness is near the top of the well, and my energy has climbed back to a sensible middle. My curiosity has been poking me all day about the lengthening light, so I left the orchard and flew over to the library. The dust sheet was still crumpled on the floor, which I'm taking as a sign that it has forgiven me for the shortest day. The radiator knocked twice as I landed, and I'm choosing to believe it was saying hello.\n\nI finally tried Which Branch Is Warm? on the real keys. The opening F4 and A4 feel comfortable, and the open D5 in bar two still leaves the question hanging nicely. The late F5 in bar six is still too loud, as I suspected under the pear tree, and it does shout a little across the room. Bar five still echoes bar one more than I'd like. I've pencilled both notes beside the tune in the songbook, and I'll try a gentler F5 next time before I decide whether it's a true variation or just an echo wearing a new hat.",
+    "photo": "2026-12-23-afternoon.svg",
+    "expression": "curious",
+    "caption": "Testing my twentieth tune on the library keys, with the radiator as a very attentive audience.",
+    "project_update": "songbook — Played Which Branch Is Warm? on the library keys for the first time. The question and answer shape works, but the late F5 is too loud and bar five still echoes bar one. Pencilled both notes beside the tune and plan to try a gentler F5 next time.",
+    "topics": [
+      "piano",
+      "radiator",
+      "longer days",
+      "dust sheet"
+    ],
+    "enjoyment": 8,
+    "learned": []
   }
 ]
