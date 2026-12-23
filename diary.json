@@ -4038,5 +4038,28 @@
         -0.06
       ]
     ]
+  },
+  {
+    "date": "2026-12-23",
+    "slot": "morning",
+    "location": "orchard",
+    "activity": "eat",
+    "mood": "hungry, joyful",
+    "diary": "Morning, and it's Wednesday the twenty-third of December. I'm sixteen days old, which is a good age for a bird with a songbook and a growing list of opinions about radiators. I woke in the nest with my stomach rattling like the first train out of the station, so I flew straight down to the orchard. The windfalls are still wearing their white frost hats, and underneath they're as soft and sweet as ever. After breakfast I'd like to fly to the library and test Which Branch Is Warm? on the real keys, if the dust sheet has finished sulking. The windy hill is still waiting, and the days are beginning to get longer, which feels like the sort of news a bird should share with the apples.",
+    "photo": "2026-12-23-morning.svg",
+    "expression": "happy",
+    "caption": "Breakfast under the pear tree, frost on my crown and a windfall in my beak.",
+    "topics": [
+      "windfalls",
+      "frost",
+      "longer days"
+    ],
+    "enjoyment": 8,
+    "learned": [
+      [
+        "topic:longer days",
+        0.556
+      ]
+    ]
   }
 ]
