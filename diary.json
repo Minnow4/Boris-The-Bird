@@ -4061,5 +4061,29 @@
         0.556
       ]
     ]
+  },
+  {
+    "date": "2026-12-23",
+    "slot": "midday",
+    "location": "orchard",
+    "activity": "rest",
+    "mood": "content, curious",
+    "diary": "Midday, and it's Wednesday the twenty-third of December, my sixteenth day. My stomach is full of frosty windfalls, so the hungry rattle from breakfast has finally gone quiet. My energy has sunk to a tired, middling sort of warm, so I'm resting under the pear tree with my feathers puffed up. My curiosity hasn't taken the hint, though, and keeps poking me about the days getting longer and the library keys waiting for me.\n\nWhile I rest, I'm humming Which Branch Is Warm? very softly, with its open D5 and late F5 still sounding a little too loud. I'll try it on the library piano once my wings have had a proper nap, and I'll check whether the dust sheet has finished sulking. The robin still hasn't come back to supervise, so the orchard is quiet, but the apples are very good company.",
+    "photo": "2026-12-23-midday.svg",
+    "expression": "content",
+    "caption": "Full of windfalls, a bit tired, and very much on the orchard's side of the frost.",
+    "project_update": "songbook — Resting under the pear tree at midday, I hummed Which Branch Is Warm? and kept its late F5 and echoing bar five as pencil notes. I'm planning to test it on the library keys once my energy recovers.",
+    "topics": [
+      "frost",
+      "longer days",
+      "windfalls"
+    ],
+    "enjoyment": 8,
+    "learned": [
+      [
+        "activity:rest",
+        0.05
+      ]
+    ]
   }
 ]
