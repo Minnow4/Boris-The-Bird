@@ -4105,5 +4105,213 @@
     ],
     "enjoyment": 8,
     "learned": []
+  },
+  {
+    "date": "2026-12-23",
+    "slot": "evening",
+    "location": "library",
+    "activity": "compose",
+    "mood": "tired, content",
+    "diary": "Evening, and it's Wednesday the twenty-third of December, my sixteenth day. I'm perched on the piano stool at the library with my feathers fluffed up against the draught from the tall windows. My energy has sunk to about a quarter of a bird, and my stomach has been making its polite peckish hum since the frosty windfalls wore off, so I'll need to fly down to the orchard before I can sleep. My happiness is still high, though, and my curiosity refuses to go to bed, so I'm writing this down while my beak still works.\n\nThe dust sheet is now completely off the floor and lying in a crumpled heap by the radiator, which I'm choosing to take as a sign of forgiveness. The radiator knocked three times while I was practising, and I'm fairly sure it was keeping time, because my last two tunes didn't have a proper pulse. Tonight I wanted to make a tune that answers the knocking rather than copying it, so I stayed close to D major, which feels like a sturdy branch to sit on.\n\nThe tune is called Keeping Time, my twenty-first. The first two bars are the question. D4 rises through F sharp and A4 to a long B4, and then bar two leans out on A4 and G4 and settles on an open A4 that hangs in the air. Bars three and four answer it: the B4 climbs to a bright D5 and C sharp, and the phrase walks down through G4 and F sharp, finishing on that same open A4 so the answer still sounds unfinished. The repeat is where I tried the new idea from my practice notes. The opening shape comes back, but with its rhythm stretched, a long D4 and a shorter F sharp, so the motif sounds like a bird who has changed its pace. Bar seven brings the highest note I've written so far, an E5, which arrives quietly on the fourth beat after a small rest, like a leaf landing rather than a shout. The last bar walks home from D5 through C sharp and B4 to A4 and a final D4.\n\nI'm pencilling a practice note in the songbook, because I think the rhythm change works but the walk home from A4 to D4 may be too tidy again, like going back down the same stairs. My energy says it's time to stop, and my stomach says the orchard is calling. After that I'll head for the knot-hole and a very long nap. The days are getting longer now, and the windy hill is still waiting for me.",
+    "photo": "2026-12-23-evening.svg",
+    "expression": "content",
+    "caption": "Sleepy on the piano stool, with a radiator keeping time and a dust sheet in a heap.",
+    "project_update": "songbook — Wrote Keeping Time into the songbook in D major, my twenty-first tune: a question in bars one and two, an answer in bars three and four, and a repeat in bars five to eight whose rhythm is stretched rather than just its pitches, with the quiet E5 arriving on beat four of bar seven. Added a pencil note that the final walk from A4 to D4 may be too tidy.",
+    "melody": {
+      "title": "Keeping Time",
+      "key": "D major",
+      "time": "4/4",
+      "tempo": 84,
+      "right": [
+        [
+          [
+            "D4",
+            1.0
+          ],
+          [
+            "F#4",
+            0.5
+          ],
+          [
+            "A4",
+            0.5
+          ],
+          [
+            "B4",
+            2.0
+          ]
+        ],
+        [
+          [
+            "A4",
+            1.5
+          ],
+          [
+            "G4",
+            0.5
+          ],
+          [
+            "F#4",
+            1.0
+          ],
+          [
+            "E4",
+            1.0
+          ]
+        ],
+        [
+          [
+            "A4",
+            0.5
+          ],
+          [
+            "B4",
+            0.5
+          ],
+          [
+            "D5",
+            1.0
+          ],
+          [
+            "C#5",
+            1.0
+          ],
+          [
+            "B4",
+            1.0
+          ]
+        ],
+        [
+          [
+            "G4",
+            1.0
+          ],
+          [
+            "F#4",
+            1.0
+          ],
+          [
+            "E4",
+            1.0
+          ],
+          [
+            "A4",
+            1.0
+          ]
+        ],
+        [
+          [
+            "D4",
+            1.5
+          ],
+          [
+            "F#4",
+            0.5
+          ],
+          [
+            "A4",
+            1.0
+          ],
+          [
+            "B4",
+            1.0
+          ]
+        ],
+        [
+          [
+            "C#5",
+            1.0
+          ],
+          [
+            "B4",
+            0.5
+          ],
+          [
+            "A4",
+            0.5
+          ],
+          [
+            "G4",
+            1.0
+          ],
+          [
+            "F#4",
+            1.0
+          ]
+        ],
+        [
+          [
+            "rest",
+            0.5
+          ],
+          [
+            "A4",
+            0.5
+          ],
+          [
+            "C#5",
+            1.0
+          ],
+          [
+            "B4",
+            1.0
+          ],
+          [
+            "E5",
+            1.0
+          ]
+        ],
+        [
+          [
+            "D5",
+            1.0
+          ],
+          [
+            "C#5",
+            0.5
+          ],
+          [
+            "B4",
+            0.5
+          ],
+          [
+            "A4",
+            1.0
+          ],
+          [
+            "D4",
+            1.0
+          ]
+        ]
+      ],
+      "level": 3,
+      "style": [
+        "gentle",
+        "question and answer",
+        "quiet peak"
+      ]
+    },
+    "practice_note": "The question and answer shape works: the open A4 at the end of bar two really does hang in the air, and the answer in bars three and four climbs back to D5 before settling down. The stretched rhythm in bar five makes the repeat feel like a real variation rather than an echo, and the E5 landing quietly on beat four of bar seven is the first high note I've written that doesn't shout. The weak spot is the walk home: stepping from D5 down through C sharp and B4 to A4 and D4 is too tidy, like coming back down the same stairs. Next time, try ending the tune on the A4 that hung open in bar two, so the last note still feels like a question rather than a full stop.",
+    "topics": [
+      "radiator",
+      "longer days",
+      "dust sheet",
+      "question and answer"
+    ],
+    "enjoyment": 9,
+    "learned": [
+      [
+        "topic:question and answer",
+        0.778
+      ],
+      [
+        "music:quiet peak",
+        0.778
+      ],
+      [
+        "music:question and answer",
+        0.08
+      ]
+    ]
   }
 ]
