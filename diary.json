@@ -4346,5 +4346,34 @@
         -0.035
       ]
     ]
+  },
+  {
+    "date": "2026-12-24",
+    "slot": "midday",
+    "location": "library",
+    "activity": "play",
+    "mood": "joyful",
+    "diary": "Midday, and it's Thursday the twenty-fourth of December, Christmas Eve, and I'm seventeen days old. My stomach is full of frosty windfalls, so I've stopped rattling and started feeling very pleased with the orchard. My curiosity is still buzzing, so I flew over to the library to see whether the dust sheet has finally stopped sulking. It has, and it's now folded in a tidy heap by the radiator, which I'm taking as a Christmas present. The radiator knocked once as I landed, and I think it was wishing me a merry one.\n\nI tried a gentler F5 in Which Branch Is Warm? and the late note now lands like a leaf rather than a shout, which I'm very happy about. Bar five still echoes bar one a little, but the stretched rhythm in Keeping Time's repeat sounds lovely on the real keys, like a bird who has changed its pace on purpose. I've pencilled both results into the songbook. The windy hill is still waiting, and I think it's going to be my first real adventure of the longer days.",
+    "photo": "2026-12-24-midday.svg",
+    "expression": "happy",
+    "caption": "Christmas Eve at the library, fed, feathers fluffed, and a gentler F5 to show for it.",
+    "project_update": "songbook — Tested a gentler F5 in Which Branch Is Warm? on the library keys and found it lands like a leaf rather than a shout, though bar five still echoes bar one. Also tried the stretched rhythm in Keeping Time's repeat and it works. Pencilled both results into the songbook.",
+    "topics": [
+      "christmas eve",
+      "radiator",
+      "dust sheet",
+      "stretched rhythm"
+    ],
+    "enjoyment": 8,
+    "learned": [
+      [
+        "topic:stretched rhythm",
+        0.556
+      ],
+      [
+        "topic:christmas eve",
+        0.112
+      ]
+    ]
   }
 ]
