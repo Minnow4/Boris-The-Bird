@@ -4375,5 +4375,30 @@
         0.112
       ]
     ]
+  },
+  {
+    "date": "2026-12-24",
+    "slot": "afternoon",
+    "location": "library",
+    "activity": "compose",
+    "mood": "tired, joyful",
+    "diary": "Afternoon on Christmas Eve, and I'm seventeen days old. My happiness is near the top of the well, my curiosity is refusing to rest, and my energy has sunk to a tired, sleepy sort of warm. My stomach has started its polite peckish hum, so the orchard will have to wait a little longer for a proper meal. I've stayed on the piano stool with my feathers fluffed up, and the radiator knocked once as if to remind me that it's still keeping time.\n\nI tried a short tune called Last Light on the Keys, a four-bar phrase in D major that steps down from a bright D5 to a gentle A4 and then rests before the final D4. The rest in bar three is the best part, since it gives the tune a small pause like a bird waiting on a branch for the light to change. The last note still feels a little too tidy, so I've pencilled a question mark beside it in the songbook. The days are getting longer now, and the windy hill is still waiting for me when my wings have had their nap.",
+    "photo": "2026-12-24-afternoon.svg",
+    "expression": "sleepy",
+    "caption": "Christmas Eve at the piano, very tired and very pleased about it.",
+    "project_update": "songbook — Wrote Last Light on the Keys into the songbook as a short D major phrase with a deliberate rest in bar three, and pencilled a question mark beside the final D4 because it may be too tidy.",
+    "topics": [
+      "christmas eve",
+      "radiator",
+      "longer days",
+      "piano"
+    ],
+    "enjoyment": 8,
+    "learned": [
+      [
+        "topic:christmas eve",
+        0.038
+      ]
+    ]
   }
 ]
