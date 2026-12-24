@@ -4400,5 +4400,193 @@
         0.038
       ]
     ]
+  },
+  {
+    "date": "2026-12-24",
+    "slot": "evening",
+    "location": "library",
+    "activity": "compose",
+    "mood": "tired, joyful",
+    "diary": "Evening on Christmas Eve, and I'm seventeen days old, sitting on the piano stool at the library with my feathers fluffed up against the draught from the tall windows. My energy has sunk to about a tenth of a bird, which is a very small amount of bird, but my happiness is still near the top of the well and my curiosity refuses to go to bed. My stomach has been making its polite peckish hum since the frosty windfalls wore off, so the orchard will have to wait a little longer. The dust sheet is still folded in its tidy heap by the radiator, and the radiator has just knocked once, which I'm choosing to hear as a Christmas wish.\n\nThis afternoon I wrote Last Light on the Keys and then sat with its question mark for a while. Tonight I wanted to try the thing my practice notes kept asking for: a tune that ends on the same open note it started its question with, so the last breath still hangs in the air. I called it Open A on the Branch, because the A4 at the end of the second bar is the note I keep coming back to, like a bird that has landed on a branch and forgotten to fly off. The first bar asks with D4, F sharp and a long A4 that leans toward B4. The second bar holds that A4 for two whole beats, so the question stays open, and then it drifts down through G4 and F sharp.\n\nThe answer comes in bars three and four, climbing up through A4 and B4 to D5 and C sharp, then settling down through B4, A4 and G4 to F sharp. Bars five and six are the repeat, and I stretched the rhythm again, with a long D4 and a shorter F sharp, so the motif sounds like a bird who has slowed down for the holiday. The peak is only a C sharp, which I like because it doesn't shout. The last two bars walk down from G4 through F sharp and E4 to D4, and then they climb back up to that A4 and stop there. I can't check the final note on the real keys yet, but I hummed it under my breath and the radiator was quiet, which I'm counting as respect.\n\nMy energy says it's time for the knot-hole and a very long nap, and my stomach says it will forgive me if I come back to the orchard in the morning. I've written Open A on the Branch into the songbook as my twenty-third tune. The question and answer shape is working, and the open ending feels truer than the last few walks home. The weak spot is the middle of the tune: the stretched rhythm from the last tune is getting too comfortable, and I may be starting to repeat myself. The windy hill is still waiting, and the days are getting longer, so I'll go to sleep thinking about that.",
+    "photo": "2026-12-24-evening.svg",
+    "expression": "sleepy",
+    "caption": "Christmas Eve at the piano, feathers fluffed, very nearly asleep on the keys.",
+    "project_update": "songbook — Wrote Open A on the Branch into the songbook in D major as my twenty-third tune. It asks in bars one and two, answers in bars three and four, and ends by climbing back to the A4 that hung open in bar two. Added a pencil note that the stretched rhythm from Keeping Time may be becoming a habit.",
+    "melody": {
+      "title": "Open A on the Branch",
+      "key": "D major",
+      "time": "4/4",
+      "tempo": 84,
+      "right": [
+        [
+          [
+            "D4",
+            1.0
+          ],
+          [
+            "F#4",
+            1.0
+          ],
+          [
+            "A4",
+            1.5
+          ],
+          [
+            "B4",
+            0.5
+          ]
+        ],
+        [
+          [
+            "A4",
+            2.0
+          ],
+          [
+            "G4",
+            1.0
+          ],
+          [
+            "F#4",
+            1.0
+          ]
+        ],
+        [
+          [
+            "E4",
+            0.5
+          ],
+          [
+            "F#4",
+            0.5
+          ],
+          [
+            "A4",
+            1.0
+          ],
+          [
+            "B4",
+            1.0
+          ],
+          [
+            "D5",
+            1.0
+          ]
+        ],
+        [
+          [
+            "C#5",
+            1.0
+          ],
+          [
+            "B4",
+            0.5
+          ],
+          [
+            "A4",
+            0.5
+          ],
+          [
+            "G4",
+            1.0
+          ],
+          [
+            "F#4",
+            1.0
+          ]
+        ],
+        [
+          [
+            "D4",
+            1.5
+          ],
+          [
+            "F#4",
+            0.5
+          ],
+          [
+            "A4",
+            1.0
+          ],
+          [
+            "B4",
+            1.0
+          ]
+        ],
+        [
+          [
+            "rest",
+            0.5
+          ],
+          [
+            "A4",
+            0.5
+          ],
+          [
+            "C#5",
+            1.0
+          ],
+          [
+            "B4",
+            1.0
+          ],
+          [
+            "A4",
+            1.0
+          ]
+        ],
+        [
+          [
+            "G4",
+            1.5
+          ],
+          [
+            "F#4",
+            0.5
+          ],
+          [
+            "E4",
+            1.0
+          ],
+          [
+            "D4",
+            1.0
+          ]
+        ],
+        [
+          [
+            "F#4",
+            1.0
+          ],
+          [
+            "E4",
+            1.0
+          ],
+          [
+            "A4",
+            2.0
+          ]
+        ]
+      ],
+      "level": 3,
+      "style": [
+        "gentle",
+        "question and answer",
+        "open ending"
+      ]
+    },
+    "practice_note": "The question and answer shape works, and ending on the A4 that hung open in bar two gives the last note a real sense of being unfinished. The weak spot is bar five: the stretched rhythm is becoming a habit, so the repeat is starting to feel like a repeat of the last tune rather than a new idea. Next time, try a D major tune whose repeat changes the direction of the motif rather than its rhythm, for example by climbing where the opening fell, and let the final note be the fifth above the tonic rather than the tonic itself.",
+    "topics": [
+      "christmas eve",
+      "radiator",
+      "open endings",
+      "longer days"
+    ],
+    "enjoyment": 8,
+    "learned": [
+      [
+        "topic:open endings",
+        0.556
+      ]
+    ]
   }
 ]
