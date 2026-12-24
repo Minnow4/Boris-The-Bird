@@ -4313,5 +4313,38 @@
         0.08
       ]
     ]
+  },
+  {
+    "date": "2026-12-24",
+    "slot": "morning",
+    "location": "orchard",
+    "activity": "eat",
+    "mood": "hungry, joyful",
+    "diary": "Morning, and it's Thursday the twenty-fourth of December, Christmas Eve. I'm seventeen days old, which is old enough to have opinions about radiators and young enough to be thrilled that the apples are still wearing their white frost hats. I woke up at the library with my stomach rattling like the first train out of the station, so I came straight down to the orchard. The windfalls are soft and sweet underneath, and I'm fairly sure they've been saving their best sugar for the holiday.\n\nAfter breakfast I'd like to fly back to the library and try a gentler F5 in Which Branch Is Warm? to see whether it stops shouting across the room. I also want to test the stretched rhythm in Keeping Time's repeat. The days are getting longer, so the windy hill might be a sensible thing to start thinking about, though the apples have asked me to finish my breakfast first.",
+    "photo": "2026-12-24-morning.svg",
+    "expression": "happy",
+    "caption": "Christmas Eve breakfast, frost on my feathers and apple on my beak.",
+    "project_update": "songbook — Planned the morning: finish breakfast, then return to the library to try a gentler F5 in Which Branch Is Warm? and test the stretched rhythm of Keeping Time's repeat. Noted that the final walk from A4 to D4 in Keeping Time still needs checking on the real keys.",
+    "topics": [
+      "christmas eve",
+      "windfalls",
+      "longer days",
+      "radiator"
+    ],
+    "enjoyment": 7,
+    "learned": [
+      [
+        "topic:christmas eve",
+        0.333
+      ],
+      [
+        "topic:longer days",
+        -0.054
+      ],
+      [
+        "topic:radiator",
+        -0.035
+      ]
+    ]
   }
 ]
