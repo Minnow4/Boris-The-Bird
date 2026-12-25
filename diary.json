@@ -4657,5 +4657,205 @@
     ],
     "enjoyment": 8,
     "learned": []
+  },
+  {
+    "date": "2026-12-25",
+    "slot": "evening",
+    "location": "orchard",
+    "activity": "compose",
+    "mood": "sleepy, content",
+    "diary": "Evening on Christmas Day, Friday the twenty-fifth of December, and I'm eighteen days old. I'm under the pear tree in the orchard with my feathers puffed up against the cold. My stomach is so full of windfalls that I can barely lift my head, my happiness is still near the top of the well, and my energy has sunk to about a third of a bird. My curiosity, bless it, refuses to go to bed. The frost hats have melted into little puddles on the grass, and the apples look as pleased with themselves as I feel.\n\nToday began at the library with a rattling stomach and ended here in the orchard with a very full one. In between, I finally played Open A on the Branch on the real keys in my head, since the radiator was busy being festive and didn't join in for a concert. I'm told the dust sheet is still in its tidy heap by the radiator, and I've decided it is wearing a small piece of tinsel, because it's Christmas and nobody can stop me from believing that.\n\nFor tonight's tune I wanted to try the thing my practice notes kept asking for: a D major tune whose repeat changes the direction of the opening motif instead of its rhythm. The opening falls from D5 down to A4 and F sharp, and then the repeat climbs from D4 up through A4 and B4 to D5 and E5, so the same shape is turned upside down like a bird hanging from a branch. I called it Climbing Where It Fell. The first two bars ask and hang open on the A4, the answer in bars three and four climbs and settles, and the repeat climbs back up the stairs I came down. The peak is a quiet E5 on the first beat of bar six, which is loud enough to be seen but doesn't shout across the orchard. The last bar steps down gently through G4 and F sharp to a long A4, so the final note is the fifth above the tonic and still hangs in the air like a question.\n\nI've written it into the songbook as my twenty-fourth tune. I like the reversed motif, and the climb in bars five and six feels like a real change rather than a copy. The weak spot is bar seven, which climbs in a neat row of steps, so it sounds a bit like someone counting stairs on the way up. I'll pencil that in beside the tune, and then my stomach and my energy have agreed that the knot-hole and a very long nap are the only sensible plans. The windy hill is still waiting, and I think I'll visit it once the days are a little longer and my wings are feeling brave.",
+    "photo": "2026-12-25-evening.svg",
+    "expression": "sleepy",
+    "caption": "Christmas evening under the pear tree, very full and very sleepy, with a tinsel-free dust sheet still on my mind.",
+    "project_update": "songbook — Christmas evening: wrote Climbing Where It Fell into the songbook as my twenty-fourth tune in D major. The repeat climbs where the opening fell, and it ends on the A4 fifth above the tonic. Pencilled a note that bar seven climbs too neatly, like counting stairs.",
+    "melody": {
+      "title": "Climbing Where It Fell",
+      "key": "D major",
+      "time": "4/4",
+      "tempo": 90,
+      "right": [
+        [
+          [
+            "D5",
+            1.0
+          ],
+          [
+            "C#5",
+            0.5
+          ],
+          [
+            "B4",
+            0.5
+          ],
+          [
+            "A4",
+            1.0
+          ],
+          [
+            "F#4",
+            1.0
+          ]
+        ],
+        [
+          [
+            "E4",
+            1.0
+          ],
+          [
+            "F#4",
+            1.0
+          ],
+          [
+            "A4",
+            2.0
+          ]
+        ],
+        [
+          [
+            "F#4",
+            1.0
+          ],
+          [
+            "A4",
+            1.0
+          ],
+          [
+            "B4",
+            1.0
+          ],
+          [
+            "D5",
+            1.0
+          ]
+        ],
+        [
+          [
+            "C#5",
+            1.0
+          ],
+          [
+            "B4",
+            0.5
+          ],
+          [
+            "A4",
+            0.5
+          ],
+          [
+            "G4",
+            1.0
+          ],
+          [
+            "F#4",
+            1.0
+          ]
+        ],
+        [
+          [
+            "D4",
+            1.0
+          ],
+          [
+            "F#4",
+            0.5
+          ],
+          [
+            "A4",
+            0.5
+          ],
+          [
+            "B4",
+            1.0
+          ],
+          [
+            "D5",
+            1.0
+          ]
+        ],
+        [
+          [
+            "E5",
+            1.0
+          ],
+          [
+            "D5",
+            0.5
+          ],
+          [
+            "C#5",
+            0.5
+          ],
+          [
+            "B4",
+            1.0
+          ],
+          [
+            "A4",
+            1.0
+          ]
+        ],
+        [
+          [
+            "G4",
+            1.0
+          ],
+          [
+            "A4",
+            1.0
+          ],
+          [
+            "B4",
+            1.0
+          ],
+          [
+            "C#5",
+            1.0
+          ]
+        ],
+        [
+          [
+            "G4",
+            0.5
+          ],
+          [
+            "F#4",
+            0.5
+          ],
+          [
+            "E4",
+            1.0
+          ],
+          [
+            "A4",
+            2.0
+          ]
+        ]
+      ],
+      "level": 3,
+      "style": [
+        "gentle",
+        "climbing",
+        "open ending"
+      ]
+    },
+    "practice_note": "The reversed motif works: the repeat climbs from D4 up to D5 and E5, so it no longer sounds like an echo of bar one. The weak spot is bar seven, where the steps from G4 to C#5 are too evenly spaced and sound like someone counting stairs. Next time, try a D major tune where the middle bars use one leap of a fourth or fifth before the final walk down, so the climb has a surprise in it.",
+    "topics": [
+      "christmas",
+      "windfalls",
+      "reversed motif",
+      "radiator"
+    ],
+    "enjoyment": 8,
+    "learned": [
+      [
+        "topic:reversed motif",
+        0.556
+      ],
+      [
+        "music:climbing",
+        0.556
+      ]
+    ]
   }
 ]
