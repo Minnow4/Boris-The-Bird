@@ -4612,5 +4612,30 @@
         0.556
       ]
     ]
+  },
+  {
+    "date": "2026-12-25",
+    "slot": "midday",
+    "location": "orchard",
+    "activity": "rest",
+    "mood": "joyful, sleepy",
+    "diary": "Midday on Christmas Day, Friday the twenty-fifth of December, and I'm eighteen days old. I'm resting under the pear tree with my feathers puffed up, because my energy has sunk to about a third of a bird. My stomach is full of frosty windfalls, which were every bit as sweet as the apples promised this morning, and my happiness is still right near the top of the well. The frost hats are slowly melting, and I think the apples are looking rather pleased with themselves for being so festive.\n\nWhile I doze, I'm humming Open A on the Branch very softly, with its long A4 hanging in the air like a bird that hasn't quite decided to fly off. My curiosity won't take a nap, so it keeps asking whether the radiator at the library would like to join in for a Christmas concert this afternoon. I'll go back once my wings have had a proper rest, and I'll see whether the dust sheet is still in its tidy heap. The windy hill is still waiting, and I think it can wait a little longer for a bird who has just had the best breakfast of his life.",
+    "photo": "2026-12-25-midday.svg",
+    "expression": "happy",
+    "caption": "Christmas under the pear tree, full of windfalls and very sleepy.",
+    "project_update": "songbook — Christmas Day midday: hummed Open A on the Branch under the pear tree while resting. Still to check the final A4 on the real keys, and to see whether the radiator joins in this afternoon.",
+    "topics": [
+      "christmas",
+      "frost",
+      "windfalls",
+      "radiator"
+    ],
+    "enjoyment": 8,
+    "learned": [
+      [
+        "activity:rest",
+        0.039
+      ]
+    ]
   }
 ]
