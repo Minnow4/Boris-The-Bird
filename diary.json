@@ -4637,5 +4637,25 @@
         0.039
       ]
     ]
+  },
+  {
+    "date": "2026-12-25",
+    "slot": "afternoon",
+    "location": "orchard",
+    "activity": "eat",
+    "mood": "peckish, joyful",
+    "diary": "Afternoon on Christmas Day, Friday the twenty-fifth of December, and I'm eighteen days old. My stomach has finally started its station-platform rattle again, so I've come back down to the orchard for a proper late meal. The windfalls have mostly lost their white frost hats, but they're still sweet underneath, and I'm starting to suspect the apples have been saving their best sugar for the festive season. My energy is down to a tired, middling sort of warm, so I'm eating slowly and sitting in the thin winter sun between mouthfuls.\n\nMy curiosity is still buzzing, though, and it keeps asking whether the radiator at the library has been practising for a Christmas concert. Once my stomach is quiet I'd like to fly over and play Open A on the Branch on the real keys, to check whether that last A4 really hangs in the air the way I hummed it. The dust sheet is probably still in its tidy heap, and I'm choosing to hope it's wearing a bit of tinsel.",
+    "photo": "2026-12-25-afternoon.svg",
+    "expression": "content",
+    "caption": "Christmas windfalls, frost hats mostly melted, sugar very much intact.",
+    "project_update": "songbook — Christmas afternoon: ate frosty windfalls in the orchard and planned to test the final A4 of Open A on the Branch on the library keys once my stomach is settled.",
+    "topics": [
+      "windfalls",
+      "christmas",
+      "frost",
+      "radiator"
+    ],
+    "enjoyment": 8,
+    "learned": []
   }
 ]
