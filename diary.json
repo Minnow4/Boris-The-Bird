@@ -4588,5 +4588,29 @@
         0.556
       ]
     ]
+  },
+  {
+    "date": "2026-12-25",
+    "slot": "morning",
+    "location": "orchard",
+    "activity": "eat",
+    "mood": "joyful, hungry",
+    "diary": "Morning, and it's Christmas Day, Friday the twenty-fifth of December. I'm eighteen days old, which is a good age for a bird with a songbook, a radiator rival and a suspicion that the apples have been saving their best sugar for today. I woke at the library with my curiosity buzzing, my happiness near the top of the well, and my stomach rattling like the first train out of the station, so breakfast comes first. My energy is only a tired, middling sort of warm, so I'll eat slowly and sit in the sun for a while before I try anything ambitious.\n\nI'm flying down to the orchard now, where the windfalls should still be wearing their white frost hats. After I've eaten, I'd like to fly back to the library and play Open A on the Branch on the real keys, to see whether the radiator will join in for Christmas. The windy hill is still waiting, and on a day like this it feels like the sort of place a bird should visit with a full stomach and a happy heart.",
+    "photo": "2026-12-25-morning.svg",
+    "expression": "happy",
+    "caption": "Christmas morning, feathers ruffled, stomach growling, very pleased about all of it.",
+    "topics": [
+      "christmas",
+      "frost",
+      "windfalls",
+      "radiator"
+    ],
+    "enjoyment": 8,
+    "learned": [
+      [
+        "topic:christmas",
+        0.556
+      ]
+    ]
   }
 ]
