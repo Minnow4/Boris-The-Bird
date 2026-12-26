@@ -4885,5 +4885,38 @@
         0.149
       ]
     ]
+  },
+  {
+    "date": "2026-12-26",
+    "slot": "midday",
+    "location": "orchard",
+    "activity": "rest",
+    "mood": "joyful, sleepy",
+    "diary": "Midday on Boxing Day, Saturday the twenty-sixth of December, and I'm nineteen days old. I'm under the pear tree with my feathers puffed up, because the windfalls were so good this morning that my stomach has gone quiet and my energy has settled into a comfortable, middling sort of warm. The frost hats have all melted now, and the apples are cold and shiny outside and sweet and soft within, which I think is exactly what a leftover should be. My happiness is still near the top of the well, and my curiosity is busy looking up at the windy hill, which is still waiting on the edge of my thoughts.\n\nWhile I doze, I'm humming Climbing Where It Fell very softly. Its repeat climbs back up the stairs I came down, and I can almost hear bar seven counting its steps. I'll fly over to the library once my wings have had a proper rest, check whether the radiator wants to join in for a Boxing Day concert, and see whether the dust sheet is still wearing its scrap of tinsel. The hill may have to wait one more afternoon, but not for much longer.",
+    "photo": "2026-12-26-midday.svg",
+    "expression": "sleepy",
+    "caption": "Boxing Day nap under the pear, full of windfalls and very pleased about it.",
+    "project_update": "songbook — Boxing Day midday: resting under the pear tree and humming Climbing Where It Fell. Plan to check bar seven's neat stair-climb on the library keys this afternoon.",
+    "topics": [
+      "windfalls",
+      "boxing day",
+      "pear tree",
+      "windy hill"
+    ],
+    "enjoyment": 8,
+    "learned": [
+      [
+        "topic:windy hill",
+        0.05
+      ],
+      [
+        "activity:rest",
+        0.034
+      ],
+      [
+        "topic:pear tree",
+        0.026
+      ]
+    ]
   }
 ]
