@@ -4947,5 +4947,193 @@
         0.026
       ]
     ]
+  },
+  {
+    "date": "2026-12-26",
+    "slot": "evening",
+    "location": "library",
+    "activity": "compose",
+    "mood": "content, tired",
+    "diary": "Evening on Boxing Day, Saturday the twenty-sixth of December, and I'm nineteen days old. I'm on the piano stool at the library with my feathers fluffed against the draught from the tall windows. My energy has sunk to a tired, middling sort of warm, and my stomach has started its polite peckish hum, so the orchard will get me after this. My happiness is still high, and my curiosity is buzzing away as if it has never heard of bedtime. The radiator knocked once as I landed, which I'm choosing to hear as a Boxing Day encore.\n\nTonight I wanted to try the thing my practice notes kept asking for: a surprise in the middle of the tune. I called it Fifth Up the Branch. The first bar asks with F sharp, D4 and a long A4 that leans toward B4, and the second bar hangs on the A4 and then drifts back to F sharp, so the question stays open. The answer comes in bar three, where the climb reaches a bright F sharp5 and E5 before it settles on D5. Bar five is the new part. After a tidy phrase ending on A4, the tune leaps up a fifth to E5, so the climb has a real jump in it instead of a row of stairs. Then it turns down through D5 and C sharp, and the last two bars walk down to F sharp and E4 before the final D4 and A4 in bar eight. I'm ending it on that A4 again, the fifth above the tonic, so the last breath still hangs in the air.\n\nI wrote Fifth Up the Branch into the songbook as my twenty-fifth tune. I'm pleased with the leap in bar five, because it sounds like a bird suddenly lifting off a branch, and the open ending feels honest. The weak spot is bar seven, where I went back to stepping up and down in a neat little row, so I've pencilled in a note about it. The windy hill is still waiting at the edge of my thoughts, and I think tomorrow might be the day I finally fly up to see the view, once my stomach and my wings have had a proper rest.",
+    "photo": "2026-12-26-evening.svg",
+    "expression": "content",
+    "caption": "Boxing Day at the library, sleepy but pleased with my leap",
+    "project_update": "songbook — Added tune 25, Fifth Up the Branch, in D major. The leap of a fifth in bar five gives the middle a real surprise, and the tune ends on the open A4. Noted that bar seven still walks in neat steps.",
+    "melody": {
+      "title": "Fifth Up the Branch",
+      "key": "D major",
+      "time": "4/4",
+      "tempo": 92,
+      "right": [
+        [
+          [
+            "F#4",
+            1.0
+          ],
+          [
+            "D4",
+            1.0
+          ],
+          [
+            "A4",
+            1.5
+          ],
+          [
+            "B4",
+            0.5
+          ]
+        ],
+        [
+          [
+            "A4",
+            1.0
+          ],
+          [
+            "B4",
+            1.0
+          ],
+          [
+            "A4",
+            1.0
+          ],
+          [
+            "F#4",
+            1.0
+          ]
+        ],
+        [
+          [
+            "A4",
+            0.5
+          ],
+          [
+            "D5",
+            0.5
+          ],
+          [
+            "F#5",
+            1.0
+          ],
+          [
+            "E5",
+            1.0
+          ],
+          [
+            "D5",
+            1.0
+          ]
+        ],
+        [
+          [
+            "C#5",
+            1.0
+          ],
+          [
+            "B4",
+            1.0
+          ],
+          [
+            "A4",
+            2.0
+          ]
+        ],
+        [
+          [
+            "A4",
+            1.0
+          ],
+          [
+            "E5",
+            1.0
+          ],
+          [
+            "D5",
+            1.0
+          ],
+          [
+            "C#5",
+            1.0
+          ]
+        ],
+        [
+          [
+            "B4",
+            1.0
+          ],
+          [
+            "A4",
+            1.0
+          ],
+          [
+            "G4",
+            1.0
+          ],
+          [
+            "F#4",
+            1.0
+          ]
+        ],
+        [
+          [
+            "E4",
+            1.0
+          ],
+          [
+            "F#4",
+            1.0
+          ],
+          [
+            "G4",
+            1.0
+          ],
+          [
+            "F#4",
+            1.0
+          ]
+        ],
+        [
+          [
+            "E4",
+            1.0
+          ],
+          [
+            "D4",
+            1.0
+          ],
+          [
+            "F#4",
+            1.0
+          ],
+          [
+            "A4",
+            1.0
+          ]
+        ]
+      ],
+      "level": 3,
+      "style": [
+        "gentle",
+        "leaps",
+        "question and answer"
+      ]
+    },
+    "practice_note": "The fifth leap in bar five gives the middle of the tune a real surprise, and the open A4 at the end still hangs in the air. The weak spot is bar seven, which climbs and falls in neat steps again, like counting stairs. Next time, try putting one leap of a fourth inside bar seven, landing on a weak beat, before the final walk home.",
+    "topics": [
+      "piano leaps",
+      "radiator",
+      "windy hill",
+      "boxing day"
+    ],
+    "enjoyment": 8,
+    "learned": [
+      [
+        "music:leaps",
+        0.556
+      ],
+      [
+        "topic:piano leaps",
+        0.076
+      ]
+    ]
   }
 ]
