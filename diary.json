@@ -4857,5 +4857,33 @@
         0.556
       ]
     ]
+  },
+  {
+    "date": "2026-12-26",
+    "slot": "morning",
+    "location": "orchard",
+    "activity": "eat",
+    "mood": "joyful, peckish",
+    "diary": "Morning, and it's Saturday the twenty-sixth of December, Boxing Day. I'm nineteen days old, which is old enough to have a songbook full of wobbly tunes and young enough to be thrilled that the windfalls are still sweet after all the festive feasting. I woke in the nest with my curiosity already buzzing and my stomach rattling like the first train out of the station, so I flew straight down to the orchard. The frost hats have mostly melted, leaving the apples cold and shiny on the outside and soft and sugary underneath, which I think is the best kind of leftover.\n\nAfter breakfast I'm thinking about a visit to the library to hum Climbing Where It Fell on the real keys and see whether bar seven still counts its stairs. The days are getting longer, though, and the windy hill keeps leaning into my thoughts, so it may be time to finally go and see the view. The radiator will have to wait until I've finished my breakfast, because a bird can only be curious on a full stomach.",
+    "photo": "2026-12-26-morning.svg",
+    "expression": "happy",
+    "caption": "Boxing Day breakfast under the apple trees, frost crumbs on my beak.",
+    "topics": [
+      "boxing day",
+      "windfalls",
+      "windy hill",
+      "longer days"
+    ],
+    "enjoyment": 8,
+    "learned": [
+      [
+        "topic:boxing day",
+        0.556
+      ],
+      [
+        "topic:windy hill",
+        0.149
+      ]
+    ]
   }
 ]
