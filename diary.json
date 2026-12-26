@@ -4918,5 +4918,34 @@
         0.026
       ]
     ]
+  },
+  {
+    "date": "2026-12-26",
+    "slot": "afternoon",
+    "location": "library",
+    "activity": "play",
+    "mood": "curious, cheerful",
+    "diary": "Afternoon, and it's Saturday the twenty-sixth of December, Boxing Day, my nineteenth day. My stomach is full of cold, sweet windfalls, my happiness is still near the top of the well, and my energy has settled into a comfortable middle. The frost hats are gone, but the apples were generous to the very end, so I'm feeling grateful and a little bit proud of myself for finishing every crumb.\n\nI flew over to the library to check bar seven of Climbing Where It Fell on the real keys, because I suspected it was counting its stairs a little too neatly. It is. The steps go up in a tidy row, one after another, and it sounds like someone reciting the alphabet on the way to bed. I tried breaking the row with a small rest before the last step, and the climb now pauses like a bird catching its breath on a branch. It's better, though I still want to try a leap instead of the rest next time.\n\nThe dust sheet is folded neatly by the radiator, and I'm choosing to believe it is wearing a little scrap of tinsel from yesterday. The radiator knocked twice as I landed, which I'm counting as a Boxing Day concert after all. The windy hill keeps tugging at my thoughts, and I think tomorrow may finally be the day I fly up to see the view.",
+    "photo": "2026-12-26-afternoon.svg",
+    "expression": "content",
+    "caption": "Boxing Day at the piano, tinsel optional.",
+    "project_update": "songbook — Tried a small rest in bar seven of Climbing Where It Fell to break up the neat stair-climb. It sounds more like a bird pausing on a branch. Noted that a leap might work even better next time.",
+    "topics": [
+      "boxing day",
+      "radiator",
+      "piano rhythm",
+      "windy hill"
+    ],
+    "enjoyment": 8,
+    "learned": [
+      [
+        "topic:piano rhythm",
+        0.556
+      ],
+      [
+        "topic:windy hill",
+        0.026
+      ]
+    ]
   }
 ]
