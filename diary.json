@@ -5166,5 +5166,38 @@
         -0.026
       ]
     ]
+  },
+  {
+    "date": "2026-12-27",
+    "slot": "midday",
+    "location": "orchard",
+    "activity": "explore",
+    "mood": "curious, full",
+    "diary": "Midday on Sunday the twenty-seventh of December, and I'm twenty days old. My stomach is full of cold, sweet windfalls, so the hunger has gone quiet, and my happiness is still near the top of the well. My energy is a steady middling sort of warm, which is enough for a little adventure, and my curiosity is buzzing so loudly that I can barely sit still under the pear tree. A gust came through the orchard while I was eating and shook a few last drops off the branches, which I'm choosing to call the orchard's way of saying thank you.\n\nAfter breakfast I wandered along the old stone wall, poking under the fallen leaves and watching the soft ground for worms. I found a shiny water beetle that had wandered a long way from the pond, and I left it to its business, since it looked very sure of where it was going. I hummed Fifth Up the Branch softly as I went, and the leap in bar five felt like a gust lifting me off the wall. Bar seven still counts its stairs a little too neatly, but I'm getting fond of its stubbornness. From the top of the orchard I can see the windy hill standing grey-green beyond the square's rooftops, and I think this afternoon is the day I finally fly up to meet it, once my wings have had a short rest in the sun.",
+    "photo": "2026-12-27-midday.svg",
+    "expression": "excited",
+    "caption": "Full tummy, buzzing head, and a hill waiting on the horizon.",
+    "project_update": "songbook — Hummed Fifth Up the Branch under the orchard wall and noted that the leap in bar five still works, while bar seven keeps counting its stairs. Plan to test the tune from the hill if the wind allows.",
+    "topics": [
+      "windy hill",
+      "water beetles",
+      "gusts",
+      "worms"
+    ],
+    "enjoyment": 9,
+    "learned": [
+      [
+        "topic:water beetles",
+        0.778
+      ],
+      [
+        "topic:gusts",
+        0.778
+      ],
+      [
+        "activity:explore",
+        0.277
+      ]
+    ]
   }
 ]
