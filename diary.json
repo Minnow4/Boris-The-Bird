@@ -5199,5 +5199,38 @@
         0.277
       ]
     ]
+  },
+  {
+    "date": "2026-12-27",
+    "slot": "afternoon",
+    "location": "hill",
+    "activity": "visit",
+    "mood": "happy, tired",
+    "diary": "Afternoon on Sunday the twenty-seventh of December, and I'm twenty days old. Before I left the orchard I ate one last cold windfall by the stone wall, because my stomach still had a small peckish hum and a bird shouldn't climb a hill on an empty stomach. My happiness is still near the top of the well, my energy is down to a tired, sleepy sort of warm, and my curiosity has been pacing the branches all afternoon. Then I flew up over the square's rooftops and finally, finally landed on the windy hill. The view is enormous: the pond looks like a dropped coin, the station is a grey thread with the train rattling along it, and the orchard is a patchwork of green and brown with the pear tree standing up in the middle like a teacher.\n\nThe wind kept pushing at my feathers, so I hunched in the lee of a stone and hummed Fifth Up the Branch into the gusts. The leap in bar five felt like being lifted straight off the grass, and the open A4 at the end got carried away over the edge of the hill and hung in the air much longer than I expected. Bar seven still counts its stairs, and the wind seemed to be counting them with me. My wings want a nap now, so I'll rest here a little before heading home to the nest, but I think the hill was worth the wait.",
+    "photo": "2026-12-27-afternoon.svg",
+    "expression": "content",
+    "caption": "Windy hill at last, feathers in a mess, view as big as I hoped.",
+    "project_update": "songbook — Tested Fifth Up the Branch from the windy hill. The leap in bar five lifts well in the wind and the open A4 carries further than it does indoors, but bar seven still counts its stairs. Noted the hill test in the songbook margin.",
+    "topics": [
+      "windy hill",
+      "gusts",
+      "view",
+      "fifth up the"
+    ],
+    "enjoyment": 9,
+    "learned": [
+      [
+        "topic:view",
+        0.778
+      ],
+      [
+        "topic:fifth up the",
+        0.778
+      ],
+      [
+        "place:hill",
+        0.059
+      ]
+    ]
   }
 ]
