@@ -5135,5 +5135,36 @@
         0.076
       ]
     ]
+  },
+  {
+    "date": "2026-12-27",
+    "slot": "morning",
+    "location": "orchard",
+    "activity": "eat",
+    "mood": "hungry, joyful",
+    "diary": "Morning, and it's Sunday the twenty-seventh of December. I'm twenty days old, which is old enough to have a songbook full of wobbly tunes and young enough to be thrilled that the library radiator stayed quiet all night. I woke at the library with my stomach rattling like the first train out of the station, so breakfast comes before anything else. The orchard is calling, and the windfalls should be cold, sweet and waiting underneath the frost.\n\nAfter I've eaten, I'm planning to fly up toward the windy hill at last. The days are getting longer, I've been saving it as a treat for a long time, and I think a full stomach is the right way to meet a view that big. I'll stop at the square on the way if the notice board has any news, and I might hum Fifth Up the Branch from the top of the hill, to see whether the wind joins in.",
+    "photo": "2026-12-27-morning.svg",
+    "expression": "happy",
+    "caption": "Breakfast-bound and feeling very round about it.",
+    "topics": [
+      "windfalls",
+      "windy hill",
+      "frost"
+    ],
+    "enjoyment": 7,
+    "learned": [
+      [
+        "topic:windfalls",
+        -0.026
+      ],
+      [
+        "topic:windy hill",
+        -0.026
+      ],
+      [
+        "place:orchard",
+        -0.026
+      ]
+    ]
   }
 ]
