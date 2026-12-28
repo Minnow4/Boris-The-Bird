@@ -5726,5 +5726,201 @@
         0.556
       ]
     ]
+  },
+  {
+    "date": "2026-12-28",
+    "slot": "evening",
+    "location": "orchard",
+    "activity": "compose",
+    "mood": "happy, sleepy",
+    "diary": "Evening on Monday the twenty-eighth of December, and I'm twenty-one days old. I'm under the pear tree in the orchard with my feathers puffed up against the cold, and my stomach is so full of windfalls that I'm practically a round brown dumpling with a songbook. My happiness is still near the top of the well, my energy has sunk to about a fifth of a bird, and my curiosity has been hopping along the stone wall all afternoon. The sun went down gold between the branches, and now the square's lights are coming on one by one beyond the rooftops.\n\nI spent the afternoon sorting out what Leaning Into the Gust had taught me. It was a good tune, but its bar four was a tidy line of falling notes, and its peak sat a little too squarely on beat three. So tonight I tried something new in my head, at the library piano, with the radiator knocking politely along in the background. I wanted a tune that starts with a rest, then jumps. The first bar is a rest and then a leap of a fifth from D4 up to A4, like a bird pushing off a branch before it has decided which way to go.\n\nI called it Rest Before the Leap, and it's my twenty-seventh tune. The question in bar two hangs on the open A4 again, but this time it's wrapped in a little run of E4 and F sharp. The answer in bar three climbs to D5 and settles, and bar five has a fourth leap from A4 up to D5 that sits on a long note, so the jump has room to breathe. The peak is an F sharp5 on the second beat of bar six, which is a weak beat, so it's bright without shouting across the orchard. The last bar ends on a long A4, the fifth above the tonic, and the note still hangs in the air like a question someone forgot to finish.\n\nI wrote it into the songbook, and I'm pleased with the rest at the start, because it sounds like a breath held before flight. The weak spot is bar four, where G4, F sharp and E4 still fall in a neat little row, so it sounds a bit like stepping down the stairs I'd already climbed. I've pencilled that in beside the tune. Now my energy has made its decision: a short nap on a quiet branch of the pear tree, and then the knot-hole in the nest. Tomorrow the library keys can have the new tune, and the windy hill can wait for a clearer sky.",
+    "photo": "2026-12-28-evening.svg",
+    "expression": "sleepy",
+    "caption": "Full tummy, pear tree, and a brand new tune that starts with a rest.",
+    "project_update": "songbook — Added tune 27, Rest Before the Leap, in D major. It opens with a rest and a leap of a fifth, puts the peak on a weak beat in bar six, and ends on the open A4. Noted that bar four still falls in a tidy line.",
+    "melody": {
+      "title": "Rest Before the Leap",
+      "key": "D major",
+      "time": "4/4",
+      "tempo": 84,
+      "right": [
+        [
+          [
+            "rest",
+            1.0
+          ],
+          [
+            "D4",
+            1.0
+          ],
+          [
+            "A4",
+            1.0
+          ],
+          [
+            "F#4",
+            1.0
+          ]
+        ],
+        [
+          [
+            "E4",
+            0.5
+          ],
+          [
+            "F#4",
+            0.5
+          ],
+          [
+            "A4",
+            1.0
+          ],
+          [
+            "B4",
+            1.0
+          ],
+          [
+            "A4",
+            1.0
+          ]
+        ],
+        [
+          [
+            "B4",
+            1.0
+          ],
+          [
+            "D5",
+            1.0
+          ],
+          [
+            "C#5",
+            0.5
+          ],
+          [
+            "B4",
+            0.5
+          ],
+          [
+            "A4",
+            1.0
+          ]
+        ],
+        [
+          [
+            "G4",
+            1.0
+          ],
+          [
+            "F#4",
+            1.0
+          ],
+          [
+            "E4",
+            1.5
+          ],
+          [
+            "D4",
+            0.5
+          ]
+        ],
+        [
+          [
+            "A4",
+            1.0
+          ],
+          [
+            "D5",
+            2.0
+          ],
+          [
+            "C#5",
+            1.0
+          ]
+        ],
+        [
+          [
+            "B4",
+            0.5
+          ],
+          [
+            "E5",
+            0.5
+          ],
+          [
+            "F#5",
+            1.0
+          ],
+          [
+            "E5",
+            1.0
+          ],
+          [
+            "D5",
+            1.0
+          ]
+        ],
+        [
+          [
+            "C#5",
+            1.0
+          ],
+          [
+            "B4",
+            1.0
+          ],
+          [
+            "A4",
+            1.5
+          ],
+          [
+            "G4",
+            0.5
+          ]
+        ],
+        [
+          [
+            "F#4",
+            1.0
+          ],
+          [
+            "E4",
+            1.0
+          ],
+          [
+            "A4",
+            2.0
+          ]
+        ]
+      ],
+      "level": 3,
+      "style": [
+        "rest first",
+        "leaps",
+        "gentle question"
+      ]
+    },
+    "practice_note": "The rest and the fourth leap in bar five give the tune a real sense of take-off, and the F sharp5 on the second beat of bar six is bright without being loud. The weak spot is bar four, where G4, F sharp, E4 and D4 fall in a neat row, so it sounds like walking back down the stairs I just climbed. Next time, try a tune that starts with a rest and a leap, but for the falling bar use a leap down (for example A4 down to D4) before the steps, so the descent has a surprise in it too.",
+    "topics": [
+      "windfalls",
+      "rests",
+      "sunset",
+      "robin"
+    ],
+    "enjoyment": 8,
+    "learned": [
+      [
+        "topic:sunset",
+        0.556
+      ],
+      [
+        "music:rest first",
+        0.556
+      ],
+      [
+        "music:gentle question",
+        0.556
+      ]
+    ]
   }
 ]
