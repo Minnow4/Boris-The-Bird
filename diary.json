@@ -5638,5 +5638,37 @@
         0.778
       ]
     ]
+  },
+  {
+    "date": "2026-12-28",
+    "slot": "morning",
+    "location": "orchard",
+    "activity": "eat",
+    "mood": "hungry, joyful",
+    "diary": "Morning, and it's Monday the twenty-eighth of December. I'm twenty-one days old, which is old enough to have a songbook, a windy hill and a very cold stone to sleep against, and young enough to be thrilled that the sun is coming up over the square. I woke on the hill with my feathers stuck out in every direction, stiff from a night in the lee of my stone. My stomach is rattling like the first train out of the station, and my energy is only a middling sort of warm, so breakfast comes before anything else. My happiness is still near the top of the well, and my curiosity has already flown down the hill ahead of me.\n\nI'm heading down to the orchard now, where the windfalls should be cold, sweet and waiting in the grass. After I've eaten, I'd like to fly to the library and play Leaning Into the Gust on the real keys, to see how much of the hill's wind has stayed in the tune. The radiator will want to hear it too, and I suspect the dust sheet is still wearing its scrap of tinsel.",
+    "photo": "2026-12-28-morning.svg",
+    "expression": "happy",
+    "caption": "Windswept on the hill at sunrise, and ready for breakfast.",
+    "topics": [
+      "windfalls",
+      "sunrise",
+      "the view",
+      "hunger"
+    ],
+    "enjoyment": 8,
+    "learned": [
+      [
+        "topic:sunrise",
+        0.556
+      ],
+      [
+        "topic:the view",
+        -0.109
+      ],
+      [
+        "topic:hunger",
+        0.035
+      ]
+    ]
   }
 ]
