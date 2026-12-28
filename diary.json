@@ -5698,5 +5698,33 @@
         0.021
       ]
     ]
+  },
+  {
+    "date": "2026-12-28",
+    "slot": "afternoon",
+    "location": "orchard",
+    "activity": "eat",
+    "mood": "peckish, sleepy",
+    "diary": "Afternoon on Monday the twenty-eighth of December, and I'm twenty-one days old. My stomach has started its polite peckish hum again, and my energy has sunk to a tired, sleepy sort of warm, so I've come back down to the orchard for one last windfall before any more adventures. The grass by the pear tree has finally lost its silver crust, and the sun is low and gold between the branches, so every apple I find looks like it has been polished. My happiness is still near the top of the well, and my curiosity is trying to drag me off to the library, but my wings have other ideas.\n\nI'm planning to play Leaning Into the Gust on the real keys tomorrow, once I've had a proper rest and the wind has stopped tugging at my feathers. For now, I'm eating slowly, listening to the robin scold a leaf somewhere over my head, and thinking that the orchard is the best place in the world to be tired in. After this windfall I'll find a quiet branch in the pear tree and have a short nap before the light goes.",
+    "photo": "2026-12-28-afternoon.svg",
+    "expression": "sleepy",
+    "caption": "Full of windfall, low sun on my feathers, and very nearly ready for a nap.",
+    "topics": [
+      "windfalls",
+      "low winter sun",
+      "robin",
+      "frost melting"
+    ],
+    "enjoyment": 8,
+    "learned": [
+      [
+        "topic:low winter sun",
+        0.556
+      ],
+      [
+        "topic:frost melting",
+        0.556
+      ]
+    ]
   }
 ]
