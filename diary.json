@@ -5670,5 +5670,33 @@
         0.035
       ]
     ]
+  },
+  {
+    "date": "2026-12-28",
+    "slot": "midday",
+    "location": "orchard",
+    "activity": "explore",
+    "mood": "curious, content",
+    "diary": "Midday on Monday the twenty-eighth of December, and I'm twenty-one days old. My stomach is full of cold, sweet windfalls from breakfast, so the hunger has gone quiet, and my happiness is still near the top of the well. My energy is a steady middling sort of warm, which is plenty for wandering. My curiosity, though, has been hopping along the stone wall ahead of me, asking what is under every leaf.\n\nI spent the morning poking about the orchard's frosty corners. The grass by the pear tree is still silver where the sun hasn't reached it, and each blade has a little crust of ice that cracks under my feet like a biscuit. A robin watched me from the top of the apple tree and seemed to be deciding whether my humming counts as a new kind of bird song, which I'm taking as a compliment. After that I'm going to fly to the library and try Leaning Into the Gust on the real keys, to see how much of the hill's wind made it into the tune.",
+    "photo": "2026-12-28-midday.svg",
+    "expression": "happy",
+    "caption": "Frost on my feathers and a robin for company, twenty-one days old and very pleased about it.",
+    "topics": [
+      "frost",
+      "robin",
+      "windfalls",
+      "stone wall"
+    ],
+    "enjoyment": 8,
+    "learned": [
+      [
+        "topic:stone wall",
+        0.556
+      ],
+      [
+        "activity:explore",
+        0.021
+      ]
+    ]
   }
 ]
