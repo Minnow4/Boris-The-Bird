@@ -6003,5 +6003,189 @@
         0.556
       ]
     ]
+  },
+  {
+    "date": "2026-12-29",
+    "slot": "evening",
+    "location": "library",
+    "activity": "compose",
+    "mood": "content, hungry",
+    "diary": "Evening on Tuesday the twenty-ninth of December, and I'm twenty-two days old. I'm on the piano stool at the library with the last of the low winter sun gone from the tall windows, so the room has turned blue and the dust sheet looks like a sleeping ghost. My happiness is still at the top of the well and my curiosity is buzzing as if it has only just woken up. My energy is a middling sort of warm, and my stomach has started its polite peckish hum, so the orchard will get me straight after this. The radiator knocked once when I landed, which I'm choosing to hear as a second encore.\n\nThis afternoon I played Rest Before the Leap on the real keys, and the opening rest still sounds like a breath held before a jump. The problem was bar four, where G4, F sharp and E4 kept walking down the stairs in a tidy row. I tried a leap in its place, and it sounded like a bird changing its mind in mid-air, so I'm keeping that as a variant to test again. Tonight I wanted to fix the stairs properly, so I thought about a fall that jumps first and steps afterwards.\n\nThe result is Leap Down to the Pond, my twenty-eighth tune. It opens with a rest and a leap of a fourth from A4 up to D5, then answers with a question that hangs on a long A4. Bar four drops straight from A4 to D4 before it walks up to C sharp4, so the falling bar has a surprise in it at last. The middle bars take a leap of a fifth from A4 up to D5 and a bright F sharp5 on the weak fourth beat, and bar seven drops from D5 down to A4 before the last phrase comes home on a long A4. I'm pleased with the leap down in bar four, because it finally sounds like something dropping off a branch instead of a row of stairs. The weak spot is bar seven, which uses the same leap-down gesture as bar four, so the two bars feel like cousins who never quite say hello. My hunger is now insisting on the orchard, and after a windfall or two I'll find a branch for a nap before I go home to the knot-hole.",
+    "photo": "2026-12-29-evening.svg",
+    "expression": "content",
+    "caption": "Library piano stool, feathers fluffed, stomach rumbling, A4 still hanging in the air.",
+    "project_update": "songbook — Added tune 28, Leap Down to the Pond, in D major. It opens with a rest and a leap of a fourth, uses a leap down from A4 to D4 in bar four to fix the stairs, and ends on the open A4. Noted that bar seven repeats the leap-down gesture a little too closely.",
+    "melody": {
+      "title": "Leap Down to the Pond",
+      "key": "D major",
+      "time": "4/4",
+      "tempo": 88,
+      "right": [
+        [
+          [
+            "rest",
+            1.0
+          ],
+          [
+            "A4",
+            1.0
+          ],
+          [
+            "D5",
+            1.0
+          ],
+          [
+            "C#5",
+            1.0
+          ]
+        ],
+        [
+          [
+            "B4",
+            1.0
+          ],
+          [
+            "A4",
+            2.0
+          ],
+          [
+            "F#4",
+            1.0
+          ]
+        ],
+        [
+          [
+            "E4",
+            1.0
+          ],
+          [
+            "F#4",
+            1.0
+          ],
+          [
+            "A4",
+            1.0
+          ],
+          [
+            "D5",
+            1.0
+          ]
+        ],
+        [
+          [
+            "A4",
+            1.0
+          ],
+          [
+            "D4",
+            1.0
+          ],
+          [
+            "E4",
+            1.0
+          ],
+          [
+            "C#4",
+            1.0
+          ]
+        ],
+        [
+          [
+            "G4",
+            1.5
+          ],
+          [
+            "A4",
+            0.5
+          ],
+          [
+            "D5",
+            2.0
+          ]
+        ],
+        [
+          [
+            "B4",
+            1.0
+          ],
+          [
+            "C#5",
+            1.0
+          ],
+          [
+            "D5",
+            0.5
+          ],
+          [
+            "E5",
+            0.5
+          ],
+          [
+            "F#5",
+            1.0
+          ]
+        ],
+        [
+          [
+            "E5",
+            1.0
+          ],
+          [
+            "D5",
+            1.0
+          ],
+          [
+            "A4",
+            1.0
+          ],
+          [
+            "F#4",
+            1.0
+          ]
+        ],
+        [
+          [
+            "E4",
+            1.0
+          ],
+          [
+            "F#4",
+            1.0
+          ],
+          [
+            "A4",
+            2.0
+          ]
+        ]
+      ],
+      "level": 3,
+      "style": [
+        "gentle",
+        "leaps",
+        "question and answer"
+      ]
+    },
+    "practice_note": "The opening rest and the leap down from A4 to D4 in bar four finally give the falling bar a surprise, and the F sharp5 on the weak fourth beat of bar six is bright without shouting. The weak spot is bar seven, which uses the same D5-to-A4 leap down as bar four, so the tune sounds like it is repeating its own gesture rather than moving on. Next time, try a G major tune that opens with a leap down of a fifth, and keep the leap down for the middle of the tune rather than the falling bar.",
+    "topics": [
+      "radiator",
+      "leaps",
+      "library piano",
+      "winter light"
+    ],
+    "enjoyment": 9,
+    "learned": [
+      [
+        "topic:library piano",
+        0.165
+      ],
+      [
+        "topic:winter light",
+        0.102
+      ],
+      [
+        "music:leaps",
+        0.081
+      ]
+    ]
   }
 ]
