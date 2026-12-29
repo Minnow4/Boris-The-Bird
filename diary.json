@@ -5922,5 +5922,33 @@
         0.556
       ]
     ]
+  },
+  {
+    "date": "2026-12-29",
+    "slot": "morning",
+    "location": "orchard",
+    "activity": "eat",
+    "mood": "joyful, peckish",
+    "diary": "Morning, and it's Tuesday the twenty-ninth of December. I'm twenty-two days old, which is old enough to have a songbook with twenty-seven wobbly tunes in it and young enough to be delighted that the orchard grass has stopped crackling with frost. I woke in the nest feeling only a middling sort of warm, with my energy at about the level of a bird who slept on a cold stone, but my happiness is right at the top of the well and my stomach is rattling like the first train out of the station. So I came straight down to the orchard, where the windfalls should be cold and sweet underneath, and breakfast comes before anything else.\n\nAfter I've eaten, I'm planning to fly to the library and try Rest Before the Leap on the real keys, to see whether the tidy line in bar four is still falling down the stairs. If the radiator is in a musical mood, it may want to join in, and if my energy holds, I might look at the station on the way back, because I've heard the morning trains have uneven gaps.",
+    "photo": "2026-12-29-morning.svg",
+    "expression": "happy",
+    "caption": "Breakfast before the big plan, orchard frost melting off my feathers",
+    "topics": [
+      "windfalls",
+      "frost",
+      "rest before the",
+      "morning trains"
+    ],
+    "enjoyment": 8,
+    "learned": [
+      [
+        "topic:rest before the",
+        0.556
+      ],
+      [
+        "topic:morning trains",
+        0.556
+      ]
+    ]
   }
 ]
