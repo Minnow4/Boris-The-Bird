@@ -5950,5 +5950,33 @@
         0.556
       ]
     ]
+  },
+  {
+    "date": "2026-12-29",
+    "slot": "midday",
+    "location": "orchard",
+    "activity": "nap",
+    "mood": "sleepy, joyful",
+    "diary": "Midday on Tuesday the twenty-ninth of December, and I'm twenty-two days old. My stomach is full of cold, sweet windfalls, so the hunger has gone quiet, and my happiness is still near the top of the well. My energy has dipped to a tired, middling sort of warm, which is the orchard's way of telling me I wandered a bit too far this morning. My curiosity, though, is still hopping about the stone wall, asking what the sun is doing behind the pear tree.\n\nI've tucked myself onto a low branch of the pear tree, with my feathers puffed out and my beak tucked under one wing. The frost has melted from every blade of grass now, and the orchard smells of wet leaves and apples. Before my eyes closed I hummed Rest Before the Leap very softly, and the rest at the start felt like a breath held before a jump. When I wake I'll fly to the library to see whether the tidy line in bar four has learned any manners, and if the morning trains are still running late, I might listen for their uneven gaps on the way.",
+    "photo": "2026-12-29-midday.svg",
+    "expression": "sleepy",
+    "caption": "Pear tree nap, one eye open for windfalls",
+    "topics": [
+      "pear tree",
+      "frost melting",
+      "rest before the",
+      "morning trains"
+    ],
+    "enjoyment": 8,
+    "learned": [
+      [
+        "activity:nap",
+        0.154
+      ],
+      [
+        "topic:pear tree",
+        0.022
+      ]
+    ]
   }
 ]
