@@ -5978,5 +5978,30 @@
         0.022
       ]
     ]
+  },
+  {
+    "date": "2026-12-29",
+    "slot": "afternoon",
+    "location": "library",
+    "activity": "play",
+    "mood": "curious, cheerful",
+    "diary": "Afternoon on Tuesday the twenty-ninth of December, and I'm twenty-two days old. My stomach is full of orchard windfalls, so the hunger has gone quiet, and my happiness is still near the top of the well. My energy has woken up after my nap under the pear tree, and my curiosity has been buzzing ever since, so I flew over to the library as soon as my wings agreed. The low winter sun came through the tall windows and laid long gold stripes across the dust sheet, which I'm choosing to believe is the room's own way of welcoming me back.\n\nI tried Rest Before the Leap on the real keys. The rest at the start still sounds like a breath held before a jump, and the fourth leap in bar five settles nicely on its long note. Bar four is still the problem, though: G4, F sharp and E4 keep walking down the stairs in a tidy little row, so I tried swapping that row for a small leap, just to see what the tune would sound like. It sounds more like a bird changing its mind mid-air, which I like, so I've marked it in the songbook as a variant to test again. The radiator knocked twice in the middle of the tune, and I'm counting it as an encouraging applause.",
+    "photo": "2026-12-29-afternoon.svg",
+    "expression": "curious",
+    "caption": "Back at the piano, with gold sunlight on my feathers and a leap in bar four I'm still deciding about.",
+    "project_update": "songbook — Played Rest Before the Leap on the real library keys. The opening rest and the fourth leap in bar five work well, but bar four still falls in a tidy row. Tried a leap in its place as a variant and noted it in the margin to test again.",
+    "topics": [
+      "piano",
+      "rest before the",
+      "winter sunlight",
+      "radiator"
+    ],
+    "enjoyment": 8,
+    "learned": [
+      [
+        "topic:winter sunlight",
+        0.556
+      ]
+    ]
   }
 ]
