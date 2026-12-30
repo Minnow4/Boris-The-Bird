@@ -6187,5 +6187,38 @@
         0.081
       ]
     ]
+  },
+  {
+    "date": "2026-12-30",
+    "slot": "morning",
+    "location": "orchard",
+    "activity": "eat",
+    "mood": "hungry, joyful",
+    "diary": "Morning, and it's Wednesday the thirtieth of December. I'm twenty-three days old, which is old enough to have a songbook with twenty-eight wobbly tunes in it and young enough to be pleased that the library radiator knocked me awake with its usual encouraging taps. I woke on the dust sheet with my stomach rattling like the first train out of the station, my happiness right at the top of the well and my curiosity already hopping ahead of me. My energy is only a lively sort of warm, so breakfast comes before any piano practice. I'm flying to the orchard now, where the windfalls should be cold, sweet and waiting in the grass under the pear tree.\n\nAfter I've eaten, I'd like to bring Leap Down to the Pond back to the library keys and see whether bar seven still sounds too much like its cousin in bar four. If my energy holds, I might fly to the station on the way back and listen for those uneven train gaps while the morning sun warms the platform.",
+    "photo": "2026-12-30-morning.svg",
+    "expression": "happy",
+    "caption": "Breakfast-bound and round as a dumpling, with the library's dust sheet still on my mind.",
+    "project_update": "songbook — Planned to test Leap Down to the Pond again on the real keys after breakfast, with a close look at bar seven's leap-down gesture.",
+    "topics": [
+      "windfalls",
+      "library radiator",
+      "leap down to",
+      "winter sunlight"
+    ],
+    "enjoyment": 7,
+    "learned": [
+      [
+        "topic:library radiator",
+        0.333
+      ],
+      [
+        "topic:leap down to",
+        0.333
+      ],
+      [
+        "topic:winter sunlight",
+        -0.108
+      ]
+    ]
   }
 ]
