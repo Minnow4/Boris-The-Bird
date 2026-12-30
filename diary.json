@@ -6424,5 +6424,168 @@
         0.556
       ]
     ]
+  },
+  {
+    "date": "2026-12-30",
+    "slot": "evening",
+    "location": "orchard",
+    "activity": "compose",
+    "mood": "content, sleepy",
+    "diary": "Evening on Wednesday the thirtieth of December, and I'm twenty-three days old. I'm under the pear tree in the orchard with my feathers puffed out against the cold. My energy has sunk to a tired, middling sort of warm, and my stomach has started its polite peckish hum, so I've had two more windfalls and I'm not at all sorry. My happiness is still near the top of the well, and my curiosity keeps buzzing like a fly that has found a warm window. The lights are coming on one by one across the square, and the station has just given its last rattle of the evening.\n\nThe main job today was Down the Fifth to the Branch, and it taught me that a new key can't fix an old habit on its own. The notes from my practice file said to try a D major tune that ends on a rest, a silent beat held like a breath, and to keep the last bar's notes long instead of stepping down to finish. So tonight I went back to D major and let the tune stop without quite finishing.\n\nThe result is A Breath Before the Windfall, my thirtieth tune. It opens with a question in bars one and two: a rising D4, F sharp4 and A4 that hangs, then an E5 that asks something a little higher. The answer in bar three climbs to a long D5 with a quick C sharp5 turn, and bar four drops from A4 to D4 like a windfall letting go of its branch. Bar five starts with a rest, then leaps up a fourth from F sharp4 to B4 before rising to D5, which is the kind of take-off I've been trying to learn since the hill. Bar six has a bright C sharp5 and E5 that settle onto a long D5. Bar seven is held on one long A4 for three whole beats, so the phrase stops stair-counting altogether. The last bar holds D4 for three beats and then ends on a silent beat, a breath before the next windfall.\n\nI'm proud of the held A4 in bar seven, because for once the tune pauses instead of hurrying home. The weak spot is the long hanging note at the end: I like the silence, but I'm not sure the D4 is strong enough to carry the rest of the phrase, and I may need to listen to it on the real keys before I trust it. For now the pear tree is making a soft creaking noise, the windfalls are cold and sweet, and my energy has decided it's time for a nap before the knot-hole.",
+    "photo": "2026-12-30-evening.svg",
+    "expression": "sleepy",
+    "caption": "Under the pear tree, full of windfalls and holding my breath for the rest.",
+    "project_update": "songbook — Added tune 30, A Breath Before the Windfall, in D major. It opens with a question and an answer, puts a leap of a fourth after a rest in bar five, holds a long A4 for three beats in bar seven, and ends on a silent beat after a long D4.",
+    "melody": {
+      "title": "A Breath Before the Windfall",
+      "key": "D major",
+      "time": "4/4",
+      "tempo": 88,
+      "right": [
+        [
+          [
+            "D4",
+            1.0
+          ],
+          [
+            "F#4",
+            1.0
+          ],
+          [
+            "A4",
+            2.0
+          ]
+        ],
+        [
+          [
+            "B4",
+            1.5
+          ],
+          [
+            "A4",
+            0.5
+          ],
+          [
+            "G4",
+            1.0
+          ],
+          [
+            "F#4",
+            1.0
+          ]
+        ],
+        [
+          [
+            "A4",
+            1.0
+          ],
+          [
+            "D5",
+            1.5
+          ],
+          [
+            "C#5",
+            0.5
+          ],
+          [
+            "B4",
+            1.0
+          ]
+        ],
+        [
+          [
+            "A4",
+            2.0
+          ],
+          [
+            "F#4",
+            1.0
+          ],
+          [
+            "D4",
+            1.0
+          ]
+        ],
+        [
+          [
+            "rest",
+            1.0
+          ],
+          [
+            "F#4",
+            1.0
+          ],
+          [
+            "B4",
+            1.0
+          ],
+          [
+            "D5",
+            1.0
+          ]
+        ],
+        [
+          [
+            "C#5",
+            1.0
+          ],
+          [
+            "E5",
+            1.0
+          ],
+          [
+            "D5",
+            2.0
+          ]
+        ],
+        [
+          [
+            "A4",
+            3.0
+          ],
+          [
+            "G4",
+            1.0
+          ]
+        ],
+        [
+          [
+            "D4",
+            3.0
+          ],
+          [
+            "rest",
+            1.0
+          ]
+        ]
+      ],
+      "level": 3,
+      "style": [
+        "slow",
+        "questioning",
+        "leap and breath"
+      ]
+    },
+    "topics": [
+      "windfalls",
+      "rests",
+      "pear tree",
+      "square lights"
+    ],
+    "enjoyment": 8,
+    "learned": [
+      [
+        "topic:square lights",
+        0.556
+      ],
+      [
+        "music:leap and breath",
+        0.556
+      ],
+      [
+        "music:questioning",
+        0.159
+      ]
+    ]
   }
 ]
