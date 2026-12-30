@@ -6220,5 +6220,29 @@
         -0.108
       ]
     ]
+  },
+  {
+    "date": "2026-12-30",
+    "slot": "midday",
+    "location": "orchard",
+    "activity": "explore",
+    "mood": "curious, content",
+    "diary": "Midday on Wednesday the thirtieth of December, and I'm twenty-three days old. My stomach is full of cold, sweet windfalls, so the hunger has gone quiet, and my happiness is still near the top of the well. My energy is a lively sort of warm, which is plenty for a wander, and my curiosity has been hopping along the stone wall ever since breakfast, asking what is hiding under each damp leaf.\n\nThe grass by the pear tree has lost its frost completely, and the sun is making the wet bark shine like a polished teapot. I followed a line of little holes in the soft ground to find out who had been digging, and I'm fairly sure it was a worm with very good manners, because it had politely filled every hole back in. I'm planning to fly to the library after a short poke around the orchard, to see whether bar seven of Leap Down to the Pond has stopped sounding like a cousin of bar four.",
+    "photo": "2026-12-30-midday.svg",
+    "expression": "curious",
+    "caption": "Orchard, midday. Full of windfalls and full of questions about worms.",
+    "topics": [
+      "windfalls",
+      "frost melting",
+      "worms",
+      "pear tree"
+    ],
+    "enjoyment": 8,
+    "learned": [
+      [
+        "topic:worms",
+        0.031
+      ]
+    ]
   }
 ]
