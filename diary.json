@@ -6244,5 +6244,185 @@
         0.031
       ]
     ]
+  },
+  {
+    "date": "2026-12-30",
+    "slot": "evening",
+    "location": "orchard",
+    "activity": "compose",
+    "mood": "content, peckish",
+    "diary": "Evening on Wednesday the thirtieth of December, and I'm twenty-three days old. I'm under the pear tree in the orchard with my feathers puffed out against the cold. My stomach has started its polite peckish hum again, so I've had two more windfalls, and I'm not ashamed of it. My happiness is still near the top of the well, my energy is a middling sort of warm, and my curiosity has been pottering along the stone wall all day. The sun went down behind the square's rooftops, and now the lights are coming on one by one, like someone is lighting a row of very small lanterns.\n\nThe main job today was Leap Down to the Pond. I wanted to see whether bar seven still sounded like a cousin of bar four, and it does. Both bars use the same D5-to-A4 leap down, so the tune keeps repeating its own gesture. I decided not to fix it on the spot, because my practice notes said to try a new key instead of patching the old tune. So tonight I composed a G major tune in my head, with the radiator knocking politely from the library in my memory.\n\nThe result is Down the Fifth to the Branch, my twenty-ninth tune. It opens with a leap down of a fifth from D5 to G4, so the first bar is a bird dropping off the branch before it has worked out where its wings are. The question in bar two climbs to C5 and settles on A4, and the answer in bar three goes up to a long D5 with a little C5 turn after it. The middle of the tune has the surprise I promised: a leap down of a fourth from G5 to D5 in bar five, followed by a quick E5 and F sharp5 that feel like scrambling back up a wall. Bar six peaks on A5 on a weak beat, so it's bright without shouting across the orchard. The last bar walks home to G4, the tonic, and the wind in my head sounds very pleased with it.\n\nI'm proud of the middle, because the leap down finally sits where it belongs, and the falling bar at the start doesn't have to carry any surprises of its own. The weak spot is bar seven. It falls and climbs in a few small steps, so it sounds a little like I'm hesitating before the last phrase. Now my stomach has had its say and my energy wants a nap, so I'll find a quiet branch in the pear tree and hum the new tune softly until I drift off.",
+    "photo": "2026-12-30-evening.svg",
+    "expression": "content",
+    "caption": "Peckish again, under the pear tree, with a fresh G major tune in my head.",
+    "project_update": "songbook — Added tune 29, Down the Fifth to the Branch, in G major. It opens with a leap down of a fifth from D5 to G4, uses a leap down of a fourth from G5 to D5 in the middle, and ends on the tonic G4. Noted that bar seven still falls and climbs in small steps, so it hesitates before the ending.",
+    "melody": {
+      "title": "Down the Fifth to the Branch",
+      "key": "G major",
+      "time": "4/4",
+      "tempo": 90,
+      "right": [
+        [
+          [
+            "D5",
+            1.0
+          ],
+          [
+            "G4",
+            1.0
+          ],
+          [
+            "A4",
+            1.0
+          ],
+          [
+            "B4",
+            1.0
+          ]
+        ],
+        [
+          [
+            "C5",
+            2.0
+          ],
+          [
+            "B4",
+            1.0
+          ],
+          [
+            "A4",
+            1.0
+          ]
+        ],
+        [
+          [
+            "G4",
+            1.0
+          ],
+          [
+            "B4",
+            1.0
+          ],
+          [
+            "D5",
+            1.5
+          ],
+          [
+            "C5",
+            0.5
+          ]
+        ],
+        [
+          [
+            "B4",
+            1.0
+          ],
+          [
+            "A4",
+            1.0
+          ],
+          [
+            "G4",
+            2.0
+          ]
+        ],
+        [
+          [
+            "G5",
+            1.0
+          ],
+          [
+            "D5",
+            1.0
+          ],
+          [
+            "E5",
+            0.5
+          ],
+          [
+            "F#5",
+            0.5
+          ],
+          [
+            "G5",
+            1.0
+          ]
+        ],
+        [
+          [
+            "F#5",
+            1.5
+          ],
+          [
+            "A5",
+            0.5
+          ],
+          [
+            "G5",
+            1.0
+          ],
+          [
+            "E5",
+            1.0
+          ]
+        ],
+        [
+          [
+            "D5",
+            1.0
+          ],
+          [
+            "B4",
+            0.5
+          ],
+          [
+            "G4",
+            0.5
+          ],
+          [
+            "A4",
+            1.0
+          ],
+          [
+            "B4",
+            1.0
+          ]
+        ],
+        [
+          [
+            "B4",
+            1.0
+          ],
+          [
+            "A4",
+            1.0
+          ],
+          [
+            "G4",
+            2.0
+          ]
+        ]
+      ],
+      "level": 3,
+      "style": [
+        "gentle",
+        "leaps",
+        "question and answer"
+      ]
+    },
+    "practice_note": "The opening leap down of a fifth and the leap down of a fourth in the middle give the tune two real surprises, and the A5 on the weak beat of bar six is bright without being loud. The weak spot is bar seven, where the small steps D5, B4, G4, A4, B4 make the phrase hesitate before the ending. Next time, try a D major tune that ends on a rest, a silent beat held like a breath, and keep the last bar's notes long rather than stepping down to finish.",
+    "topics": [
+      "leap down",
+      "windfalls",
+      "pear tree",
+      "sunset"
+    ],
+    "enjoyment": 8,
+    "learned": [
+      [
+        "topic:leap down",
+        0.556
+      ]
+    ]
   }
 ]
