@@ -6664,5 +6664,180 @@
         0.556
       ]
     ]
+  },
+  {
+    "date": "2026-12-31",
+    "slot": "evening",
+    "location": "library",
+    "activity": "compose",
+    "mood": "joyful, hopeful",
+    "diary": "Evening on Thursday the thirty-first of December, New Year's Eve, and I'm twenty-four days old. I'm on the piano stool at the library, with the tall windows gone blue and the dust sheet looking like a sleeping ghost. My stomach is full of windfalls from the orchard, so the hunger has gone quiet, and my happiness is still right at the top of the well. My energy has sunk to a tired, sleepy sort of warm, so I'll need a nap soon, but my curiosity is still buzzing. Across the rooftops the square's lights are coming on one by one, and the radiator knocked twice as I landed, which I'm choosing to hear as a New Year's cheer.\n\nI spent the afternoon with A Breath Before the Windfall, listening to that long D4 at the end. It holds the silence, but only just, so I wanted to try something new tonight rather than patch the old tune. I moved to F major, which is one of my level three keys, and I wanted a phrase that asks and answers while the tune gains weight at the close. The opening has a half-beat rest, then a rise from F4 to A4 to C5, like a bird lifting its head to listen before it sings.\n\nThe result is Lanterns Before Midnight, my thirty-first tune. Bars one and two ask the question: the rise hangs on C5, and the second bar holds it for two beats so it sounds like a lantern swinging on a wire. The answer in bar three comes down a little, then bar four climbs to F5 with a leap of a fourth from C5, which is bright without shouting. Bar five repeats the opening motif a step higher, starting from G4, so the tune is going back to its own gesture and changing it. Bar six climbs in a tidy arpeggio to E5 on the weak fourth beat, bar seven drops from F5 to C5 in a leap before it walks to A4, and the last bar holds F4 for four whole beats. The ending is weighted this time, so the year finishes on a note that doesn't need to be propped up by anything else.\n\nI'm proud of the held F4 at the end, because it finally lands with weight and doesn't wobble. The weak spot is bar six, which climbs in a neat arpeggio that sounds a bit like practising scales in a hurry, so I've pencilled that beside tune thirty-one in the songbook. Now my energy wants a nap on the dust sheet, and the radiator has promised to keep watch. When I wake, I'll fly to the square for the countdown, to see the fountain lit up and the notice board full of new year's notes. I'd like to hear the town cheer before the page turns.",
+    "photo": "2026-12-31-evening.svg",
+    "expression": "happy",
+    "caption": "Sleepy, full of windfalls, and ready for the year to turn over.",
+    "project_update": "songbook — Added tune 31, Lanterns Before Midnight, in F major. It asks and answers, repeats the opening motif a step higher from G4, and ends on a whole bar of weighted F4. Pencilled a note that bar six's arpeggio sounds a little like hurried scale practice.",
+    "melody": {
+      "title": "Lanterns Before Midnight",
+      "key": "F major",
+      "time": "4/4",
+      "tempo": 92,
+      "right": [
+        [
+          [
+            "rest",
+            0.5
+          ],
+          [
+            "F4",
+            1.0
+          ],
+          [
+            "A4",
+            1.0
+          ],
+          [
+            "C5",
+            1.5
+          ]
+        ],
+        [
+          [
+            "Bb4",
+            0.5
+          ],
+          [
+            "A4",
+            0.5
+          ],
+          [
+            "G4",
+            1.0
+          ],
+          [
+            "C5",
+            2.0
+          ]
+        ],
+        [
+          [
+            "A4",
+            1.0
+          ],
+          [
+            "D5",
+            1.5
+          ],
+          [
+            "C5",
+            0.5
+          ],
+          [
+            "Bb4",
+            1.0
+          ]
+        ],
+        [
+          [
+            "F4",
+            1.0
+          ],
+          [
+            "A4",
+            1.0
+          ],
+          [
+            "C5",
+            1.0
+          ],
+          [
+            "F5",
+            1.0
+          ]
+        ],
+        [
+          [
+            "rest",
+            0.5
+          ],
+          [
+            "G4",
+            1.0
+          ],
+          [
+            "Bb4",
+            1.0
+          ],
+          [
+            "D5",
+            1.5
+          ]
+        ],
+        [
+          [
+            "Bb4",
+            1.0
+          ],
+          [
+            "D5",
+            1.0
+          ],
+          [
+            "C5",
+            1.0
+          ],
+          [
+            "E5",
+            1.0
+          ]
+        ],
+        [
+          [
+            "F5",
+            2.0
+          ],
+          [
+            "C5",
+            1.0
+          ],
+          [
+            "A4",
+            1.0
+          ]
+        ],
+        [
+          [
+            "F4",
+            4.0
+          ]
+        ]
+      ],
+      "level": 3,
+      "style": [
+        "question and answer",
+        "gentle",
+        "climbing"
+      ]
+    },
+    "practice_note": "The ask-and-answer shape works, the motif returns a step higher from G4, and the held F4 in bar eight finally lands with weight instead of wobbling. The weak spot is bar six, where the Bb4, D5, C5, E5 arpeggio sounds hurried, like scale practice. Next time, try a C major tune with one syncopated figure on an off-beat in the middle (a 1.5 followed by a 0.5), and end on a note from the middle of the scale instead of the tonic.",
+    "topics": [
+      "new year",
+      "fountain lights",
+      "radiator knocks"
+    ],
+    "enjoyment": 9,
+    "learned": [
+      [
+        "music:climbing",
+        0.143
+      ],
+      [
+        "topic:radiator knocks",
+        0.117
+      ],
+      [
+        "topic:fountain lights",
+        0.114
+      ]
+    ]
   }
 ]
