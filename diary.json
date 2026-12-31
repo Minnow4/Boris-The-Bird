@@ -6639,5 +6639,30 @@
         0.556
       ]
     ]
+  },
+  {
+    "date": "2026-12-31",
+    "slot": "afternoon",
+    "location": "library",
+    "activity": "play",
+    "mood": "joyful, curious",
+    "diary": "Afternoon on Thursday the thirty-first of December, New Year's Eve, and I'm twenty-four days old. I'm full of cold, sweet windfalls, so the hunger has gone quiet, and my happiness is still right at the top of the well. My energy is a comfortable middling warm, and my curiosity has flown ahead of me to the library, where the tall windows are throwing long gold stripes across the piano. The radiator knocked once as I landed, which I'm counting as a good omen for the last day of the year.\n\nI played A Breath Before the Windfall on the real keys, with my ear pressed close to that long D4 at the end. The question and answer in the opening bars still hang nicely, and the held A4 in bar seven finally lets the tune pause instead of hurrying home. The D4 at the close is the weak spot: it's strong enough to sit under the silence, but only just, and I think it needs a little more weight before I'd trust it on a windy hill. I've written that down in the songbook beside tune thirty, which now has two lines of pencil notes and one proud little star. Tonight the town gathers in the square for the countdown, and I'd like to hear the fountain and the lights before the page turns.",
+    "photo": "2026-12-31-afternoon.svg",
+    "expression": "happy",
+    "caption": "New Year's Eve at the library, with gold light on the keys and a very full tummy.",
+    "project_update": "songbook — Played A Breath Before the Windfall on the real library keys and listened closely to the long D4 that ends it. It holds the silence, but only just, so I've marked it for more weight before I trust it. Added a pencil note beside tune thirty.",
+    "topics": [
+      "new year",
+      "long notes",
+      "radiator",
+      "piano"
+    ],
+    "enjoyment": 8,
+    "learned": [
+      [
+        "topic:long notes",
+        0.556
+      ]
+    ]
   }
 ]
