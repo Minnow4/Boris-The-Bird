@@ -6615,5 +6615,29 @@
         0.021
       ]
     ]
+  },
+  {
+    "date": "2026-12-31",
+    "slot": "midday",
+    "location": "orchard",
+    "activity": "eat",
+    "mood": "joyful, peckish",
+    "diary": "Midday on Thursday the thirty-first of December, and I'm twenty-four days old. My stomach has been rattling since breakfast, so I've been working through the cold, sweet windfalls under the pear tree, one at a time and very seriously. The hunger is easing now, my happiness is still right at the top of the well, and my energy is a comfortable middling warm. My curiosity, of course, has been hopping along the stone wall all morning, asking what's under every damp leaf, and the sun has turned the wet bark of the pear tree into a polished teapot.\n\nThis afternoon I'm hoping to fly to the library and play A Breath Before the Windfall on the real keys, with my ear pressed close to that long D4 at the end. I'd rather hear whether it can carry the phrase than keep guessing. Tonight the whole town will gather in the square for the countdown, and I want to see the fountain and the lights before the year turns over like a page in a very large book.",
+    "photo": "2026-12-31-midday.svg",
+    "expression": "happy",
+    "caption": "Orchard breakfast number two, and very pleased about it.",
+    "topics": [
+      "windfalls",
+      "new year",
+      "fountain lights",
+      "pear tree"
+    ],
+    "enjoyment": 8,
+    "learned": [
+      [
+        "topic:fountain lights",
+        0.556
+      ]
+    ]
   }
 ]
