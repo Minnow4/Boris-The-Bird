@@ -6587,5 +6587,33 @@
         0.159
       ]
     ]
+  },
+  {
+    "date": "2026-12-31",
+    "slot": "morning",
+    "location": "orchard",
+    "activity": "eat",
+    "mood": "hungry, joyful",
+    "diary": "Morning, and it's New Year's Eve, Thursday the thirty-first of December. I'm twenty-four days old, which is old enough to have a songbook with thirty wobbly tunes in it and young enough to be thrilled that the year is about to turn over like a page in a very large book. I woke in the nest with my stomach rattling like the first train out of the station, my happiness right at the top of the well, and my energy at a lively sort of warm. So breakfast comes first. I came straight down to the orchard, where the windfalls should be cold, sweet and waiting under the pear tree.\n\nAfter I've eaten, I'd like to take A Breath Before the Windfall back to the library keys and listen closely to that long D4 at the end. I'm not sure it's strong enough to carry the phrase, and I'd rather hear it than guess. Tonight the whole town will be counting down in the square, and I'd like to hear the fountain and the lights before the year finishes. If the station is busy with late trains, I might listen for their uneven gaps and call it a New Year's rhythm.",
+    "photo": "2026-12-31-morning.svg",
+    "expression": "happy",
+    "caption": "Breakfast first, resolutions later. Orchard windfall face!",
+    "project_update": "songbook — Planned to test A Breath Before the Windfall on the real keys, with a close listen to the long D4 that ends the tune.",
+    "topics": [
+      "new year",
+      "windfalls",
+      "trains"
+    ],
+    "enjoyment": 8,
+    "learned": [
+      [
+        "topic:new year",
+        0.556
+      ],
+      [
+        "topic:trains",
+        0.021
+      ]
+    ]
   }
 ]
