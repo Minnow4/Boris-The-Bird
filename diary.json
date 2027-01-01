@@ -6839,5 +6839,25 @@
         0.114
       ]
     ]
+  },
+  {
+    "date": "2027-01-01",
+    "slot": "morning",
+    "location": "orchard",
+    "activity": "eat",
+    "mood": "joyful, peckish",
+    "diary": "Morning, and it's Friday the first of January, New Year's Day. I'm twenty-five days old, which is old enough to have a songbook with thirty-one wobbly tunes in it and young enough to feel the new year arriving like a fresh page. I woke on the dust sheet with the radiator keeping watch, as promised, and it knocked twice, which I'm choosing to take as a New Year's cheer. My happiness is right at the top of the well and my curiosity is buzzing, but my stomach has started its polite peckish hum and my energy is only a middling sort of warm. So breakfast comes first. I'm flying down to the orchard, where the windfalls should be cold and sweet under the pear tree, and the grass will have that just-rinsed look after the frost.\n\nAfter I've eaten, I want to fly to the square to see whether the fountain is still lit from last night and whether the notice board has any new year's notes pinned to it. If my energy holds, I'd like to hear the station's first train of the year and count its uneven gaps, and then, if there's time, I'll bring Lanterns Before Midnight back to the library keys and see whether bar six still sounds like hurried scale practice.",
+    "photo": "2027-01-01-morning.svg",
+    "expression": "happy",
+    "caption": "New Year's morning, a bit peckish, very pleased with the dust sheet.",
+    "project_update": "songbook — Planned to play tune 31, Lanterns Before Midnight, on the real keys to check whether the held F4 lands with weight and whether bar six's arpeggio still sounds hurried.",
+    "topics": [
+      "new year",
+      "windfalls",
+      "radiator",
+      "trains"
+    ],
+    "enjoyment": 8,
+    "learned": []
   }
 ]
