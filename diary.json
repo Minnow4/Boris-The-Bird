@@ -6921,5 +6921,178 @@
         -0.026
       ]
     ]
+  },
+  {
+    "date": "2027-01-01",
+    "slot": "evening",
+    "location": "orchard",
+    "activity": "compose",
+    "mood": "joyful, hopeful",
+    "diary": "Evening on Friday the first of January, New Year's Day, and I'm twenty-five days old. I'm back under the pear tree in the orchard after my nap, with my feathers fluffed against the cold and the bark gone dark and damp. My energy has climbed back to a fair sort of warm, but my stomach has started its peckish hum again, so I had one more cold windfall and I'm not sorry. My happiness is still right at the top of the well, and my curiosity has been buzzing all day like a bee that got into the new year by mistake. Far off across the rooftops the square's lights are on, and I can just see the fountain glinting like a dropped necklace.\n\nI didn't manage the library or the square today, because my wings voted for a nap first and I've decided not to argue with them. That means the held F4 in Lanterns Before Midnight is still waiting to be checked on the real keys, and bar six's hurried arpeggio is still sitting in the songbook with its pencil note. Instead I spent the evening composing in my head, which is a perfectly good place to write a tune if you don't mind the wind listening in.\n\nThe result is Question by the Orchard Wall, my thirty-second tune, and it's in C major. My practice notes said to try a C major tune with one syncopated figure in the middle and to end on a note from the middle of the scale rather than the tonic, so that's what I did. Bars one and two ask the question: a clean rise from C4 to C5, then a falling answer that hangs on E4 like a question left on the wall. Bar three climbs back up to a long C5 with a little D5 lifting off it. Bar four has a leap down from C5 to G4 and E4, which is the surprise I've been trying to learn since the hill. Bar five repeats the opening rising motif a step higher, starting from D4, and then the syncopation arrives: a 1.5 beat on A4 followed by a quick 0.5 on G4, which sounds like a windfall bumping off a branch on the wrong beat. Bar six settles on a long C5, bar seven leaps from E5 down to D5 and A4, and the last bar stops on a long A4 rather than the tonic, so the tune doesn't quite finish and I like it that way.\n\nI'm proud of the syncopated bar five, because it finally makes the rhythm lean without making the tune shout. The weak spot is that long A4 at the close. It works as an unfinished question, but I'm not yet sure it feels like a held breath rather than a dropped thought, so I'll need to hear it on the library keys before I trust it. Tomorrow I'd like to play tune thirty-one and tune thirty-two back to back, check the weight of the F4 and the A4 ending, and see whether the library radiator wants to join in. For now the wind is cooling the pear tree, my energy is sinking back toward sleepy, and the square's lights are blinking out one by one.",
+    "photo": "2027-01-01-evening.svg",
+    "expression": "content",
+    "caption": "Under the pear tree on New Year's night, a bit sleepy, very pleased with my new question.",
+    "project_update": "songbook — Added tune 32, Question by the Orchard Wall, in C major. It asks and answers, places a syncopated 1.5 then 0.5 figure in bar five, and ends on a long A4 rather than the tonic. Noted that I still need to check the A4 ending on the real keys, and that tune 31's F4 and bar six are still waiting.",
+    "melody": {
+      "title": "Question by the Orchard Wall",
+      "key": "C major",
+      "time": "4/4",
+      "tempo": 90,
+      "right": [
+        [
+          [
+            "C4",
+            1.0
+          ],
+          [
+            "E4",
+            1.0
+          ],
+          [
+            "G4",
+            1.0
+          ],
+          [
+            "C5",
+            1.0
+          ]
+        ],
+        [
+          [
+            "B4",
+            1.5
+          ],
+          [
+            "A4",
+            0.5
+          ],
+          [
+            "G4",
+            1.0
+          ],
+          [
+            "E4",
+            1.0
+          ]
+        ],
+        [
+          [
+            "F4",
+            1.0
+          ],
+          [
+            "A4",
+            1.0
+          ],
+          [
+            "C5",
+            2.0
+          ]
+        ],
+        [
+          [
+            "C5",
+            2.0
+          ],
+          [
+            "G4",
+            1.0
+          ],
+          [
+            "E4",
+            1.0
+          ]
+        ],
+        [
+          [
+            "D4",
+            1.0
+          ],
+          [
+            "F4",
+            1.0
+          ],
+          [
+            "A4",
+            1.5
+          ],
+          [
+            "G4",
+            0.5
+          ]
+        ],
+        [
+          [
+            "B4",
+            2.0
+          ],
+          [
+            "C5",
+            1.0
+          ],
+          [
+            "D5",
+            1.0
+          ]
+        ],
+        [
+          [
+            "E5",
+            1.5
+          ],
+          [
+            "D5",
+            0.5
+          ],
+          [
+            "C5",
+            1.0
+          ],
+          [
+            "A4",
+            1.0
+          ]
+        ],
+        [
+          [
+            "F4",
+            1.0
+          ],
+          [
+            "G4",
+            1.0
+          ],
+          [
+            "A4",
+            2.0
+          ]
+        ]
+      ],
+      "level": 3,
+      "style": [
+        "gentle",
+        "question and answer",
+        "syncopated middle"
+      ]
+    },
+    "level_up": 4,
+    "practice_note": "The ask-and-answer shape works, and the syncopated 1.5 followed by 0.5 in bar five gives the middle a lean without shouting. The weak spot is the long A4 that closes the tune: it feels more like a dropped thought than a held breath, so I can't yet tell whether it's a deliberate question or just an unfinished phrase. Next time, try ending a C major tune on a long G4 held over a rest, and check on the real library keys whether it sounds like a breath rather than a stumble.",
+    "topics": [
+      "new year",
+      "square lights",
+      "syncopation",
+      "windfalls"
+    ],
+    "enjoyment": 8,
+    "learned": [
+      [
+        "topic:syncopation",
+        0.556
+      ],
+      [
+        "music:syncopated middle",
+        0.556
+      ]
+    ]
   }
 ]
