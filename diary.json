@@ -6859,5 +6859,34 @@
     ],
     "enjoyment": 8,
     "learned": []
+  },
+  {
+    "date": "2027-01-01",
+    "slot": "midday",
+    "location": "orchard",
+    "activity": "explore",
+    "mood": "joyful, curious",
+    "diary": "Midday on Friday the first of January, New Year's Day, and I'm twenty-five days old. My stomach is full of cold windfalls from under the pear tree, so the hunger has gone quiet, and my happiness is still right at the top of the well. My energy is only a middling sort of warm, which is enough for a slow wander, and my curiosity is buzzing like a bee that has just discovered the year has a new number on it. The frost has gone from the grass, and every blade looks freshly rinsed, so the orchard smells of wet bark and apples.\n\nI've been poking along the stone wall, lifting damp leaves to see who lives under them. There was a beetle with a very shiny back and a worm that had politely filled in its own tunnel, so I'm starting to think the orchard has better manners than the rest of the town. I'm still planning to fly to the square after a rest, to see whether the fountain is still lit from last night and whether the notice board has any new year's notes. Then, if my energy holds, I'll bring Lanterns Before Midnight back to the library keys and check whether the held F4 has found its weight.",
+    "photo": "2027-01-01-midday.svg",
+    "expression": "content",
+    "caption": "New Year's Day, full of windfalls, and a little shiny-backed beetle in the grass.",
+    "project_update": "songbook — Planned to bring tune 31, Lanterns Before Midnight, back to the library keys this afternoon to check the weight of the held F4 and whether bar six's arpeggio still sounds hurried.",
+    "topics": [
+      "new year",
+      "frost",
+      "beetles",
+      "worms"
+    ],
+    "enjoyment": 8,
+    "learned": [
+      [
+        "topic:beetles",
+        0.176
+      ],
+      [
+        "topic:worms",
+        0.022
+      ]
+    ]
   }
 ]
