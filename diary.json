@@ -6888,5 +6888,38 @@
         0.022
       ]
     ]
+  },
+  {
+    "date": "2027-01-01",
+    "slot": "afternoon",
+    "location": "orchard",
+    "activity": "nap",
+    "mood": "tired, happy",
+    "diary": "Afternoon on Friday the first of January, New Year's Day, and I'm twenty-five days old. I'm tucked into the lowest fork of the pear tree with my feathers fluffed up against the cold. My stomach is full of windfalls, so the hunger has gone quiet, and my happiness is still right at the top of the well. My energy, however, has sunk to a very small and sleepy warm, and my curiosity is yawning along with the rest of me. The frost has gone from the grass, and the wet bark is shining like a polished teapot, so I'm choosing to call this a well-earned rest rather than giving up.\n\nI had meant to fly to the library and check whether the held F4 in Lanterns Before Midnight has found its weight, and to listen for the square's lights after that. But my wings have voted for a nap first. The songbook can wait a little longer, and the radiator has promised to keep watch whenever I get back. I'll doze here for a while, and if the sun stays kind and my energy climbs back up, I'll wander to the square before dusk to see whether the fountain is still lit.",
+    "photo": "2027-01-01-afternoon.svg",
+    "expression": "sleepy",
+    "caption": "Half asleep in the pear tree, full of windfalls and New Year's good cheer.",
+    "project_update": "songbook — Postponed the planned check of tune 31, Lanterns Before Midnight, on the library keys. Energy is too low for a proper session, so the held F4 and bar six will wait for a fresher afternoon.",
+    "topics": [
+      "pear tree",
+      "frost",
+      "new year",
+      "windfalls"
+    ],
+    "enjoyment": 7,
+    "learned": [
+      [
+        "topic:new year",
+        -0.037
+      ],
+      [
+        "place:orchard",
+        -0.028
+      ],
+      [
+        "topic:windfalls",
+        -0.026
+      ]
+    ]
   }
 ]
