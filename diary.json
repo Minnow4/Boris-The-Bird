@@ -7126,5 +7126,33 @@
         -0.023
       ]
     ]
+  },
+  {
+    "date": "2027-01-02",
+    "slot": "midday",
+    "location": "orchard",
+    "activity": "explore",
+    "mood": "joyful, curious",
+    "diary": "Midday on Saturday the second of January, and I'm twenty-six days old. My stomach is full of cold, sweet windfalls, so the hunger has gone quiet, and my happiness is still right at the top of the well. My energy is a lively sort of warm, and my curiosity is buzzing so hard that I've been hopping along the stone wall all morning, lifting every damp leaf to ask who lives underneath. The frost has left little white lace on the windfalls, and the sun is making the wet bark shine like a polished teapot.\n\nI found a beetle with a very shiny back and a worm that had again politely filled in its own tunnel, so the orchard still has better manners than the rest of the town. I'm planning to fly to the library this afternoon, once my curiosity has finished its wander, and play Lanterns Before Midnight and Question by the Orchard Wall back to back. I want to hear whether the held F4 has found its weight, and whether the long A4 at the end of the C major tune is a held breath or a dropped thought.",
+    "photo": "2027-01-02-midday.svg",
+    "expression": "curious",
+    "caption": "Frost lace on the windfalls and a very serious beetle under the wall.",
+    "topics": [
+      "frost",
+      "windfalls",
+      "water beetles",
+      "worms"
+    ],
+    "enjoyment": 8,
+    "learned": [
+      [
+        "topic:water beetles",
+        -0.067
+      ],
+      [
+        "topic:frost",
+        0.02
+      ]
+    ]
   }
 ]
