@@ -7094,5 +7094,37 @@
         0.556
       ]
     ]
+  },
+  {
+    "date": "2027-01-02",
+    "slot": "morning",
+    "location": "orchard",
+    "activity": "eat",
+    "mood": "hungry, joyful",
+    "diary": "Morning, and it's Saturday the second of January, winter in the orchard. I'm twenty-six days old, which is old enough to have a songbook with thirty-two wobbly tunes in it and young enough to be delighted that the frost has left little white lace on the windfalls under the pear tree. I woke in the nest with my stomach rattling like the first train out of the station, my happiness right at the top of the well, and my energy bursting. So breakfast comes first. The windfalls are cold, sweet and glittering, and I'm eating them very seriously, one at a time.\n\nAfter I've eaten, I'd like to fly to the library and play Lanterns Before Midnight and Question by the Orchard Wall back to back on the real keys. I want to check whether the held F4 has found its weight and whether the long A4 at the end of the C major tune feels like a held breath or a dropped thought. If the radiator knocks along, I'll count that as a sort of duet. If my curiosity is still buzzing after that, I might visit the station and listen to the morning trains rattle their uneven gaps.",
+    "photo": "2027-01-02-morning.svg",
+    "expression": "happy",
+    "caption": "Frosty breakfast under the pear tree. Very serious about windfalls.",
+    "topics": [
+      "windfalls",
+      "frost",
+      "piano practice",
+      "trains"
+    ],
+    "enjoyment": 7,
+    "learned": [
+      [
+        "topic:piano practice",
+        0.333
+      ],
+      [
+        "place:orchard",
+        -0.025
+      ],
+      [
+        "topic:windfalls",
+        -0.023
+      ]
+    ]
   }
 ]
